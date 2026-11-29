@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8fb1299fea75c2f346fa4cc96fe97d8f156aa840c0ff102e8bf4b1910df7db26",
+  "sourceDigest": "d365980fcfeb2d8784f707dc02fa9ca196be0d8d198622db3e705e5ee7990f0d",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
   "sourceBoundDecisions": 298,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1299,
+    "unresolvedRecords": 1297,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1299,
+    "recordsWithOnlyTestMappingDebt": 1297,
     "workflowsWithoutTestCandidates": 240
   },
-  "categoryCounts": { "test-mapping": 1299 },
+  "categoryCounts": { "test-mapping": 1297 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -333,7 +333,6 @@
       "configuration:infra/railway/staging/web-main.mts:9804c9242afe:1",
       "configuration:infra/railway/staging/web-main.mts:c46469501b5f:1",
       "configuration:services/api-gateway/src/main.ts:c46469501b5f:1",
-      "configuration:services/api-gateway/src/main.ts:fee904229165:1",
       "configuration:services/billing/src/main.ts:20ad72de49a7:1",
       "configuration:services/billing/src/main.ts:825bb572c07c:1",
       "configuration:services/billing/src/main.ts:c46469501b5f:1",
@@ -1279,7 +1278,6 @@
       "search-filter:packages/app-runtime/src/tracking.ts:58b24e2f8601:2",
       "search-filter:packages/app-runtime/src/tracking.ts:9081e59557e2:1",
       "search-filter:packages/ui/src/primitives.ts:2906240e3683:1",
-      "search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
       "search-filter:services/billing/src/transport/routes.ts:b218eb8cd8d0:1",
       "search-filter:services/billing/src/transport/routes.ts:b218eb8cd8d0:2",
       "search-filter:services/billing/src/transport/routes.ts:e07e155fcd80:1",
@@ -13050,8 +13048,8 @@
       "featureId": "configuration:services/api-gateway/src/main.ts:c46469501b5f:1",
       "source": {
         "path": "services/api-gateway/src/main.ts",
-        "line": 13,
-        "endLine": 13,
+        "line": 11,
+        "endLine": 11,
         "fingerprint": "c46469501b5f86bc90b1fee9055515a1b4332936503fcbbb357c2b34f9d75701"
       },
       "owningService": "api-gateway",
@@ -13077,43 +13075,6 @@
         },
         {
           "id": "PLANNED:e2e:configuration:services/api-gateway/src/main.ts:c46469501b5f:1",
-          "scope": "e2e",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        }
-      ],
-      "disposition": "OPEN_NOT_ACCEPTED"
-    },
-    {
-      "featureId": "configuration:services/api-gateway/src/main.ts:fee904229165:1",
-      "source": {
-        "path": "services/api-gateway/src/main.ts",
-        "line": 8,
-        "endLine": 8,
-        "fingerprint": "fee90422916591a2b6536c00c9f650284963e7fb47bb3478c0663378fa14b8b6"
-      },
-      "owningService": "api-gateway",
-      "targetService": "api-gateway",
-      "mode": "backend",
-      "targetSprint": "S02",
-      "reasons": [
-        {
-          "category": "test-mapping",
-          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
-        }
-      ],
-      "requiredTests": [
-        {
-          "id": "PLANNED:contract:configuration:services/api-gateway/src/main.ts:fee904229165:1",
-          "scope": "contract",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:integration:configuration:services/api-gateway/src/main.ts:fee904229165:1",
-          "scope": "integration",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:e2e:configuration:services/api-gateway/src/main.ts:fee904229165:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -48079,43 +48040,6 @@
         },
         {
           "id": "PLANNED:e2e:search-filter:packages/ui/src/primitives.ts:2906240e3683:1",
-          "scope": "e2e",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        }
-      ],
-      "disposition": "OPEN_NOT_ACCEPTED"
-    },
-    {
-      "featureId": "search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
-      "source": {
-        "path": "services/api-gateway/src/main.ts",
-        "line": 8,
-        "endLine": 11,
-        "fingerprint": "95ef0fe06bb9f5399e6848ace4ba5f8b89d71e4b7fd2388b25905e584ba879d5"
-      },
-      "owningService": "api-gateway",
-      "targetService": "api-gateway",
-      "mode": "backend",
-      "targetSprint": "S10",
-      "reasons": [
-        {
-          "category": "test-mapping",
-          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
-        }
-      ],
-      "requiredTests": [
-        {
-          "id": "PLANNED:contract:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
-          "scope": "contract",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:integration:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
-          "scope": "integration",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:e2e:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }

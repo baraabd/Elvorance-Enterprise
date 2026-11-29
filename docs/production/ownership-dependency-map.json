@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8fb1299fea75c2f346fa4cc96fe97d8f156aa840c0ff102e8bf4b1910df7db26",
+  "sourceDigest": "d365980fcfeb2d8784f707dc02fa9ca196be0d8d198622db3e705e5ee7990f0d",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -1257,6 +1257,7 @@
     { "source": "services/api-gateway/src/main.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/api-gateway/src/main.ts", "specifier": "./app.ts" },
     { "source": "services/api-gateway/src/main.ts", "specifier": "./infrastructure/config.ts" },
+    { "source": "services/api-gateway/src/main.ts", "specifier": "./infrastructure/cors.ts" },
     { "source": "services/api-gateway/src/transport/routes.ts", "specifier": "fastify" },
     {
       "source": "services/api-gateway/src/transport/routes.ts",
@@ -2919,6 +2920,12 @@
     {
       "source": "tests/backend/sprint09-discount-fulfillment.test.ts",
       "specifier": "../../services/sales/src/domain/model.ts"
+    },
+    { "source": "tests/backend/staging-cors-config.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/staging-cors-config.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/staging-cors-config.test.ts",
+      "specifier": "../../services/api-gateway/src/infrastructure/cors.ts"
     },
     { "source": "tests/backend/tracking-and-communications.test.ts", "specifier": "node:test" },
     {

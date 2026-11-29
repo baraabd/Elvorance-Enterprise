@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8fb1299fea75c2f346fa4cc96fe97d8f156aa840c0ff102e8bf4b1910df7db26",
+  "sourceDigest": "d365980fcfeb2d8784f707dc02fa9ca196be0d8d198622db3e705e5ee7990f0d",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -46239,8 +46239,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/main.ts",
-        "line": 13,
-        "endLine": 13,
+        "line": 11,
+        "endLine": 11,
         "fingerprint": "c46469501b5f86bc90b1fee9055515a1b4332936503fcbbb357c2b34f9d75701"
       },
       "endpoints": [],
@@ -46276,61 +46276,6 @@
         },
         {
           "id": "PLANNED:e2e:configuration:services/api-gateway/src/main.ts:c46469501b5f:1",
-          "scope": "e2e",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        }
-      ],
-      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
-      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
-      "remainingGaps": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
-    },
-    {
-      "id": "configuration:services/api-gateway/src/main.ts:fee904229165:1",
-      "apps": [],
-      "service": "api-gateway",
-      "kind": "configuration",
-      "mode": "backend",
-      "source": {
-        "path": "services/api-gateway/src/main.ts",
-        "line": 8,
-        "endLine": 8,
-        "fingerprint": "fee90422916591a2b6536c00c9f650284963e7fb47bb3478c0663378fa14b8b6"
-      },
-      "endpoints": [],
-      "authorization": {
-        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
-        "controls": [],
-        "roles": [],
-        "evidence": []
-      },
-      "persistence": {
-        "status": "UNRESOLVED_OR_NO_WRITE",
-        "tables": [],
-        "events": [],
-        "evidence": []
-      },
-      "candidateTests": {
-        "contract": [],
-        "integration": [],
-        "e2e": [],
-        "related": [],
-        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
-      },
-      "requiredTests": [
-        {
-          "id": "PLANNED:contract:configuration:services/api-gateway/src/main.ts:fee904229165:1",
-          "scope": "contract",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:integration:configuration:services/api-gateway/src/main.ts:fee904229165:1",
-          "scope": "integration",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:e2e:configuration:services/api-gateway/src/main.ts:fee904229165:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -79648,6 +79593,258 @@
       "remainingGaps": [
         "No source-reference test mapping discovered; required tests remain planned, not executed."
       ]
+    },
+    {
+      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:01ac5bd7fdb4:1",
+      "apps": [],
+      "service": "api-gateway",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/infrastructure/cors.ts",
+        "line": 28,
+        "endLine": 28,
+        "fingerprint": "5ec49bce000fe1058a95f058f56b7ec3967008aef3733211453127f077f4b233"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:01ac5bd7fdb4:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:01ac5bd7fdb4:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:01ac5bd7fdb4:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:5c570558cee4:1",
+      "apps": [],
+      "service": "api-gateway",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/infrastructure/cors.ts",
+        "line": 13,
+        "endLine": 15,
+        "fingerprint": "782bacbbd4eabdaa5c48a655a79b8e2873f5c11148f931e0f3cd150ca1c66051"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:5c570558cee4:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:5c570558cee4:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:5c570558cee4:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+      "apps": [],
+      "service": "api-gateway",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/infrastructure/cors.ts",
+        "line": 18,
+        "endLine": 28,
+        "fingerprint": "c1fa5faf15667049b594f13891c5477f733a10b39eb6f561e525e40ae67ce727"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:f86a89188ede:1",
+      "apps": [],
+      "service": "api-gateway",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/infrastructure/cors.ts",
+        "line": 16,
+        "endLine": 16,
+        "fingerprint": "51da052d2cad2619f1b46ea311a8d19a49100af654350324ee2e4b0ef94ba545"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:f86a89188ede:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:f86a89188ede:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:f86a89188ede:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
     },
     {
       "id": "failure-state:services/communications/src/app.ts:70414002380f:1",
@@ -132185,16 +132382,16 @@
       ]
     },
     {
-      "id": "search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
+      "id": "search-filter:services/api-gateway/src/infrastructure/cors.ts:bb4a850ff57c:1",
       "apps": [],
       "service": "api-gateway",
       "kind": "search-filter",
       "mode": "backend",
       "source": {
-        "path": "services/api-gateway/src/main.ts",
-        "line": 8,
-        "endLine": 11,
-        "fingerprint": "95ef0fe06bb9f5399e6848ace4ba5f8b89d71e4b7fd2388b25905e584ba879d5"
+        "path": "services/api-gateway/src/infrastructure/cors.ts",
+        "line": 3,
+        "endLine": 6,
+        "fingerprint": "7d72f6dd9d4f648b535344b140a7cf95471f74ac7aecd1ebe521d46ded6eb236"
       },
       "endpoints": [],
       "authorization": {
@@ -132211,33 +132408,41 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
+          "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
+          "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
+          "T:tests/backend/staging-cors-config.test.ts:e66c398daa7c:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
         {
-          "id": "PLANNED:contract:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
+          "id": "PLANNED:contract:search-filter:services/api-gateway/src/infrastructure/cors.ts:bb4a850ff57c:1",
           "scope": "contract",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         },
         {
-          "id": "PLANNED:integration:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
+          "id": "PLANNED:integration:search-filter:services/api-gateway/src/infrastructure/cors.ts:bb4a850ff57c:1",
           "scope": "integration",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         },
         {
-          "id": "PLANNED:e2e:search-filter:services/api-gateway/src/main.ts:8a0fec94c79c:1",
+          "id": "PLANNED:e2e:search-filter:services/api-gateway/src/infrastructure/cors.ts:bb4a850ff57c:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
       ],
-      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
-      "remainingGaps": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "remainingGaps": []
     },
     {
       "id": "search-filter:services/billing/src/transport/routes.ts:b218eb8cd8d0:1",
