@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "73bc0b23d77a98f5d5346f0e045ca8d7d51932ac1305c4038caee3aaf5e8e845",
+  "sourceDigest": "a1090aadf274320cf0f3d09c2f63e44a34937128cc4943512d2c06c53a3af5f2",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
   "sourceBoundDecisions": 261,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1338,
+    "unresolvedRecords": 1339,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1338,
+    "recordsWithOnlyTestMappingDebt": 1339,
     "workflowsWithoutTestCandidates": 242
   },
-  "categoryCounts": { "test-mapping": 1338 },
+  "categoryCounts": { "test-mapping": 1339 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -547,6 +547,7 @@
       "failure-state:infra/identity/assign-scopes.mts:a7ad467a055e:1",
       "failure-state:infra/identity/assign-scopes.mts:beafd2e5c1c2:1",
       "failure-state:infra/identity/assign-scopes.mts:e46718f4dbda:1",
+      "failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
       "failure-state:infra/railway/staging/acceptance.mts:a625f4eef24d:1",
       "failure-state:infra/railway/staging/entry.mts:3544ea1ccef4:1",
       "failure-state:infra/railway/staging/identity-fixture.mts:0422d3aa7ab3:1",
@@ -21034,6 +21035,43 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:infra/identity/assign-scopes.mts:e46718f4dbda:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+      "source": {
+        "path": "infra/railway/preproduction/backup-entry.mts",
+        "line": 4,
+        "endLine": 19,
+        "fingerprint": "784b2b08c1103d381ad99f4f5ba4ca76ba55a59852c81ecd9e641cda32b4ae98"
+      },
+      "owningService": null,
+      "targetService": null,
+      "mode": "backend",
+      "targetSprint": "S10",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
