@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "a1090aadf274320cf0f3d09c2f63e44a34937128cc4943512d2c06c53a3af5f2",
+  "sourceDigest": "5e8265357273cdd93894d36dc0691366f3df2d9bf3bf8522790e40e1a01130e7",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -843,9 +843,11 @@
       "source": "infra/railway/preproduction/retained-backup.mts",
       "specifier": "node:fs/promises"
     },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:fs" },
     { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:os" },
     { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:path" },
     { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:crypto" },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "pg" },
     {
       "source": "infra/railway/preproduction/retained-backup.mts",
       "specifier": "../staging/recovery.mts"
@@ -2637,6 +2639,9 @@
     { "source": "tests/backend/rep-workflows.test.ts", "specifier": "./rep-fixture.ts" },
     { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:fs/promises" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:path" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:os" },
     {
       "source": "tests/backend/retained-backup.test.ts",
       "specifier": "../../infra/railway/preproduction/backup-storage.mts"

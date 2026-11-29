@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "a1090aadf274320cf0f3d09c2f63e44a34937128cc4943512d2c06c53a3af5f2",
+  "sourceDigest": "5e8265357273cdd93894d36dc0691366f3df2d9bf3bf8522790e40e1a01130e7",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -1001,7 +1001,7 @@
     },
     {
       "path": "infra/railway/preproduction/retained-backup.mts",
-      "sha256": "02b33c427b506650595b8dd8efaf7f605b94235ecafd317faf8cbeefdd7bc145"
+      "sha256": "5b4cedbedbe1d2ef700ffa834ecb664864b7c0d87862bde6f1ff3032a692a405"
     },
     {
       "path": "infra/railway/staging/acceptance.mts",
@@ -1041,7 +1041,7 @@
     },
     {
       "path": "infra/railway/staging/recovery.mts",
-      "sha256": "a45c1cf23a575c06e27db182fa5fd51c434b3fd08a2e9ab7db92d854e25491f5"
+      "sha256": "b802b7ea54f3231dc0062b8cef1973337c0b88af24077b6bfe2a0aedce7023bd"
     },
     {
       "path": "infra/railway/staging/target.mts",
@@ -2009,7 +2009,7 @@
     },
     {
       "path": "tests/backend/retained-backup.test.ts",
-      "sha256": "0719a118addcbe0abaaeb7545b6b5a7a359a35cfb0c6dc9ce64aa449554711a8"
+      "sha256": "ae38e27893f5f70e0e21a33561446776749cd843e5b1e28a61800a13ba1b66cc"
     },
     {
       "path": "tests/backend/run-postgres.mts",
@@ -58036,8 +58036,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/preproduction/retained-backup.mts",
-        "line": 68,
-        "endLine": 68,
+        "line": 117,
+        "endLine": 117,
         "fingerprint": "8adf4a9744d918398cb410f36907cae738de289d2405afbd5b416b1aa5a5b1e4"
       },
       "owningService": null,
@@ -58062,12 +58062,14 @@
         "contract": [],
         "integration": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -78422,8 +78424,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/preproduction/retained-backup.mts",
-        "line": 292,
-        "endLine": 294,
+        "line": 343,
+        "endLine": 345,
         "fingerprint": "007c460150a93a7acb563e478e09a0a81989c74d2ddacd24ed8e770bac2c856d"
       },
       "owningService": null,
@@ -78448,12 +78450,14 @@
         "contract": [],
         "integration": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -160829,8 +160833,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/preproduction/retained-backup.mts",
-        "line": 108,
-        "endLine": 108,
+        "line": 158,
+        "endLine": 158,
         "fingerprint": "8431a726c7afb840c039518e6cc17e8b056eca75046a7bf7b1497fcf407f0914"
       },
       "owningService": null,
@@ -160855,12 +160859,14 @@
         "contract": [],
         "integration": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
-          "T:tests/backend/retained-backup.test.ts:622960ace225:1"
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -167722,7 +167728,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 163,
+      "line": 167,
       "title": "retained backup: response size is enforced with and without Content-Length",
       "scope": "integration",
       "environment": "node"
@@ -167730,7 +167736,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 60,
+      "line": 64,
       "title": "retained backup: new restore database names can never name a source database",
       "scope": "integration",
       "environment": "node"
@@ -167738,7 +167744,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:622960ace225:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 38,
+      "line": 42,
       "title": "retained backup: only the exact staging environment, private database and existing bucket are accepted",
       "scope": "integration",
       "environment": "node"
@@ -167746,7 +167752,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 117,
+      "line": 121,
       "title": "retained backup: signing matches the published AWS S3 SigV4 GET Object vector",
       "scope": "integration",
       "environment": "node"
@@ -167754,7 +167760,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 69,
+      "line": 73,
       "title": "retained backup: object paths cannot escape the assigned bucket or expose credentials in a URL",
       "scope": "integration",
       "environment": "node"
@@ -167762,7 +167768,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 103,
+      "line": 107,
       "title": "retained backup: encryption rejects malformed keys, scopes and oversized archives",
       "scope": "integration",
       "environment": "node"
@@ -167770,15 +167776,23 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 179,
+      "line": 183,
       "title": "retained backup: uploaded ciphertext must be retrieved byte-identically before restore",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1",
+      "path": "tests/backend/retained-backup.test.ts",
+      "line": 217,
+      "title": "retained backup: archive reads are descriptor-bound and strictly size-limited",
       "scope": "integration",
       "environment": "node"
     },
     {
       "id": "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 82,
+      "line": 86,
       "title": "retained backup: AES-256-GCM roundtrip uses fresh nonces and authenticates context",
       "scope": "integration",
       "environment": "node"
@@ -167786,7 +167800,7 @@
     {
       "id": "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1",
       "path": "tests/backend/retained-backup.test.ts",
-      "line": 138,
+      "line": 142,
       "title": "retained backup: signing refuses redirects-to-credentials shapes and header injection",
       "scope": "integration",
       "environment": "node"
@@ -170612,7 +170626,7 @@
     "features": 2149,
     "sourceFiles": 639,
     "runtimeRegistrations": 465,
-    "testCatalogEntries": 577,
+    "testCatalogEntries": 578,
     "unmappedWorkflows": 242,
     "unresolvedFeatures": 1339,
     "kind:account-lifecycle": 73,

@@ -9,6 +9,9 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
+# Use the same CPU raster/compositor path for baseline, candidate and repeat.
+# Rounded-border raster jitter is not handled by relaxing the pixel gate.
+RENDER_ARGS = ['--no-sandbox', '--disable-gpu-rasterization', '--run-all-compositor-stages-before-draw']
 PRELUDE = r'''(() => {
  const NativeDate = Date, now = NativeDate.parse('2027-02-10T12:00:00.000Z');
  window.Date = class extends NativeDate { constructor(...a) { super(...(a.length?a:[now])); } static now(){return now;} };
@@ -32,7 +35,7 @@ def run(args):
     extra_params = {('rep','visit-questionnaire'):{'id':'client-1'},('client','needs-survey'): {}}
     results, screens = [], []
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path=args.chromium, args=['--no-sandbox'])
+        browser = pw.chromium.launch(executable_path=args.chromium, args=RENDER_ARGS)
         for app in args.apps.split(','):
             for width in [int(x) for x in args.widths.split(',')]:
                 page = browser.new_page(viewport={'width':width,'height':900},locale='ar-SA',timezone_id='UTC',reduced_motion='reduce',device_scale_factor=1)
@@ -85,7 +88,7 @@ def run(args):
                     (args.output/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
                 page.close()
         browser.close()
-    summary={'cases':len(results),'overflow':sum(x['diagnostics']['overflow'] for x in results),'renderErrors':sum(bool(x['pageErrors']) or x['diagnostics']['fallback'] for x in results),'axeExecuted':bool(args.axe),'axeViolations':sum(len(x['axe']['violations']) for x in results if x['axe']),'source':'real portable bundles; deterministic local demo fixtures; not backend acceptance'}
+    summary={'renderArgs':RENDER_ARGS,'cases':len(results),'overflow':sum(x['diagnostics']['overflow'] for x in results),'renderErrors':sum(bool(x['pageErrors']) or x['diagnostics']['fallback'] for x in results),'axeExecuted':bool(args.axe),'axeViolations':sum(len(x['axe']['violations']) for x in results if x['axe']),'source':'real portable bundles; deterministic local demo fixtures; not backend acceptance'}
     (args.output/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2))
     print(json.dumps(summary),flush=True)
     if args.strict and not args.axe: raise SystemExit('Strict audit requires axe; missing execution cannot pass.')

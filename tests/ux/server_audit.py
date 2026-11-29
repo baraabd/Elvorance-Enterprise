@@ -5,13 +5,13 @@ from __future__ import annotations
 import argparse,hashlib,json,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-from browser_audit import PRELUDE
+from browser_audit import PRELUDE, RENDER_ARGS
 
 def run(args):
     args.output.mkdir(parents=True,exist_ok=True)
     results=[]
     with sync_playwright() as p:
-        browser=p.chromium.launch(executable_path=args.chromium,args=['--no-sandbox'])
+        browser=p.chromium.launch(executable_path=args.chromium,args=RENDER_ARGS)
         for role in args.apps.split(','):
             for width in map(int,args.widths.split(',')):
                 page=browser.new_page(viewport={'width':width,'height':900},locale='ar-SA',timezone_id='UTC',reduced_motion='reduce',device_scale_factor=1)
@@ -41,7 +41,7 @@ def run(args):
                         print(role,name,width,state,'overflow' if diagnostics['overflow'] else 'fits','axe='+str(len(axe['violations'])),flush=True)
                 page.close()
         browser.close()
-    summary={'cases':len(results),'overflow':sum(r['diagnostics']['overflow'] for r in results),'pageErrors':sum(bool(r['pageErrors']) for r in results),'overlappingNavLabelCases':sum(bool(r['diagnostics']['overlappingNavLabels']) for r in results),'unexpectedRequests':sum(bool(r['unexpectedRequests']) for r in results),'axeViolations':sum(len(r['axe']['violations']) for r in results),'scope':'Actual server renderers; explicit test-only transport. No live authentication/backend acceptance.'}
+    summary={'renderArgs':RENDER_ARGS,'cases':len(results),'overflow':sum(r['diagnostics']['overflow'] for r in results),'pageErrors':sum(bool(r['pageErrors']) for r in results),'overlappingNavLabelCases':sum(bool(r['diagnostics']['overlappingNavLabels']) for r in results),'unexpectedRequests':sum(bool(r['unexpectedRequests']) for r in results),'axeViolations':sum(len(r['axe']['violations']) for r in results),'scope':'Actual server renderers; explicit test-only transport. No live authentication/backend acceptance.'}
     (args.output/'summary.json').write_text(json.dumps(summary,indent=2))
     print(json.dumps(summary),flush=True)
     if args.strict and any(summary[k] for k in ['overflow','pageErrors','axeViolations','unexpectedRequests','overlappingNavLabelCases']):raise SystemExit(1)

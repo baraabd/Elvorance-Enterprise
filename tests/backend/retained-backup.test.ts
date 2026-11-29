@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import {
   backupContext,
   backupEndpoint,
@@ -15,6 +18,7 @@ import {
 } from '../../infra/railway/preproduction/backup-storage.mts';
 import {
   assertBackupTarget,
+  readBoundedArchive,
   restoreDatabaseName,
 } from '../../infra/railway/preproduction/retained-backup.mts';
 import { stagingTarget } from '../../infra/railway/staging/target.mts';
@@ -207,5 +211,23 @@ test('retained backup: uploaded ciphertext must be retrieved byte-identically be
     );
   } finally {
     globalThis.fetch = original;
+  }
+});
+
+test('retained backup: archive reads are descriptor-bound and strictly size-limited', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'elvorance-backup-read-test-'));
+  const path = join(dir, 'archive.dump');
+  try {
+    await writeFile(path, 'test');
+    assert.deepEqual(await readBoundedArchive(path, 4), Buffer.from('test'));
+    await assert.rejects(readBoundedArchive(path, 3), /ARCHIVE_TOO_LARGE/);
+    await assert.rejects(readBoundedArchive(path, 0), /ARCHIVE_LIMIT_INVALID/);
+    await assert.rejects(readBoundedArchive(path, maximumObjectBytes + 1), /ARCHIVE_LIMIT_INVALID/);
+    // A directory cannot be mistaken for an archive; files are closed on refusal.
+    await assert.rejects(readBoundedArchive(dir, 4));
+    await rm(path);
+    await assert.rejects(readBoundedArchive(path, 4), /ENOENT/);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
 });

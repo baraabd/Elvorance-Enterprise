@@ -48,3 +48,32 @@ Rollback means restoring the previous reviewed **application build** only when i
 ## Remaining independent gates
 
 Repository administration access is needed to enforce `FULL-CI / required` and qualified review requirements. CODEOWNERS listing the author is not independent approval. Physical Android/iOS device runs require actual devices or an authorized real-device service and genuine protected signing material. Neither simulator artifacts nor this operations job satisfy those requirements. Keep the final release decision NO-GO until the exact integrated candidate has all required engineering, product, hosted, device and operational evidence and owner sign-off.
+
+## Initial CI findings and correction
+
+Initial PR25 head `a880f2e…` is retained as a failed verification attempt. CodeQL
+reported `js/file-system-race` for the path `stat`/`readFile` pair. The correction
+opens one descriptor (no symlink following), verifies a regular file, and enforces
+the 64 MiB limit throughout reads; a new cross-platform regression verifies exact
+size, oversize, invalid limit, directory and absent-file refusal. The Sprint09
+traceability matrix is regenerated from the reviewed current inventory, without
+changing feature-acceptance statuses or debt ceilings.
+
+The initial visual repeat failed on eight rounded-border pixels on
+`rep-messages-390.png` (maximum RGB delta 3), despite unchanged application code.
+The screenshots and failure are retained. The capture now requests CPU
+rasterization and completed compositor stages, identically for baseline,
+candidate and repeat. No pixel tolerance, baseline image, route, screenshot,
+accessibility rule or acceptance requirement was relaxed. Six separate local
+Chromium captures of that route were byte-identical; all 18 existing Python
+visual-gate regressions passed. The full exact-source CI rerun, not these local
+checks, remains authoritative. This screenshot profile is not GPU/device testing.
+
+Primary rendering references: Chromium `components/viz/common/switches.cc`
+(`run-all-compositor-stages-before-draw`) and `gpu/config/gpu_switches.cc`
+(`disable-gpu-rasterization`).
+
+Backup snapshot and advisory-lock queries use dedicated PostgreSQL connections,
+kept open for their complete scope. A pool's idle eviction must not invalidate an
+exported snapshot or release the job lock during object upload. Connection failure
+is fail-closed, not a reconnect/retry on another session.

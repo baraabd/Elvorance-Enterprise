@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "73bc0b23d77a98f5d5346f0e045ca8d7d51932ac1305c4038caee3aaf5e8e845",
+  "sourceDigest": "5e8265357273cdd93894d36dc0691366f3df2d9bf3bf8522790e40e1a01130e7",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -42500,6 +42500,67 @@
       ]
     },
     {
+      "id": "configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+      "apps": [],
+      "service": null,
+      "kind": "configuration",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 117,
+        "endLine": 117,
+        "fingerprint": "8adf4a9744d918398cb410f36907cae738de289d2405afbd5b416b1aa5a5b1e4"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "configuration:infra/railway/staging/bootstrap.mts:2ee868091d40:1",
       "apps": [],
       "service": "identity",
@@ -61084,6 +61145,329 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:infra/identity/verify.mts:e0da627d05bd:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-entry.mts",
+        "line": 4,
+        "endLine": 19,
+        "fingerprint": "784b2b08c1103d381ad99f4f5ba4ca76ba55a59852c81ecd9e641cda32b4ae98"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": [
+        "No source-reference test mapping discovered; required tests remain planned, not executed."
+      ]
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 62,
+        "endLine": 62,
+        "fingerprint": "5e9d9459e1ef1467d02af7d4e46909695cbcbfa79beed2303b307a0d9f845a05"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 61,
+        "endLine": 63,
+        "fingerprint": "b61e40dae23c70858b80aa5a5b4450cc2035c9c0b3041b3e888292d7a81bb2d9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 196,
+        "endLine": 196,
+        "fingerprint": "c9761b82690af4bba30a7396103e800dd90e2672dea4b3fdfef3fbce991e47f9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 343,
+        "endLine": 345,
+        "fingerprint": "007c460150a93a7acb563e478e09a0a81989c74d2ddacd24ed8e770bac2c856d"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -124317,6 +124701,136 @@
         },
         {
           "id": "PLANNED:e2e:search-filter:infra/identity/verify.mts:74843bb63855:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+      "apps": [],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 108,
+        "endLine": 108,
+        "fingerprint": "b835772844a8485ac538734add01934b6da724552205ea0e84779cc69df92429"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+      "apps": [],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 158,
+        "endLine": 158,
+        "fingerprint": "8431a726c7afb840c039518e6cc17e8b056eca75046a7bf7b1497fcf407f0914"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }

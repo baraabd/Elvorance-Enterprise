@@ -1,8 +1,10 @@
-import { chmod, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { chmod, mkdtemp, open, rm, writeFile } from 'node:fs/promises';
+import { constants } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { randomBytes } from 'node:crypto';
-import { adminUrl, command, pool, snapshot } from '../staging/recovery.mts';
+import { Client } from 'pg';
+import { adminUrl, command, snapshot } from '../staging/recovery.mts';
 import {
   domains,
   ensure,
@@ -59,6 +61,53 @@ export function restoreDatabaseName(runId: string, service: string): string {
   return `elvorance_restore_${runId.slice(0, 12)}_${service}`;
 }
 
+// Read through one opened descriptor, not a path stat/read pair. The limit is
+// enforced while reading as well, so growth cannot turn a small stat into an
+// unbounded allocation. Backup paths are inside a private per-run directory.
+export async function readBoundedArchive(
+  path: string,
+  limit: number = maximumObjectBytes,
+): Promise<Buffer> {
+  ensure(
+    Number.isSafeInteger(limit) && limit > 0 && limit <= maximumObjectBytes,
+    'BACKUP_ARCHIVE_LIMIT_INVALID',
+  );
+  const file = await open(path, constants.O_RDONLY | constants.O_NOFOLLOW | constants.O_NONBLOCK);
+  try {
+    const metadata = await file.stat();
+    ensure(metadata.isFile(), 'BACKUP_ARCHIVE_NOT_REGULAR');
+    ensure(metadata.size <= limit, 'BACKUP_ARCHIVE_TOO_LARGE');
+    const chunks: Buffer[] = [];
+    const buffer = Buffer.alloc(Math.min(64 * 1024, limit + 1));
+    let total = 0;
+    while (true) {
+      const { bytesRead } = await file.read(buffer, 0, buffer.length, null);
+      if (bytesRead === 0) break;
+      total += bytesRead;
+      ensure(total <= limit, 'BACKUP_ARCHIVE_TOO_LARGE');
+      chunks.push(Buffer.from(buffer.subarray(0, bytesRead)));
+    }
+    return Buffer.concat(chunks, total);
+  } finally {
+    await file.close();
+  }
+}
+
+// A snapshot and an advisory lock belong to one PostgreSQL connection. Use a
+// dedicated Client, not pool.query: an idle pooled connection may be retired
+// while pg_dump or object storage is working, even when the pool has size one.
+function databaseSession(url: URL): Client {
+  const client = new Client({
+    connectionString: url.href,
+    connectionTimeoutMillis: 10000,
+    statement_timeout: 20000,
+  });
+  // A lost connection remains failed; there is no silent reconnect or retry.
+  // Keep the original error out of logs because it can contain endpoint data.
+  client.on('error', () => undefined);
+  return client;
+}
+
 export async function retainedBackup() {
   assertBackupTarget();
   const startedAt = new Date().toISOString();
@@ -66,7 +115,7 @@ export async function retainedBackup() {
   const source = sourceRevision();
   const runId = randomBytes(12).toString('hex');
   const key = encryptionKey(process.env.BACKUP_ENCRYPTION_KEY);
-  const root = pool(adminUrl());
+  const root = databaseSession(adminUrl());
   const directory = await mkdtemp(join(tmpdir(), 'elvorance-retained-backup-'));
   await chmod(directory, 0o700);
   const created: string[] = [];
@@ -75,6 +124,7 @@ export async function retainedBackup() {
   let completed = false;
   let advisoryLocked = false;
   try {
+    await root.connect();
     advisoryLocked =
       (await root.query<{ acquired: boolean }>('SELECT pg_try_advisory_lock(74821024) AS acquired'))
         .rows[0]?.acquired === true;
@@ -109,7 +159,7 @@ export async function retainedBackup() {
       const service =
         item.name === 'railway' ? 'keycloak' : item.name.slice('elvorance_stg_'.length);
       const restored = restoreDatabaseName(runId, service);
-      const live = pool(adminUrl(item.name));
+      const live = databaseSession(adminUrl(item.name));
       const originalFile = join(directory, service + '.dump');
       const recoveredFile = join(directory, service + '.retrieved.dump');
       let before: Awaited<ReturnType<typeof snapshot>>;
@@ -119,6 +169,7 @@ export async function retainedBackup() {
         'ELVORANCE_BACKUP_PHASE ' + JSON.stringify({ runId, service, phase: 'snapshot-and-dump' }),
       );
       try {
+        await live.connect();
         await live.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');
         const size = (
           await live.query<{ bytes: string }>(
@@ -154,8 +205,7 @@ export async function retainedBackup() {
         await live.end();
       }
       await chmod(originalFile, 0o600);
-      ensure((await stat(originalFile)).size <= maximumObjectBytes, 'BACKUP_ARCHIVE_TOO_LARGE');
-      const plaintext = await readFile(originalFile);
+      const plaintext = await readBoundedArchive(originalFile);
       const plainHash = sha256(plaintext);
       const context = backupContext(item.name, runId);
       const encrypted = encryptBackup(plaintext, key, context);
@@ -200,8 +250,9 @@ export async function retainedBackup() {
         ['--exit-on-error', '--no-privileges', recoveredFile],
         adminUrl(restored),
       );
-      const restoredPool = pool(adminUrl(restored));
+      const restoredPool = databaseSession(adminUrl(restored));
       try {
+        await restoredPool.connect();
         const after = await snapshot(restoredPool);
         ensure(
           JSON.stringify(before) === JSON.stringify(after),
