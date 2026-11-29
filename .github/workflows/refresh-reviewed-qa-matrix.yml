@@ -1,0 +1,64 @@
+name: Refresh reviewed QA traceability
+on:
+  push:
+    branches: [engineering/refresh-qa-matrix-20261129]
+permissions:
+  contents: read
+jobs:
+  refresh:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/engineering/refresh-qa-matrix-20261129'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 8c99a0ed057113bf517b0959ea912c70cffd9837
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Regenerate the derived matrix without changing acceptance
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 8c99a0ed057113bf517b0959ea912c70cffd9837
+          npm install --global npm@11.19.0
+          npm ci --include=dev
+          node tooling/qa/sprint09-matrix.mts --write
+          node tooling/qa/sprint09-matrix.mts
+          npm run inventory:check
+          npm run check:format
+          test "$(git diff --name-only)" = docs/qa/sprint09/test-matrix.json
+          node --input-type=module - <<'JS'
+          import {readFileSync} from 'node:fs';
+          const matrix=JSON.parse(readFileSync('docs/qa/sprint09/test-matrix.json','utf8'));
+          if(matrix.individualFeatureAcceptance !== 'NOT_ESTABLISHED' || matrix.features.some(row=>row.executionStatus !== 'NOT_INDIVIDUALLY_VERIFIED')) throw new Error('Traceability must not manufacture executed acceptance.');
+          JS
+      - name: Publish isolated candidate only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          target=refs/heads/engineering/qa-matrix-candidate-20261129
+          test -z "$(git ls-remote --heads origin "$target")"
+          git add docs/qa/sprint09/test-matrix.json
+          tree=$(git write-tree)
+          git config user.name 'Elvorance engineering automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(printf '%s\n' 'chore(qa): regenerate source-bound matrix after staging repair' | git commit-tree "$tree" -p 8c99a0ed057113bf517b0959ea912c70cffd9837)
+          test "$(git diff --name-only 8c99a0ed057113bf517b0959ea912c70cffd9837 "$commit")" = docs/qa/sprint09/test-matrix.json
+          cat >/tmp/elv-askpass <<'SH'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'x-access-token' ;;
+            *Password*) printf '%s\n' "$GH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SH
+          chmod 700 /tmp/elv-askpass
+          GIT_ASKPASS=/tmp/elv-askpass GIT_TERMINAL_PROMPT=0 git push origin "$commit:$target"
+          rm /tmp/elv-askpass
+          printf 'COMMIT=%s\nTREE=%s\n' "$commit" "$tree"
