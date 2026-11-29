@@ -1,0 +1,85 @@
+name: Publish reviewed staging repair
+on:
+  push:
+    branches: [engineering/publish-staging-repair-20261129]
+permissions:
+  contents: read
+jobs:
+  materialize:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/engineering/publish-staging-repair-20261129'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 863cce8730fb6330a0db8736f5368092bbdd4f53
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Fetch and verify the exact reviewed patch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 863cce8730fb6330a0db8736f5368092bbdd4f53
+          mkdir -p /tmp/elv-publication
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --max-time 60 --retry 2 'https://sb-z5f72k22ooem.vercel.run/reviewed-repair-fe2c834c.patch.gz' -o /tmp/elv-publication/repair.patch.gz
+          echo 'fe2c834ccf46ff09dfdbaaded06398016be58cd7d1eb06fb8724514edb9cd0cd  /tmp/elv-publication/repair.patch.gz' | sha256sum -c -
+          gzip -dc /tmp/elv-publication/repair.patch.gz > /tmp/elv-publication/repair.patch
+          echo '8c5d7441b705559acdfa7c4ccea674b7bd13f0aff6f8ddf1bb7666d3fa91b4c1  /tmp/elv-publication/repair.patch' | sha256sum -c -
+          git apply --check /tmp/elv-publication/repair.patch
+          git apply --index /tmp/elv-publication/repair.patch
+          git diff --quiet HEAD -- .github/workflows docs/production/debt-baseline.json docs/production/full-ci-contract.json package-lock.json
+      - name: Regenerate only source-derived inventories and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --global npm@11.19.0
+          npm ci --include=dev > /tmp/elv-publication/npm-ci.log 2>&1
+          npm run inventory:write > /tmp/elv-publication/inventory.log 2>&1
+          npm run check:types > /tmp/elv-publication/types.log 2>&1
+          npm run check:boundaries > /tmp/elv-publication/boundaries.log 2>&1
+          npm run check:format > /tmp/elv-publication/format.log 2>&1
+          npm run build > /tmp/elv-publication/build.log 2>&1
+          npm test > /tmp/elv-publication/tests.tap 2>&1
+          npm run inventory:check > /tmp/elv-publication/inventory-check.log 2>&1
+          git diff --quiet HEAD -- .github/workflows docs/production/debt-baseline.json docs/production/full-ci-contract.json package-lock.json
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/ownership-dependency-map.json docs/production/feature-matrix.json docs/production/semantic-review.json docs/production/workflow-debt.json
+      - name: Publish new clean branch only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/engineering/publish-staging-repair-20261129
+          target=refs/heads/fix/staging-delivery-vercel-20261129
+          test -z "$(git ls-remote --heads origin "$target")"
+          git config user.name 'Elvorance engineering automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tree=$(git write-tree)
+          commit=$(printf '%s\n' 'fix(staging): budget-aware soak, final delivery acceptance and protected Vercel previews' | git commit-tree "$tree" -p 863cce8730fb6330a0db8736f5368092bbdd4f53)
+          test -z "$(git diff --name-only 863cce8730fb6330a0db8736f5368092bbdd4f53 "$commit" -- .github/workflows)"
+          cat > /tmp/elv-git-askpass <<'SH'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'x-access-token' ;;
+            *Password*) printf '%s\n' "$GH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SH
+          chmod 700 /tmp/elv-git-askpass
+          GIT_ASKPASS=/tmp/elv-git-askpass GIT_TERMINAL_PROMPT=0 git push origin "$commit:$target"
+          rm /tmp/elv-git-askpass
+          printf 'COMMIT=%s\nTREE=%s\nBRANCH=%s\n' "$commit" "$tree" "$target" | tee /tmp/elv-publication/published.txt
+          git diff --stat 863cce8730fb6330a0db8736f5368092bbdd4f53 "$commit" > /tmp/elv-publication/diff-stat.txt
+      - name: Preserve publication evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: staging-repair-publication-${{ github.run_id }}
+          path: /tmp/elv-publication/
+          if-no-files-found: error
+          retention-days: 7
