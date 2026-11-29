@@ -1,0 +1,70 @@
+name: Materialize reviewed browser OIDC fetch repair
+on:
+  push:
+    branches: [engineering/materialize-oidc-fetch-20261129]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/engineering/materialize-oidc-fetch-20261129'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 16e73180c9c3d8d5afb599ff273006beb2a16bbe
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Apply exact reviewed browser receiver fix
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 16e73180c9c3d8d5afb599ff273006beb2a16bbe
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --max-time 60 --retry 2 'https://sb-z5f72k22ooem.vercel.run/reviewed-oidc-fetch.patch.gz' -o /tmp/repair.patch.gz
+          echo '9c94d7344d1ab16453cbfe3bfbb9ef2b47f1d8c6839a3485785d4c9f441eed21  /tmp/repair.patch.gz' | sha256sum -c -
+          gzip -dc /tmp/repair.patch.gz > /tmp/repair.patch
+          echo '26ecface6863b448623e125b99b58d001d9f97cce62b84a4dbfe3eab9217e168  /tmp/repair.patch' | sha256sum -c -
+          git apply --check /tmp/repair.patch
+          git apply --index /tmp/repair.patch
+          npm install --global npm@11.19.0
+          npm ci --include=dev
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          npm run check:types
+          npm run check:boundaries
+          npm run check:format
+          npm run build
+          npm test
+          npm run inventory:check
+          node tooling/qa/sprint09-matrix.mts
+          git diff --quiet HEAD -- .github/workflows docs/production/debt-baseline.json docs/production/full-ci-contract.json package-lock.json
+      - name: Publish new clean candidate only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          target=refs/heads/engineering/oidc-fetch-candidate-20261129
+          test -z "$(git ls-remote --heads origin "$target")"
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/ownership-dependency-map.json docs/production/feature-matrix.json docs/production/semantic-review.json docs/production/workflow-debt.json docs/qa/sprint09/test-matrix.json
+          tree=$(git write-tree)
+          git config user.name 'Elvorance engineering automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(printf '%s\n' 'fix(auth): invoke native browser fetch without an illegal OIDC receiver' | git commit-tree "$tree" -p 16e73180c9c3d8d5afb599ff273006beb2a16bbe)
+          test -z "$(git diff --name-only 16e73180c9c3d8d5afb599ff273006beb2a16bbe "$commit" -- .github/workflows)"
+          cat >/tmp/elv-askpass <<'SH'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'x-access-token' ;;
+            *Password*) printf '%s\n' "$GH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SH
+          chmod 700 /tmp/elv-askpass
+          GIT_ASKPASS=/tmp/elv-askpass GIT_TERMINAL_PROMPT=0 git push origin "$commit:$target"
+          rm /tmp/elv-askpass
+          printf 'COMMIT=%s\nTREE=%s\n' "$commit" "$tree"
