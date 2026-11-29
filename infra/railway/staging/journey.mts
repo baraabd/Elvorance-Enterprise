@@ -10,11 +10,15 @@ import type {
   Visit,
 } from '../../../services/sales/src/domain/model.ts';
 import type { Project } from '../../../services/delivery/src/domain/model.ts';
-import type { Invoice } from '../../../services/billing/src/domain/model.ts';
+import type {
+  ContractAccount,
+  Invoice,
+  Payment,
+} from '../../../services/billing/src/domain/model.ts';
 import type { Notification } from '../../../services/communications/src/domain/model.ts';
 import { ensure, assertStaging, domains as serviceNames } from './target.mts';
 import { requiredValue } from './target.mts';
-import { createIdentityFixtures } from './identity-fixture.mts';
+import type { createIdentityFixtures } from './identity-fixture.mts';
 import { hostedHttp, idPath } from './http.mts';
 type Page<T> = { items: T[] };
 async function poll<T>(
@@ -458,5 +462,451 @@ export async function hostedJourney(
         currency: contract.currency,
       },
     },
+  };
+}
+
+/** Runs before destructive policy fixtures transfer ownership or revoke representative roles. */
+export async function hostedFinalDelivery(
+  identities: Awaited<ReturnType<typeof createIdentityFixtures>>,
+  flow: Pick<
+    Awaited<ReturnType<typeof hostedJourney>>,
+    'http' | 'admin' | 'rep' | 'client' | 'contract' | 'projects'
+  >,
+  tenantId: string,
+) {
+  assertStaging();
+  const { http, admin, rep, client, contract } = flow;
+  const checks: Array<{ name: string; passed: true }> = [];
+  const passed = (name: string) => {
+    checks.push({ name, passed: true });
+    console.log('ELVORANCE_DELIVERY_CHECK ' + name);
+  };
+  let project = requiredValue(
+    flow.projects.items[0],
+    'A persisted fulfillment project is required.',
+  );
+  const foreignAccount = await identities.create({
+    tenantId: tenantId + '-delivery-foreign',
+    roles: ['admin'],
+  });
+  const foreign = await identities.login(foreignAccount, 'admin');
+  const wrongAccount = await identities.create({
+    tenantId,
+    roles: ['client'],
+    clientId: 'ci-unrelated-customer',
+  });
+  const wrongClient = await identities.login(wrongAccount, 'client');
+  for (const session of [foreign, wrongClient]) {
+    await http.request('GET', `/v1/delivery/projects/${idPath(project.id)}`, {
+      session,
+      status: 404,
+    });
+  }
+  await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/complete`, {
+    session: admin,
+    body: { expectedVersion: project.version },
+    status: 409,
+  });
+  for (const session of [client, rep]) {
+    await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/complete`, {
+      session,
+      body: { expectedVersion: project.version },
+      status: 403,
+    });
+  }
+  await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/complete`, {
+    session: foreign,
+    body: { expectedVersion: project.version },
+    status: 404,
+  });
+  passed('project reads and completion reject foreign tenant, wrong client and unauthorized roles');
+
+  if (!project.milestones.length) {
+    project = await http.request<Project>(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones`,
+      {
+        session: admin,
+        body: {
+          expectedVersion: project.version,
+          title: 'CI synthetic delivery milestone',
+          dueOn: null,
+        },
+      },
+    );
+  }
+  const milestoneIds = project.milestones.map((milestone) => milestone.id);
+  for (const milestoneId of milestoneIds) {
+    await http.request(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}`,
+      {
+        session: client,
+        body: { expectedVersion: project.version, status: 'in_progress' },
+        status: 403,
+      },
+    );
+    await http.request(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}`,
+      {
+        session: admin,
+        body: { expectedVersion: project.version, status: 'done' },
+        status: 409,
+      },
+    );
+    const staleVersion = project.version;
+    project = await http.request<Project>(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}`,
+      {
+        session: admin,
+        body: { expectedVersion: project.version, status: 'in_progress' },
+      },
+    );
+    await http.request(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}`,
+      {
+        session: admin,
+        body: { expectedVersion: staleVersion, status: 'done' },
+        status: 409,
+      },
+    );
+    project = await http.request<Project>(
+      'POST',
+      `/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}`,
+      {
+        session: admin,
+        body: { expectedVersion: project.version, status: 'done' },
+      },
+    );
+  }
+  ensure(
+    project.milestones.every((milestone) => milestone.status === 'done') && project.progress < 100,
+    'Milestones alone must not falsely mark delivery complete.',
+  );
+  await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/complete`, {
+    session: admin,
+    body: { expectedVersion: project.version },
+    status: 409,
+  });
+  passed(
+    'ordered milestone transitions persist, stale updates fail and completion requires deliverables',
+  );
+
+  const submission = {
+    expectedVersion: project.version,
+    milestoneId: requiredValue(milestoneIds[0], 'A deliverable milestone is required.'),
+    title: 'CI synthetic product handover',
+    content:
+      'Synthetic staging product delivery evidence; this is not a real customer product or legal acceptance.',
+    url: null,
+  };
+  const submissionKey = randomUUID();
+  project = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables`,
+    {
+      session: admin,
+      body: submission,
+      key: submissionKey,
+    },
+  );
+  const submittedAgain = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables`,
+    {
+      session: admin,
+      body: submission,
+      key: submissionKey,
+    },
+  );
+  ensure(
+    submittedAgain.version === project.version && submittedAgain.deliverables.length === 1,
+    'Idempotent submission duplicated the deliverable.',
+  );
+  let deliverable = requiredValue(project.deliverables[0], 'Submitted deliverable missing.');
+  const initialReview = {
+    expectedVersion: project.version,
+    revision: deliverable.revision,
+    decision: 'approved',
+    feedback: '',
+  };
+  await http.request(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    { session: admin, body: initialReview, status: 403 },
+  );
+  await http.request(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    { session: rep, body: initialReview, status: 403 },
+  );
+  await http.request(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    {
+      session: wrongClient,
+      body: initialReview,
+      status: 404,
+    },
+  );
+  project = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    {
+      session: client,
+      body: {
+        ...initialReview,
+        decision: 'changes_requested',
+        feedback: 'CI synthetic revision requested before final approval.',
+      },
+    },
+  );
+  await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/complete`, {
+    session: admin,
+    body: { expectedVersion: project.version },
+    status: 409,
+  });
+  project = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/revise`,
+    {
+      session: admin,
+      body: {
+        expectedVersion: project.version,
+        title: submission.title,
+        content:
+          'Revised synthetic staging product delivery evidence; requested changes are explicitly represented in this second version.',
+        url: null,
+      },
+    },
+  );
+  deliverable = requiredValue(
+    project.deliverables.find((item) => item.id === deliverable.id),
+    'Revised deliverable missing.',
+  );
+  ensure(
+    deliverable.revision === 2 &&
+      deliverable.history.length === 1 &&
+      deliverable.status === 'pending',
+    'Revision history was not preserved.',
+  );
+  await http.request(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    {
+      session: client,
+      body: { ...initialReview, expectedVersion: project.version, revision: 1 },
+      status: 409,
+    },
+  );
+  const approvalBody = {
+    ...initialReview,
+    expectedVersion: project.version,
+    revision: deliverable.revision,
+  };
+  const approvalKey = randomUUID();
+  project = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    {
+      session: client,
+      body: approvalBody,
+      key: approvalKey,
+    },
+  );
+  const approvedAgain = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review`,
+    {
+      session: client,
+      body: approvalBody,
+      key: approvalKey,
+    },
+  );
+  ensure(
+    approvedAgain.version === project.version &&
+      project.deliverables.every((item) => item.status === 'approved'),
+    'Client approval was not stable under retry.',
+  );
+  passed(
+    'only the owning client reviews; requested revisions retain history and stale-revision approval is denied',
+  );
+
+  const completeBody = { expectedVersion: project.version };
+  const completeKey = randomUUID();
+  project = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/complete`,
+    {
+      session: admin,
+      body: completeBody,
+      key: completeKey,
+    },
+  );
+  const completedAgain = await http.request<Project>(
+    'POST',
+    `/v1/delivery/projects/${idPath(project.id)}/complete`,
+    {
+      session: admin,
+      body: completeBody,
+      key: completeKey,
+    },
+  );
+  ensure(
+    project.status === 'completed' &&
+      project.progress === 100 &&
+      project.completedAt &&
+      completedAgain.version === project.version,
+    'Final project completion did not persist idempotently.',
+  );
+  await http.request('POST', `/v1/delivery/projects/${idPath(project.id)}/deliverables`, {
+    session: admin,
+    body: { ...submission, expectedVersion: project.version },
+    status: 409,
+  });
+  for (const session of [admin, client, rep]) {
+    const reread = await http.request<Project>(
+      'GET',
+      `/v1/delivery/projects/${idPath(project.id)}`,
+      { session },
+    );
+    ensure(
+      reread.status === 'completed' &&
+        reread.progress === 100 &&
+        reread.deliverables.every((item) => item.status === 'approved'),
+      'Cross-role final delivery reread diverged.',
+    );
+  }
+  const account = await http.request<ContractAccount>(
+    'GET',
+    `/v1/billing/contracts/${idPath(contract.id)}/account`,
+    { session: client },
+  );
+  ensure(
+    account.totalMinor === contract.totalMinor && account.paidMinor === 0,
+    'Product delivery must not invent a payment or change the approved commercial total.',
+  );
+  passed(
+    'admin completion and final product state converge for all three roles without fabricating payment',
+  );
+  return {
+    scope:
+      'Hosted API final delivery with genuine OIDC and synthetic business data; not a browser or physical-device test',
+    checks,
+    passed: true,
+    milestones: project.milestones.length,
+    deliverables: project.deliverables.length,
+    projectStatus: project.status,
+    progress: project.progress,
+    paymentCollection: false,
+  };
+}
+
+/** This records synthetic ledger receipts only, never provider charges or real money movement. */
+export async function hostedLedgerSettlement(
+  flow: Pick<Awaited<ReturnType<typeof hostedJourney>>, 'http' | 'admin' | 'client' | 'contract'>,
+) {
+  assertStaging();
+  const { http, admin, client, contract } = flow;
+  const invoicePage = await http.request<Page<Invoice> & { nextCursor?: string | null }>(
+    'GET',
+    '/v1/billing/invoices?limit=100',
+    { session: client },
+  );
+  ensure(
+    !invoicePage.nextCursor &&
+      invoicePage.items.length === 2 &&
+      invoicePage.items.every((invoice) => invoice.contractId === contract.id),
+    'Unexpected or incomplete synthetic invoice collection.',
+  );
+  let paidTotal = 0;
+  let ledgerEntries = 0;
+  for (const original of invoicePage.items) {
+    let invoice = await http.request<Invoice>(
+      'GET',
+      `/v1/billing/invoices/${idPath(original.id)}`,
+      { session: admin },
+    );
+    const amountMinor = invoice.amountMinor - invoice.paidMinor;
+    ensure(amountMinor > 0, 'Synthetic receipt expects an outstanding balance.');
+    const body = {
+      expectedVersion: invoice.version,
+      requestId: 'stg-final-' + randomUUID(),
+      amountMinor,
+      method: 'bank_transfer',
+      reference: 'SYNTHETIC STAGING FINAL LEDGER ONLY - NO MONEY MOVEMENT',
+    };
+    const key = randomUUID();
+    const result = await http.request<{ invoice: Invoice; payment: Payment }>(
+      'POST',
+      `/v1/billing/invoices/${idPath(original.id)}/payments`,
+      { session: admin, body, key },
+    );
+    const replay = await http.request<{ invoice: Invoice; payment: Payment }>(
+      'POST',
+      `/v1/billing/invoices/${idPath(original.id)}/payments`,
+      { session: admin, body, key },
+    );
+    ensure(
+      replay.payment.id === result.payment.id && replay.invoice.version === result.invoice.version,
+      'Final receipt replay duplicated a ledger entry.',
+    );
+    invoice = await http.request<Invoice>('GET', `/v1/billing/invoices/${idPath(original.id)}`, {
+      session: client,
+    });
+    ensure(
+      invoice.status === 'paid' && invoice.paidMinor === invoice.amountMinor,
+      'Client invoice does not match the recorded ledger receipt.',
+    );
+    await http.request('POST', `/v1/billing/invoices/${idPath(original.id)}/payments`, {
+      session: admin,
+      body: {
+        ...body,
+        requestId: 'stg-overpay-' + randomUUID(),
+        expectedVersion: invoice.version,
+        amountMinor: 1,
+      },
+      status: 409,
+    });
+    const ledger = await http.request<Page<Payment> & { nextCursor?: string | null }>(
+      'GET',
+      `/v1/billing/invoices/${idPath(original.id)}/payments`,
+      { session: client },
+    );
+    ensure(
+      !ledger.nextCursor &&
+        new Set(ledger.items.map((payment) => payment.id)).size === ledger.items.length &&
+        ledger.items.reduce((sum, payment) => sum + payment.amountMinor, 0) === invoice.paidMinor,
+      'Ledger pagination, uniqueness or amount reconciliation failed.',
+    );
+    paidTotal += invoice.paidMinor;
+    ledgerEntries += ledger.items.length;
+  }
+  const account = await http.request<ContractAccount>(
+    'GET',
+    `/v1/billing/contracts/${idPath(contract.id)}/account`,
+    { session: client },
+  );
+  ensure(
+    account.totalMinor === contract.totalMinor &&
+      account.paidMinor === account.totalMinor &&
+      paidTotal === account.totalMinor,
+    'Final invoice/contract ledger balance differs.',
+  );
+  return {
+    scope: 'Synthetic ledger completion; no payment-provider charge or real collection',
+    invoices: invoicePage.items.length,
+    ledgerEntries,
+    totalMinor: account.totalMinor,
+    paidMinor: account.paidMinor,
+    outstandingMinor: account.totalMinor - account.paidMinor,
+    currency: account.currency,
+    idempotencyVerified: true,
+    overpaymentRejected: true,
+    paymentCollection: false,
+    passed: true,
   };
 }
