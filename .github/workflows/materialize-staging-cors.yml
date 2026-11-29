@@ -1,0 +1,69 @@
+name: Materialize reviewed staging CORS candidate
+on:
+  push:
+    branches: [engineering/materialize-staging-cors-20261129]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/engineering/materialize-staging-cors-20261129'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 8a0660f643531157a8fd0ac9cb72775de12bf27c
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Regenerate reviewed source evidence and run checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 8a0660f643531157a8fd0ac9cb72775de12bf27c
+          npm install --global npm@11.19.0
+          npm ci --include=dev
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          npm run check:types
+          npm run check:boundaries
+          npm run check:format
+          npm run build
+          npm test
+          npm run inventory:check
+          node tooling/qa/sprint09-matrix.mts
+          python3 - <<'PY'
+          import subprocess
+          expected={'docs/production/architecture-inventory.json','docs/production/data-flow-inventory.json','docs/production/ownership-dependency-map.json','docs/production/feature-matrix.json','docs/production/semantic-review.json','docs/production/workflow-debt.json','docs/qa/sprint09/test-matrix.json'}
+          actual=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert actual and actual <= expected, actual
+          PY
+      - name: Publish isolated candidate only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          target=refs/heads/engineering/staging-cors-candidate-20261129
+          test -z "$(git ls-remote --heads origin "$target")"
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/ownership-dependency-map.json docs/production/feature-matrix.json docs/production/semantic-review.json docs/production/workflow-debt.json docs/qa/sprint09/test-matrix.json
+          tree=$(git write-tree)
+          git config user.name 'Elvorance engineering automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(printf '%s\n' 'chore(qa): bind staging preview CORS source and complete acceptance matrix' | git commit-tree "$tree" -p 8a0660f643531157a8fd0ac9cb72775de12bf27c)
+          git diff --quiet 8a0660f643531157a8fd0ac9cb72775de12bf27c "$commit" -- .github/workflows docs/production/debt-baseline.json docs/production/full-ci-contract.json package-lock.json
+          cat >/tmp/elv-askpass <<'SH'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'x-access-token' ;;
+            *Password*) printf '%s\n' "$GH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SH
+          chmod 700 /tmp/elv-askpass
+          GIT_ASKPASS=/tmp/elv-askpass GIT_TERMINAL_PROMPT=0 git push origin "$commit:$target"
+          rm /tmp/elv-askpass
+          printf 'COMMIT=%s\nTREE=%s\n' "$commit" "$tree"
