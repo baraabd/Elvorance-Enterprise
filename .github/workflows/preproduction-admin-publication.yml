@@ -3,25 +3,137 @@ on:
   push:
     branches: ['chore/preproduction-admin-publication-20261129']
 permissions:
-  contents: read
+  contents: write
+  actions: read
 jobs:
-  export:
+  publish:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/chore/preproduction-admin-publication-20261129'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
-      - name: Fetch only reviewed public-source transfer
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 5d5a4807ecb7516a4e4b3b8efa77a08177108adb
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - name: Materialize reviewed source only
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p /tmp/admin-source
-          curl --fail --silent --show-error --proto '=https' --max-time 60 'https://app-e163a8ced48aa9d0.up.railway.app/59c43e0dbdb365e7deb3088197aa5237e8a3d135e4b6502a/admin.patch.gz' -o /tmp/admin-source/admin.patch.gz
-          echo 'dc4198dbd9131491d680af78945c2ec49af1d371db1d9aafc65d16ba65f806be  /tmp/admin-source/admin.patch.gz' | sha256sum --check
-          test "$(stat --format=%s /tmp/admin-source/admin.patch.gz)" = '22366'
-          gzip --decompress --stdout /tmp/admin-source/admin.patch.gz > /tmp/admin-source/admin.patch
-          echo 'fa9f4591203d801b2b8e6b755a622d5f29d02eaba04f51f846882aaa0615a248  /tmp/admin-source/admin.patch' | sha256sum --check
+          test "$(git rev-parse HEAD)" = '5d5a4807ecb7516a4e4b3b8efa77a08177108adb'
+          test "$(git rev-parse HEAD^{tree})" = 'd0f2aa789d76966d8a4dd9f0ca16e78371dfa96a'
+          gh api repos/baraabd/Elvorance-Enterprise/actions/artifacts/15305406408/zip > /tmp/admin.zip
+          echo 'e18958711331e00f06f86110dcc7098959524003b078b1d4423b6040998f661a  /tmp/admin.zip' | sha256sum --check
+          python3 - <<'PY'
+          import gzip,hashlib,pathlib,zipfile
+          with zipfile.ZipFile('/tmp/admin.zip') as archive:
+              data=archive.read('admin.patch.gz')
+          assert len(data)==22366
+          assert hashlib.sha256(data).hexdigest()=='dc4198dbd9131491d680af78945c2ec49af1d371db1d9aafc65d16ba65f806be'
+          patch=gzip.decompress(data)
+          assert hashlib.sha256(patch).hexdigest()=='fa9f4591203d801b2b8e6b755a622d5f29d02eaba04f51f846882aaa0615a248'
+          pathlib.Path('/tmp/admin.patch').write_bytes(patch)
+          PY
+          git apply --check /tmp/admin.patch
+          git apply --index /tmp/admin.patch
+          gh api repos/baraabd/Elvorance-Enterprise/git/blobs/fe853d9b2a934f50a09b8f803d6b78db6ec126f6 --jq .content | base64 --decode > /tmp/admin-extras.patch.gz
+          echo '473751d93b5ee44a958dddf059417ec6f6ebdc8aad4e38d77ebbcb317468eed9  /tmp/admin-extras.patch.gz' | sha256sum --check
+          gzip --decompress --stdout /tmp/admin-extras.patch.gz > /tmp/admin-extras.patch
+          git apply --check /tmp/admin-extras.patch
+          git apply --index /tmp/admin-extras.patch
+          python3 - <<'PY'
+          import json,subprocess,hashlib,pathlib
+          p=pathlib.Path('docs/production/semantic-bindings.json')
+          d=json.loads(p.read_text())
+          original=json.loads(subprocess.check_output(['git','show','HEAD:docs/production/semantic-bindings.json']))
+          name='apps/admin-web/src/server/workspace.ts'
+          previous=d['evidenceFiles'][name]
+          current=hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()
+          assert current=='19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a'
+          d['evidenceFiles'][name]=current
+          for row in d['bindings']:
+              if row['sourceFileSha256']==previous:
+                  assert name in row['evidencePaths'],row['featureId']
+                  row['sourceFileSha256']=current
+          order=list(original['evidenceFiles'])+[k for k in d['evidenceFiles'] if k not in original['evidenceFiles']]
+          d['evidenceFiles']={k:d['evidenceFiles'][k] for k in order}
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+          cat > /tmp/admin-files.json <<'JSON'
+          {
+            "apps/admin-web/src/server/api.ts": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3",
+            "apps/admin-web/src/server/forms.ts": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f",
+            "apps/admin-web/src/server/operations.ts": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22",
+            "apps/admin-web/src/server/quote-editor.ts": "f5049a25f2ff33900a73199bbd579cf8decd4cea2785ef5ba6d2332b1a8d4617",
+            "apps/admin-web/src/server/workspace.ts": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+            "docs/production/architecture-inventory.json": "59a3490e79c2738f90e9a3101a8789d5b1622dd13036ff6d0ec7559857574fea",
+            "docs/production/data-flow-inventory.json": "3bc4909aa1d47dabea60531d79487428be945467dbfc2a227d79f40fcc333eb3",
+            "docs/production/feature-matrix.json": "0637334a23c1b53337f4d33a5d5f437552685a35175a11b325411fcbb78efaeb",
+            "docs/production/ownership-dependency-map.json": "82e24a7d359224ef72b347c294598d671323f493582bb917d4ac3716a7c77c92",
+            "docs/production/semantic-bindings.json": "17a5249985adc23f1d763104362e2d26c88ed6573beb93e4a3574638c99ba57a",
+            "docs/production/semantic-review.json": "ae2eef6a891327194d1517f122364d5d041b88401d0ae87acdd5772259dc69b9",
+            "docs/production/workflow-debt.json": "ddc86ec3fb0bf2ba240bb7ef7d4c1ec62b4ef1e2b5f463e50f298be0795b1201",
+            "docs/qa/sprint09/test-matrix.json": "97f96bee64223c451eeef512baa821c69122d652e800daf7b30fb7e7c2cdc667",
+            "docs/releases/preproduction-20261129/ADMIN.md": "a5eb6d207b0308c5fbed5ad091ce4266da5dd43625c3e1a21d5ba7b5d8585c6d",
+            "docs/sprints/sprint-05/ACCEPTANCE-MATRIX.md": "07446f7f7c561b3a20c07177cfa0adc30622847d5ea33c07159ae6d32488526a",
+            "docs/sprints/sprint-05/acceptance-matrix.json": "958527511cb03e3eedefb7b67db1e793cdef25a7dc65e79ec77c50326eadd0de",
+            "tests/admin/admin.test.ts": "f8005a47df22afcd4ae2211d1c5b2c2ea20144249ca2fdcc9aa613009f6f80dc",
+            "tests/admin/e2e.ts": "41cfb9d617b5f8285dba383df82355536ab5f4da597a0f054293fb66980271f7"
+          }
+          JSON
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: node_modules/.bin/prettier --write docs/production/semantic-bindings.json && npm run inventory:write && node tooling/qa/sprint09-matrix.mts --write
+      - name: Verify all reviewed bytes and changed paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add apps/admin-web/src/server docs/production docs/qa/sprint09/test-matrix.json docs/releases/preproduction-20261129/ADMIN.md docs/sprints/sprint-05 tests/admin
+          python3 - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          expected=json.loads(pathlib.Path('/tmp/admin-files.json').read_text())
+          actual=set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())
+          assert actual==set(expected),{'unexpected':sorted(actual-set(expected)),'missing':sorted(set(expected)-actual)}
+          for name,digest in expected.items():
+              assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==digest,name
+          print('Verified all 18 authored and regenerated files; no helper workflow in product tree.')
+          PY
+      - run: npm run check:types && npm run check:boundaries && npm run check:format && npm run inventory:check && node tooling/qa/sprint09-matrix.mts
+      - run: npm run build
+      - name: Run existing and added tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/admin-publication
+          npm test | tee /tmp/admin-publication/tests.tap
+          node tooling/production/security-source.mts
+      - name: Publish to a transport-only branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '5d5a4807ecb7516a4e4b3b8efa77a08177108adb'
+          git diff --exit-code
+          gh auth setup-git
+          test -z "$(git ls-remote --heads origin refs/heads/chore/preproduction-admin-verified-20261129)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'feat(admin): connect request and metadata workflows with authorized selectors'
+          git push origin HEAD:refs/heads/chore/preproduction-admin-verified-20261129
+          git rev-parse HEAD HEAD^{tree} | tee /tmp/admin-publication/source-identity.txt
+          cp /tmp/admin-files.json /tmp/admin-publication/reviewed-files.json
+          git archive --format=zip --output=/tmp/admin-publication/integrated-source.zip HEAD
+          sha256sum /tmp/admin-publication/integrated-source.zip > /tmp/admin-publication/source.sha256
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
         with:
-          name: preproduction-admin-source-transfer
-          path: /tmp/admin-source/
-          if-no-files-found: error
-          retention-days: 1
+          name: preproduction-admin-publication-evidence
+          path: /tmp/admin-publication/
+          if-no-files-found: warn
+          retention-days: 7
