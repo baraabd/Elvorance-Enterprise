@@ -1,0 +1,27 @@
+name: Preproduction Admin reviewed publication
+on:
+  push:
+    branches: ['chore/preproduction-admin-publication-20261129']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch only reviewed public-source transfer
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/admin-source
+          curl --fail --silent --show-error --proto '=https' --max-time 60 'https://app-e163a8ced48aa9d0.up.railway.app/59c43e0dbdb365e7deb3088197aa5237e8a3d135e4b6502a/admin.patch.gz' -o /tmp/admin-source/admin.patch.gz
+          echo 'dc4198dbd9131491d680af78945c2ec49af1d371db1d9aafc65d16ba65f806be  /tmp/admin-source/admin.patch.gz' | sha256sum --check
+          test "$(stat --format=%s /tmp/admin-source/admin.patch.gz)" = '22366'
+          gzip --decompress --stdout /tmp/admin-source/admin.patch.gz > /tmp/admin-source/admin.patch
+          echo 'fa9f4591203d801b2b8e6b755a622d5f29d02eaba04f51f846882aaa0615a248  /tmp/admin-source/admin.patch' | sha256sum --check
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: preproduction-admin-source-transfer
+          path: /tmp/admin-source/
+          if-no-files-found: error
+          retention-days: 1
