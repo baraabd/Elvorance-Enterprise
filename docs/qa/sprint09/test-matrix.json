@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "d365980fcfeb2d8784f707dc02fa9ca196be0d8d198622db3e705e5ee7990f0d",
+  "sourceDigest": "01ab049c11dcce0eaa9ceb21f6b621f06a71f6a2ca3ee4f7ca7a1dfa64e9a657",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -79622,6 +79622,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79629,6 +79630,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79685,6 +79687,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79692,6 +79695,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79721,7 +79725,7 @@
       "remainingGaps": []
     },
     {
-      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+      "id": "failure-state:services/api-gateway/src/infrastructure/cors.ts:7cffee0e8071:1",
       "apps": [],
       "service": "api-gateway",
       "kind": "failure-state",
@@ -79730,7 +79734,7 @@
         "path": "services/api-gateway/src/infrastructure/cors.ts",
         "line": 18,
         "endLine": 28,
-        "fingerprint": "c1fa5faf15667049b594f13891c5477f733a10b39eb6f561e525e40ae67ce727"
+        "fingerprint": "3d2d5bc15c9ae4a82a8e8dc5a23af9bc9fef08667b0cdd3792d3036d1163534c"
       },
       "endpoints": [],
       "authorization": {
@@ -79748,6 +79752,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79755,6 +79760,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79764,17 +79770,17 @@
       },
       "requiredTests": [
         {
-          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/infrastructure/cors.ts:7cffee0e8071:1",
           "scope": "contract",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         },
         {
-          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/infrastructure/cors.ts:7cffee0e8071:1",
           "scope": "integration",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         },
         {
-          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:9a3badc1b9d2:1",
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/infrastructure/cors.ts:7cffee0e8071:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -79811,6 +79817,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -79818,6 +79825,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -129502,6 +129510,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129509,6 +129518,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129565,6 +129575,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129572,6 +129583,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129628,6 +129640,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129635,6 +129648,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129691,6 +129705,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129698,6 +129713,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129754,6 +129770,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129761,6 +129778,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129817,6 +129835,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129824,6 +129843,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129880,6 +129900,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129887,6 +129908,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129943,6 +129965,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -129950,6 +129973,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -130006,6 +130030,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -130013,6 +130038,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -130069,6 +130095,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -130076,6 +130103,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/preview-origins.test.ts:05608865ccc7:1",
           "T:tests/backend/preview-origins.test.ts:0662182fe540:1",
           "T:tests/backend/preview-origins.test.ts:1392463c8ce3:1",
           "T:tests/backend/preview-origins.test.ts:1c57deb03f81:1",
@@ -132409,6 +132437,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",
@@ -132416,6 +132445,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/staging-cors-config.test.ts:75bfc279c8ab:1",
           "T:tests/backend/staging-cors-config.test.ts:99f9284b3f66:1",
           "T:tests/backend/staging-cors-config.test.ts:aa9061b67c7f:1",
           "T:tests/backend/staging-cors-config.test.ts:cda935cc6829:1",

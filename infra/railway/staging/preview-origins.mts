@@ -24,8 +24,8 @@ export function parsePreviewOrigins(raw: string | undefined): PreviewOrigins {
       ensure(
         typeof origin === 'string' &&
           new RegExp(
-            '^https://elvorance-staging-' +
-              role +
+            '^https://' +
+              (role === 'rep' ? 'elvorance-staging(?:-rep)?' : 'elvorance-staging-' + role) +
               '-[a-z0-9]+-baraa-abdullatifs-projects\\.vercel\\.app$',
           ).test(origin),
         'Only exact approved project/team preview origins are allowed.',

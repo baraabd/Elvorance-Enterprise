@@ -111,3 +111,11 @@ test('preview identity reconciliation refuses unsafe client policy before writin
   );
   assert.equal(writes, 0);
 });
+
+test('the observed shortened representative hostname remains an exact rep-only identity origin', () => {
+  const short = 'https://elvorance-staging-4h1gskanr-baraa-abdullatifs-projects.vercel.app';
+  assert.deepEqual(parsePreviewOrigins(JSON.stringify({ rep: [short] })), { rep: [short] });
+  for (const role of ['admin', 'client'])
+    assert.throws(() => parsePreviewOrigins(JSON.stringify({ [role]: [short] })));
+  assert.throws(() => parsePreviewOrigins(JSON.stringify({ rep: [short + '/*'] })));
+});

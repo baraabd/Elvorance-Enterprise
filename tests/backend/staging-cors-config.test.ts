@@ -57,3 +57,14 @@ test('preview CORS rejects wildcards, unrelated hosts, credentials, paths and ov
   ])
     assert.throws(() => gatewayOriginsFromEnv({ ...env, STAGING_VERCEL_CORS_ORIGINS: value }));
 });
+
+test('the observed shortened representative hostname is one exact additional CORS origin', () => {
+  const short = 'https://elvorance-staging-4h1gskanr-baraa-abdullatifs-projects.vercel.app';
+  assert.deepEqual(gatewayOriginsFromEnv({ ...env, STAGING_VERCEL_CORS_ORIGINS: short }), [
+    'https://existing.example',
+    'capacitor://localhost',
+    'https://localhost',
+    short,
+  ]);
+  assert.throws(() => gatewayOriginsFromEnv({ ...env, STAGING_VERCEL_CORS_ORIGINS: short + '/*' }));
+});

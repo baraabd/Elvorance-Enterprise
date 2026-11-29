@@ -69,3 +69,13 @@ test('Vercel routes preserve filesystem assets and explicitly resolve only the O
   assert.equal(headers.headers['cache-control'], 'no-store');
   assert.match(headers.headers['content-security-policy'], /frame-ancestors 'none'/);
 });
+
+test('Vercel representative builds accept its observed shortened project hostname only for rep', () => {
+  const host = 'elvorance-staging-4h1gskanr-baraa-abdullatifs-projects.vercel.app';
+  const config = vercelStagingConfig({ ...base, ELVORANCE_WEB_ROLE: 'rep', VERCEL_URL: host });
+  assert.equal(config.publicConfig.auth.redirectUri, 'https://' + host + '/callback');
+  for (const role of ['admin', 'client'])
+    assert.throws(() =>
+      vercelStagingConfig({ ...base, ELVORANCE_WEB_ROLE: role, VERCEL_URL: host }),
+    );
+});

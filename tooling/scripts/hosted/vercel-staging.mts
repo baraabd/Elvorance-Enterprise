@@ -18,7 +18,9 @@ export function vercelStagingConfig(env: Readonly<Record<string, string | undefi
   ensure(/^[a-f0-9]{40}$/.test(source), 'Exact Git source SHA required.');
   const host = env.VERCEL_URL ?? '';
   const pattern = new RegExp(
-    '^elvorance-staging-' + role + '-[a-z0-9]+-baraa-abdullatifs-projects\\.vercel\\.app$',
+    '^' +
+      (role === 'rep' ? 'elvorance-staging(?:-rep)?' : 'elvorance-staging-' + role) +
+      '-[a-z0-9]+-baraa-abdullatifs-projects\\.vercel\\.app$',
   );
   ensure(
     pattern.test(host),

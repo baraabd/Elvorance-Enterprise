@@ -20,7 +20,7 @@ export function gatewayOriginsFromEnv(env: Readonly<Record<string, string | unde
     extra.length > 15 ||
     extra.some(
       (origin) =>
-        !/^https:\/\/elvorance-staging-(admin|client|rep)-[a-z0-9]+-baraa-abdullatifs-projects\.vercel\.app$/.test(
+        !/^https:\/\/elvorance-staging(?:-(?:admin|client|rep))?-[a-z0-9]+-baraa-abdullatifs-projects\.vercel\.app$/.test(
           origin,
         ),
     )
