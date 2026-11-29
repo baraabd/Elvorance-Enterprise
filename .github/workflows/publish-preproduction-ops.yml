@@ -12,51 +12,48 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: 63a266cfcc8c968a65e8b61237494f71ef8ad4a7
+          ref: a880f2e2ebc5a75c5597739eea6811eb0ce16f4c
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 24.22.1
           cache: npm
-      - name: Materialize reviewed patch only
+      - name: Materialize reviewed source patch only
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = '63a266cfcc8c968a65e8b61237494f71ef8ad4a7'
-          test "$(git rev-parse HEAD^{tree})" = '7b11c96935ee3daaf3e2f2dcc0b87c6c7a62ecf1'
-          gh api repos/baraabd/Elvorance-Enterprise/git/blobs/52341ba1106b316ba06e0d55fb095c71f7eb2a9f --jq .content | base64 --decode > /tmp/ops.patch.gz
-          echo 'cc422a0103146c5e2e9d126c78b47819b97fe745964d63429b40369ddc09ca96  /tmp/ops.patch.gz' | sha256sum --check
+          test "$(git rev-parse HEAD)" = 'a880f2e2ebc5a75c5597739eea6811eb0ce16f4c'
+          test "$(git rev-parse HEAD^{tree})" = 'e107b7b4a174047b3a5b1ff33ead641d72cbcdef'
+          gh api repos/baraabd/Elvorance-Enterprise/git/blobs/1910364b0b057117c384db1c0a610e725743a644 --jq .content | base64 --decode > /tmp/ops.patch.gz
+          echo '14179cfa97290f1a786d466aee6cc8be55dd6bd069763865e5773a723dea1e74  /tmp/ops.patch.gz' | sha256sum --check
           gzip --decompress --stdout /tmp/ops.patch.gz > /tmp/ops.patch
           git apply --check /tmp/ops.patch
           git apply --index /tmp/ops.patch
           cat > /tmp/ops-files.json <<'JSON'
           {
-            "docs/production/architecture-inventory.json": "475d1f3bb88e4bfb0ef99e7a03395dfd4fa56e7e4d17a6ee12f7c93c4baa2819",
-            "docs/production/data-flow-inventory.json": "f4548f6f7d40791e89cc58771f7390b32e1b6a97d5e03c7a495a149dcbc47d45",
-            "docs/production/feature-matrix.json": "59a1b02f004f72294707f8e4e75676d563045e9f8b96f88e44cb453000df8d36",
-            "docs/production/ownership-dependency-map.json": "0f4ab4af504b63710cf1647dce8ee69f6e468c966bf1e278353d8e06c7ff78c5",
-            "docs/production/semantic-review.json": "066ebc1f2f3ee6134b4e619fc8decc23c16a794bdcd8b3b57705e94304d9ecb5",
-            "docs/production/workflow-debt.json": "6f1968ae64ce13adf92a10f908eedc9055b1c572415e3f4c67dd81b87d5cd0cc",
-            "docs/releases/preproduction-20261129/OPERATIONS.md": "0c6c6ada57a40099b42542f0f50e00c82286202827f1024d46c7fd49e9e2c50f",
-            "infra/railway/preproduction/backup-entry.mts": "b61619f0b92dad223fd08312d0c0382c1db8d78538cb7de481203d009c5e4519",
-            "infra/railway/preproduction/backup-storage.mts": "0c6cac5a022e3a3e869b4aae2f62a2632d5c8fac5be8ae5e9723d607e1ed6365",
-            "infra/railway/preproduction/retained-backup.mts": "02b33c427b506650595b8dd8efaf7f605b94235ecafd317faf8cbeefdd7bc145",
-            "infra/railway/retained-backup.Dockerfile": "8a2f760fe596137ed477963932ea32a6f878913e2520efe941f7963b162e1bae",
-            "tests/backend/retained-backup.test.ts": "0719a118addcbe0abaaeb7545b6b5a7a359a35cfb0c6dc9ce64aa449554711a8",
-            "tooling/scripts/hosted/build-backup.mts": "0949d6f3f46e3b081cde72904dc8900a898dcecfe82e03120805b6ab7182caf6",
-            "tooling/scripts/hosted/build-ops.mts": "12a8b4f41df72e5202c53489f679482a059a2329d33de4a2dfc3bafe39180510"
+            "docs/production/architecture-inventory.json": "d982d5d47cc88c44fb152c7734462fcfd32ccc3769a27f8242cd975cab227f18",
+            "docs/production/data-flow-inventory.json": "1d142b5e50e3e6cba666cb7761f233d0938a44f983c14bfc3b00dd8eeb1df717",
+            "docs/production/feature-matrix.json": "1c1c466bd22d2876ee385b631c497e8a36fbd5a055187fee0f02f5122c4bac60",
+            "docs/production/ownership-dependency-map.json": "58c4685e03e43299c6a1af16dd104619674ee82d0b7fcec6d9eb348fa68f21d2",
+            "docs/production/semantic-review.json": "ac0695f11ea618747ff9169718e64418fbb9c41d64234aec1503f1c27226ac89",
+            "docs/qa/sprint09/test-matrix.json": "ee7a5bcaa8b8ee169ed57009b45620e2a5e0a366b68f2326d2bd4029a1dc79cc",
+            "docs/releases/preproduction-20261129/OPERATIONS.md": "943fb2756ae5e720d4d26ad09469a5eda41783320eba3a7110a96ce51a9ca0b6",
+            "infra/railway/preproduction/retained-backup.mts": "0db9cc1c41abe919481351eff83453d546e7db2cd160a99f8593f752cd22fca4",
+            "tests/backend/retained-backup.test.ts": "ae38e27893f5f70e0e21a33561446776749cd843e5b1e28a61800a13ba1b66cc",
+            "tests/ux/browser_audit.py": "a24fba8a888b29eee9d861869c849a7942c79574730f30f93593dd6d04820d4d",
+            "tests/ux/server_audit.py": "375fb5c04add9e85a80e57a811cde2591df4fafc3f43492361cda10357b60603"
           }
           JSON
       - run: npm install --global npm@11.19.0
       - run: npm ci
-      - run: npm run inventory:write
-      - name: Verify all reviewed bytes and changed paths
+      - run: npm run inventory:write && node tooling/qa/sprint09-matrix.mts --write
+      - name: Verify reviewed files and generated matrix
         shell: bash
         run: |
           set -euo pipefail
-          git add docs/production
+          git add docs/production docs/qa/sprint09/test-matrix.json
           python3 - <<'PY'
           import hashlib,json,pathlib,subprocess
           expected=json.loads(pathlib.Path('/tmp/ops-files.json').read_text())
@@ -64,9 +61,9 @@ jobs:
           assert actual == set(expected), {'unexpected':sorted(actual-set(expected)), 'missing':sorted(set(expected)-actual)}
           for name,digest in expected.items():
               assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==digest,name
-          print('Verified all 14 reviewed source/inventory files; no helper workflow in product tree.')
+          print('Verified all 11 reviewed files; no baselines or gate thresholds modified.')
           PY
-      - run: npm run check:types && npm run check:boundaries && npm run check:format && npm run inventory:check
+      - run: npm run check:types && npm run check:boundaries && npm run check:format && npm run inventory:check && node tooling/qa/sprint09-matrix.mts
       - run: npm run build && node tooling/scripts/hosted/build-ops.mts
       - name: Run existing and added tests
         shell: bash
@@ -75,28 +72,29 @@ jobs:
           mkdir -p /tmp/ops-publication
           npm test | tee /tmp/ops-publication/tests.tap
           node tooling/production/security-source.mts
-      - name: Publish only a new non-deploying feature branch
+          python3 -m unittest discover -s tests/ux -p 'test_*.py'
+      - name: Publish reviewed object to transport-only ref
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = '63a266cfcc8c968a65e8b61237494f71ef8ad4a7'
+          test "$(git rev-parse HEAD)" = 'a880f2e2ebc5a75c5597739eea6811eb0ce16f4c'
           git diff --exit-code
           gh auth setup-git
-          test -z "$(git ls-remote --heads origin refs/heads/fix/preproduction-ops-20261129)"
+          test -z "$(git ls-remote --heads origin refs/heads/chore/preproduction-ops-verified-20261129)"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'feat(ops): retained encrypted staging backups and isolated restore verification'
-          git push origin HEAD:refs/heads/fix/preproduction-ops-20261129
-          git rev-parse HEAD HEAD^{tree} > /tmp/ops-publication/source-identity.txt
+          git commit -m 'fix(ops): bounded archive handle and deterministic browser verification'
+          git push origin HEAD:refs/heads/chore/preproduction-ops-verified-20261129
+          git rev-parse HEAD HEAD^{tree} | tee /tmp/ops-publication/source-identity.txt
           cp /tmp/ops-files.json /tmp/ops-publication/reviewed-files.json
           git archive --format=zip --output=/tmp/ops-publication/operational-source.zip HEAD
           sha256sum /tmp/ops-publication/operational-source.zip > /tmp/ops-publication/source.sha256
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: preproduction-ops-publication-evidence
+          name: preproduction-ops-ci-fix-evidence
           path: /tmp/ops-publication/
           if-no-files-found: warn
           retention-days: 7
