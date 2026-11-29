@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: 24.22.1
           cache: npm
-      - name: Materialize reviewed source patch only
+      - name: Materialize reviewed source only
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -31,16 +31,59 @@ jobs:
           gzip --decompress --stdout /tmp/ops.patch.gz > /tmp/ops.patch
           git apply --check /tmp/ops.patch
           git apply --index /tmp/ops.patch
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('infra/railway/preproduction/retained-backup.mts')
+          s=p.read_text()
+          def replace(old,new):
+              global s
+              assert s.count(old)==1,old
+              s=s.replace(old,new)
+          replace("import { adminUrl, command, pool, snapshot } from '../staging/recovery.mts';", "import { Client } from 'pg';\nimport { adminUrl, command, snapshot } from '../staging/recovery.mts';")
+          replace('export async function retainedBackup() {', '''// A snapshot and an advisory lock belong to one PostgreSQL connection. Use a
+          // dedicated Client, not pool.query: an idle pooled connection may be retired
+          // while pg_dump or object storage is working, even when the pool has size one.
+          function databaseSession(url: URL): Client {
+            const client = new Client({
+              connectionString: url.href,
+              connectionTimeoutMillis: 10000,
+              statement_timeout: 20000,
+            });
+            // A lost connection remains failed; there is no silent reconnect or retry.
+            // Keep the original error out of logs because it can contain endpoint data.
+            client.on('error', () => undefined);
+            return client;
+          }
+
+          export async function retainedBackup() {''')
+          replace('const root = pool(adminUrl());','const root = databaseSession(adminUrl());')
+          replace('  try {\n    advisoryLocked =','  try {\n    await root.connect();\n    advisoryLocked =')
+          replace('const live = pool(adminUrl(item.name));','const live = databaseSession(adminUrl(item.name));')
+          replace("      try {\n        await live.query('BEGIN", "      try {\n        await live.connect();\n        await live.query('BEGIN")
+          replace('const restoredPool = pool(adminUrl(restored));','const restoredPool = databaseSession(adminUrl(restored));')
+          replace('      try {\n        const after = await snapshot(restoredPool);','      try {\n        await restoredPool.connect();\n        const after = await snapshot(restoredPool);')
+          p.write_text(s)
+          p=Path('infra/railway/staging/recovery.mts')
+          s=p.read_text().replace("import { Pool } from 'pg';", "import { Pool, type Client } from 'pg';").replace('export async function snapshot(db: Pool) {','export async function snapshot(db: Pool | Client) {')
+          p.write_text(s)
+          p=Path('docs/releases/preproduction-20261129/OPERATIONS.md')
+          p.write_text(p.read_text()+'''\nBackup snapshot and advisory-lock queries use dedicated PostgreSQL connections,
+          kept open for their complete scope. A pool's idle eviction must not invalidate an
+          exported snapshot or release the job lock during object upload. Connection failure
+          is fail-closed, not a reconnect/retry on another session.
+          ''')
+          PY
           cat > /tmp/ops-files.json <<'JSON'
           {
-            "docs/production/architecture-inventory.json": "d982d5d47cc88c44fb152c7734462fcfd32ccc3769a27f8242cd975cab227f18",
-            "docs/production/data-flow-inventory.json": "1d142b5e50e3e6cba666cb7761f233d0938a44f983c14bfc3b00dd8eeb1df717",
-            "docs/production/feature-matrix.json": "1c1c466bd22d2876ee385b631c497e8a36fbd5a055187fee0f02f5122c4bac60",
-            "docs/production/ownership-dependency-map.json": "58c4685e03e43299c6a1af16dd104619674ee82d0b7fcec6d9eb348fa68f21d2",
-            "docs/production/semantic-review.json": "ac0695f11ea618747ff9169718e64418fbb9c41d64234aec1503f1c27226ac89",
-            "docs/qa/sprint09/test-matrix.json": "ee7a5bcaa8b8ee169ed57009b45620e2a5e0a366b68f2326d2bd4029a1dc79cc",
-            "docs/releases/preproduction-20261129/OPERATIONS.md": "943fb2756ae5e720d4d26ad09469a5eda41783320eba3a7110a96ce51a9ca0b6",
-            "infra/railway/preproduction/retained-backup.mts": "0db9cc1c41abe919481351eff83453d546e7db2cd160a99f8593f752cd22fca4",
+            "docs/production/architecture-inventory.json": "e46943ec0a9bf9f9c0656b7e38f875b54aabd82090c5a1cd89365dfc036cb771",
+            "docs/production/data-flow-inventory.json": "23f7f99cc4d00eea8bc75f5d09f61f8aaadbdd026b5b3f098b98bf693c92316c",
+            "docs/production/feature-matrix.json": "3f15d5288020f59ff8583cf979bd70a42ddefa61961beea48cf8fdcad43c861b",
+            "docs/production/ownership-dependency-map.json": "6ecd01cd978c28768d2f959dfddec98ac8dd48d60d4d556272bba361cfe22ba5",
+            "docs/production/semantic-review.json": "292022bf34c19e579a4179dd8ff20dabdd9a48f1a3a03afededbde1f41973ce5",
+            "docs/qa/sprint09/test-matrix.json": "563fd8c0bbf9510e7eefa63f0f6380479eb630a92fb6272b10359a217073e80c",
+            "docs/releases/preproduction-20261129/OPERATIONS.md": "ed4a0c0d43c1390c74986e6e1361093551a41e1ee26efd24fde8d2933f7fed9c",
+            "infra/railway/preproduction/retained-backup.mts": "5b4cedbedbe1d2ef700ffa834ecb664864b7c0d87862bde6f1ff3032a692a405",
+            "infra/railway/staging/recovery.mts": "b802b7ea54f3231dc0062b8cef1973337c0b88af24077b6bfe2a0aedce7023bd",
             "tests/backend/retained-backup.test.ts": "ae38e27893f5f70e0e21a33561446776749cd843e5b1e28a61800a13ba1b66cc",
             "tests/ux/browser_audit.py": "a24fba8a888b29eee9d861869c849a7942c79574730f30f93593dd6d04820d4d",
             "tests/ux/server_audit.py": "375fb5c04add9e85a80e57a811cde2591df4fafc3f43492361cda10357b60603"
@@ -53,7 +96,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add docs/production docs/qa/sprint09/test-matrix.json
+          git add docs/production docs/qa/sprint09/test-matrix.json docs/releases/preproduction-20261129/OPERATIONS.md infra/railway/preproduction/retained-backup.mts infra/railway/staging/recovery.mts
           python3 - <<'PY'
           import hashlib,json,pathlib,subprocess
           expected=json.loads(pathlib.Path('/tmp/ops-files.json').read_text())
@@ -61,10 +104,12 @@ jobs:
           assert actual == set(expected), {'unexpected':sorted(actual-set(expected)), 'missing':sorted(set(expected)-actual)}
           for name,digest in expected.items():
               assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==digest,name
-          print('Verified all 11 reviewed files; no baselines or gate thresholds modified.')
+          print('Verified all 12 reviewed files; no baselines or gate thresholds modified.')
           PY
       - run: npm run check:types && npm run check:boundaries && npm run check:format && npm run inventory:check && node tooling/qa/sprint09-matrix.mts
       - run: npm run build && node tooling/scripts/hosted/build-ops.mts
+      - name: Install existing pinned visual-test requirements
+        run: python3 -m venv /tmp/ops-ux && /tmp/ops-ux/bin/python -m pip install -r tests/ux/requirements.txt
       - name: Run existing and added tests
         shell: bash
         run: |
@@ -72,7 +117,7 @@ jobs:
           mkdir -p /tmp/ops-publication
           npm test | tee /tmp/ops-publication/tests.tap
           node tooling/production/security-source.mts
-          python3 -m unittest discover -s tests/ux -p 'test_*.py'
+          /tmp/ops-ux/bin/python -m unittest discover -s tests/ux -p 'test_*.py'
       - name: Publish reviewed object to transport-only ref
         env:
           GH_TOKEN: ${{ github.token }}
@@ -85,7 +130,7 @@ jobs:
           test -z "$(git ls-remote --heads origin refs/heads/chore/preproduction-ops-verified-20261129)"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'fix(ops): bounded archive handle and deterministic browser verification'
+          git commit -m 'fix(ops): bounded archive handle, dedicated snapshots and deterministic browser verification'
           git push origin HEAD:refs/heads/chore/preproduction-ops-verified-20261129
           git rev-parse HEAD HEAD^{tree} | tee /tmp/ops-publication/source-identity.txt
           cp /tmp/ops-files.json /tmp/ops-publication/reviewed-files.json
