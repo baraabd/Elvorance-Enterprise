@@ -12,6 +12,7 @@ import {
 } from './api.ts';
 import { button, el, fields, label } from './forms.ts';
 import {
+  applyLookups,
   createOperation,
   nestedProjectOperations,
   recordOperations,
@@ -48,6 +49,7 @@ export const adminRouteTargets = {
   opportunities: 'opportunities',
   routes: 'routes',
   quotes: 'quotes',
+  serviceRequests: 'serviceRequests',
   approvals: 'approvals',
   contracts: 'contracts',
   projects: 'projects',
@@ -64,6 +66,7 @@ const detailEndpoints = new Set<Resource>([
   'opportunities',
   'routes',
   'quotes',
+  'serviceRequests',
   'contracts',
   'projects',
   'invoices',
@@ -80,6 +83,18 @@ const displayNames: Record<string, string> = {
   repId: 'المندوب',
   clientId: 'العميل',
   customerName: 'اسم العميل',
+  serviceId: 'معرّف الخدمة',
+  serviceTitle: 'الخدمة',
+  brief: 'وصف الطلب',
+  budgetMinor: 'الميزانية بأصغر وحدة',
+  deadline: 'الموعد المطلوب',
+  reviewNote: 'ملاحظة المراجعة',
+  reviewedBy: 'راجعه',
+  reviewedAt: 'تاريخ المراجعة',
+  opportunityId: 'الفرصة الناتجة',
+  catalogVersion: 'إصدار الكتالوج',
+  active: 'فعالة',
+  code: 'الرمز',
   phone: 'الهاتف',
   email: 'البريد',
   version: 'الإصدار',
@@ -252,7 +267,23 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
     form.dataset.adminForm = operation.id;
     form.append(el(doc, 'h2', operation.label));
     if (operation.notice) form.append(el(doc, 'p', operation.notice));
-    const editor = fields(doc, operation.fields, initial ?? record ?? {});
+    const start = initial ?? operation.defaults ?? record ?? {};
+    const opened = generation;
+    let definitions = operation.fields;
+    if (operation.lookups?.length) {
+      const sources: Partial<Record<Resource, Row[]>> = {};
+      try {
+        for (const spec of operation.lookups)
+          sources[spec.resource] ??= await api.all(spec.resource, request.signal);
+      } catch (error) {
+        if (active() && opened === generation)
+          showError(error, () => void showForm(operation, record, initial));
+        return;
+      }
+      if (!active() || opened !== generation) return;
+      definitions = applyLookups(definitions, operation.lookups, sources, start);
+    }
+    const editor = fields(doc, definitions, start);
     form.append(editor.root);
     const confirm = el(doc, 'label', 'أؤكد مراجعة البيانات وتنفيذ العملية على الخادم.');
     const check = el(doc, 'input');

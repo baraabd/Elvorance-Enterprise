@@ -13,6 +13,7 @@ export const paths = {
   opportunities: '/v1/sales/opportunities',
   routes: '/v1/sales/routes',
   quotes: '/v1/sales/quotes',
+  serviceRequests: '/v1/sales/service-requests',
   approvals: '/v1/sales/quote-discount-approvals',
   contracts: '/v1/sales/contracts',
   projects: '/v1/delivery/projects',

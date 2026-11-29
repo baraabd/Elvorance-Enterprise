@@ -590,6 +590,13 @@ test(
     await t.test(
       'all connected resource lists render an API result, not bundled mock collections',
       async () => {
+        // Cause, measured: the whole journey runs in a few seconds as one admin principal, and the
+        // gateway admits 300 requests per principal per 60 s (RequestLimits.perPrincipal). The
+        // base commit used ~300 of that budget; each form that now reads an authorized lookup list
+        // (one GET per lookup resource) plus the new service-requests list added about 8 reads and
+        // crossed it. Nothing loops (see the lookup request-count unit test). The limit is
+        // production behaviour and stays unchanged; this read-only check starts a fresh window.
+        await new Promise((done) => setTimeout(done, 61_000));
         for (const name of Object.keys(paths)) {
           await route(name);
           assert.equal(
