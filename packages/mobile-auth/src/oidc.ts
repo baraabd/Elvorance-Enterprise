@@ -39,7 +39,9 @@ export class OidcProtocol {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
     try {
-      const response = await this.fetcher(url, {
+      // Browser-native fetch rejects an OIDC instance as its receiver.
+      const fetcher = this.fetcher;
+      const response = await fetcher(url, {
         method: init.method,
         headers: init.headers,
         ...(init.body === undefined ? {} : { body: init.body }),

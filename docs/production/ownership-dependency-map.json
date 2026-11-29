@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "01ab049c11dcce0eaa9ceb21f6b621f06a71f6a2ca3ee4f7ca7a1dfa64e9a657",
+  "sourceDigest": "ed184d246a785a8eb97adad1634a1db7ca83b896b597d447d628236a92e29f67",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -2495,6 +2495,16 @@
       "specifier": "../../services/billing/src/app.ts"
     },
     { "source": "tests/backend/lifecycle.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/oidc-browser-fetch.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/oidc-browser-fetch.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/oidc-browser-fetch.test.ts",
+      "specifier": "../../packages/mobile-auth/src/oidc.ts"
+    },
+    {
+      "source": "tests/backend/oidc-browser-fetch.test.ts",
+      "specifier": "../../packages/mobile-auth/src/configuration.ts"
+    },
     { "source": "tests/backend/ownership-regressions.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/ownership-regressions.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/ownership-regressions.test.ts", "specifier": "node:assert/strict" },

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "01ab049c11dcce0eaa9ceb21f6b621f06a71f6a2ca3ee4f7ca7a1dfa64e9a657",
+  "sourceDigest": "ed184d246a785a8eb97adad1634a1db7ca83b896b597d447d628236a92e29f67",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -841,7 +841,7 @@
     },
     {
       "path": "docs/production/semantic-bindings.json",
-      "sha256": "9438b6b64a6178855ce133a0b3f0ee2b7c745e791338ba6c91ad174d3926ef01"
+      "sha256": "df5ac8888de661bfdacf0111a13612d9060c9287baa16df33c9fcfad9995b60b"
     },
     {
       "path": "examples/configuration-preview.html",
@@ -1241,7 +1241,7 @@
     },
     {
       "path": "packages/mobile-auth/src/oidc.ts",
-      "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+      "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
     },
     {
       "path": "packages/mobile-auth/src/platform.ts",
@@ -1974,6 +1974,10 @@
     {
       "path": "tests/backend/lifecycle.test.ts",
       "sha256": "d938209f2547840c1e384dd630951edd385aa21e16a0bf9e1c7db42ccbf6c739"
+    },
+    {
+      "path": "tests/backend/oidc-browser-fetch.test.ts",
+      "sha256": "0f125c59a43964233d90592e39b110744c7df3c5673e927abbb403a6ec2556a9"
     },
     {
       "path": "tests/backend/ownership-regressions.test.ts",
@@ -63050,14 +63054,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -63078,9 +63088,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "background-job:packages/questionnaire/src/sync.ts:23a130e145c7:1",
@@ -93878,8 +93886,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 197,
-        "endLine": 197,
+        "line": 199,
+        "endLine": 199,
         "fingerprint": "38b1f3e49a681992259ea48ea008be4fb59104ffd376c640aa5388e3feff6d89"
       },
       "owningService": null,
@@ -93897,14 +93905,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -93925,9 +93939,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:3e81d7cb363f:1",
@@ -93937,8 +93949,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 58,
-        "endLine": 58,
+        "line": 60,
+        "endLine": 60,
         "fingerprint": "1a9d8c2615281cd5ac3db78a5c4206d16e4a4c1738e5343de0fb38b27a11deb4"
       },
       "owningService": null,
@@ -93956,14 +93968,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -93984,9 +94002,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:45c10985fd78:1",
@@ -93996,8 +94012,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 261,
-        "endLine": 263,
+        "line": 263,
+        "endLine": 265,
         "fingerprint": "b81f367d235d2aaaf5bc5183f06dd791372ccfadee3e70e72143728e09991b67"
       },
       "owningService": null,
@@ -94015,14 +94031,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94043,9 +94065,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:4ca63f3afc42:1",
@@ -94055,8 +94075,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 103,
-        "endLine": 103,
+        "line": 105,
+        "endLine": 105,
         "fingerprint": "fb52e45a43335fc464171582523fde1cbfa53f9f7f79cbf786ad060949b437ae"
       },
       "owningService": null,
@@ -94074,14 +94094,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94102,9 +94128,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:4ca63f3afc42:2",
@@ -94114,8 +94138,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 168,
-        "endLine": 168,
+        "line": 170,
+        "endLine": 170,
         "fingerprint": "fb52e45a43335fc464171582523fde1cbfa53f9f7f79cbf786ad060949b437ae"
       },
       "owningService": null,
@@ -94133,14 +94157,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94161,9 +94191,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:4ca63f3afc42:3",
@@ -94173,8 +94201,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 199,
-        "endLine": 199,
+        "line": 201,
+        "endLine": 201,
         "fingerprint": "fb52e45a43335fc464171582523fde1cbfa53f9f7f79cbf786ad060949b437ae"
       },
       "owningService": null,
@@ -94192,14 +94220,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94220,9 +94254,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:1",
@@ -94232,8 +94264,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 52,
-        "endLine": 52,
+        "line": 54,
+        "endLine": 54,
         "fingerprint": "08f4470cc519e843ba0c1ee9d63a3a1fbbb517ed729515b8d25f2bed1a38b24d"
       },
       "owningService": null,
@@ -94251,14 +94283,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94279,9 +94317,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:2",
@@ -94291,8 +94327,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 189,
-        "endLine": 189,
+        "line": 191,
+        "endLine": 191,
         "fingerprint": "08f4470cc519e843ba0c1ee9d63a3a1fbbb517ed729515b8d25f2bed1a38b24d"
       },
       "owningService": null,
@@ -94310,14 +94346,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94338,9 +94380,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:3",
@@ -94350,8 +94390,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 193,
-        "endLine": 193,
+        "line": 195,
+        "endLine": 195,
         "fingerprint": "08f4470cc519e843ba0c1ee9d63a3a1fbbb517ed729515b8d25f2bed1a38b24d"
       },
       "owningService": null,
@@ -94369,14 +94409,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94397,71 +94443,10 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
-      "key": "throw:08f4470cc519",
-      "kind": "failure-state",
-      "apps": ["admin", "client", "rep"],
-      "mode": "server",
-      "source": {
-        "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 232,
-        "endLine": 232,
-        "fingerprint": "08f4470cc519e843ba0c1ee9d63a3a1fbbb517ed729515b8d25f2bed1a38b24d"
-      },
-      "owningService": null,
-      "targetService": "identity",
-      "endpoints": [],
-      "authorization": {
-        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
-        "controls": [],
-        "roles": [],
-        "evidence": []
-      },
-      "persistenceEvent": {
-        "status": "UNRESOLVED_OR_NO_WRITE",
-        "tables": [],
-        "events": [],
-        "evidence": []
-      },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
-      "targetSprint": "S02",
-      "categories": [],
-      "tests": {
-        "contract": [],
-        "integration": [],
-        "e2e": [],
-        "related": [],
-        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
-      },
-      "requiredTests": [
-        {
-          "id": "PLANNED:contract:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
-          "scope": "contract",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:integration:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
-          "scope": "integration",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        },
-        {
-          "id": "PLANNED:e2e:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
-          "scope": "e2e",
-          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
-        }
-      ],
-      "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
-    },
-    {
-      "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:5",
       "key": "throw:08f4470cc519",
       "kind": "failure-state",
       "apps": ["admin", "client", "rep"],
@@ -94487,14 +94472,83 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:4",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:packages/mobile-auth/src/oidc.ts:6dcfae50906f:5",
+      "key": "throw:08f4470cc519",
+      "kind": "failure-state",
+      "apps": ["admin", "client", "rep"],
+      "mode": "server",
+      "source": {
+        "path": "packages/mobile-auth/src/oidc.ts",
+        "line": 236,
+        "endLine": 236,
+        "fingerprint": "08f4470cc519e843ba0c1ee9d63a3a1fbbb517ed729515b8d25f2bed1a38b24d"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S02",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94515,9 +94569,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:8258d8e61d57:1",
@@ -94527,8 +94579,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 53,
-        "endLine": 55,
+        "line": 55,
+        "endLine": 57,
         "fingerprint": "a3987728384e41644154b617b27f4f5387ee244bbb9acb557a928dfc7660aca1"
       },
       "owningService": null,
@@ -94546,14 +94598,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94574,9 +94632,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:9fd8e06cabfd:1",
@@ -94586,8 +94642,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 165,
-        "endLine": 167,
+        "line": 167,
+        "endLine": 169,
         "fingerprint": "3bedf348e9f3ea1f4f591f7c3f1e4a760b47f067b13afd3e4af6b41d0bbf2254"
       },
       "owningService": null,
@@ -94605,14 +94661,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94633,9 +94695,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:a11b4499e957:1",
@@ -94664,14 +94724,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94692,9 +94758,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:a11b4499e957:2",
@@ -94704,8 +94768,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 81,
-        "endLine": 81,
+        "line": 83,
+        "endLine": 83,
         "fingerprint": "14d649f9b78de3e0ecfdf73e09de2b66a1c4f8b691e9f37b52f5500c4662818a"
       },
       "owningService": null,
@@ -94723,14 +94787,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94751,9 +94821,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:a11b4499e957:3",
@@ -94763,8 +94831,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 91,
-        "endLine": 91,
+        "line": 93,
+        "endLine": 93,
         "fingerprint": "14d649f9b78de3e0ecfdf73e09de2b66a1c4f8b691e9f37b52f5500c4662818a"
       },
       "owningService": null,
@@ -94782,14 +94850,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94810,9 +94884,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:a11b4499e957:4",
@@ -94822,8 +94894,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 99,
-        "endLine": 99,
+        "line": 101,
+        "endLine": 101,
         "fingerprint": "14d649f9b78de3e0ecfdf73e09de2b66a1c4f8b691e9f37b52f5500c4662818a"
       },
       "owningService": null,
@@ -94841,14 +94913,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94869,9 +94947,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:dab1d066cafa:1",
@@ -94881,8 +94957,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 139,
-        "endLine": 139,
+        "line": 141,
+        "endLine": 141,
         "fingerprint": "e914f7a74fb88dff6e603453420f41675d73a03a514bbf3636cbf585f48a9109"
       },
       "owningService": null,
@@ -94900,14 +94976,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94928,9 +95010,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:f070c8a23b8a:1",
@@ -94940,8 +95020,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 166,
-        "endLine": 166,
+        "line": 168,
+        "endLine": 168,
         "fingerprint": "4137cb71020b787e39f2fef100fd2ef7f4daedc182cdf45a2b1c60a2054d22f1"
       },
       "owningService": null,
@@ -94959,14 +95039,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -94987,9 +95073,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:f2c7e9196233:1",
@@ -94999,8 +95083,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 195,
-        "endLine": 200,
+        "line": 197,
+        "endLine": 202,
         "fingerprint": "c2f75a96234a95c7774a2ce6d379f01bed3b92297e623de0229024dfc1d5c2ce"
       },
       "owningService": null,
@@ -95018,14 +95102,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -95046,9 +95136,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:f44bb91dcece:1",
@@ -95058,8 +95146,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 54,
-        "endLine": 54,
+        "line": 56,
+        "endLine": 56,
         "fingerprint": "40375d15dcb9ee0939a1dcaf60bf109b7cefb4f9b36dbe8b6f83c73b634c8c03"
       },
       "owningService": null,
@@ -95077,14 +95165,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -95105,9 +95199,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:f99e90cb94fc:1",
@@ -95117,8 +95209,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 164,
-        "endLine": 169,
+        "line": 166,
+        "endLine": 171,
         "fingerprint": "6a0e52db511f5000fbeeefdd28afb477d62c7e6097acf9b3ed207ebbb339d9a5"
       },
       "owningService": null,
@@ -95136,14 +95228,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -95164,9 +95262,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/oidc.ts:fb54fd665610:1",
@@ -95176,8 +95272,8 @@
       "mode": "server",
       "source": {
         "path": "packages/mobile-auth/src/oidc.ts",
-        "line": 57,
-        "endLine": 59,
+        "line": 59,
+        "endLine": 61,
         "fingerprint": "a2138b22e4a628e67810a0523910b8fcc8aa9af2b7cde9d21b6b89bc933705fc"
       },
       "owningService": null,
@@ -95195,14 +95291,20 @@
         "events": [],
         "evidence": []
       },
-      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": [],
+        "integration": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "e2e": [],
-        "related": [],
+        "related": [
+          "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+          "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -95223,9 +95325,7 @@
         }
       ],
       "presentationOnly": null,
-      "unresolved": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "unresolved": []
     },
     {
       "id": "failure-state:packages/mobile-auth/src/platform.ts:47290668f7bd:1",
@@ -118957,7 +119057,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -119061,7 +119161,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -119165,7 +119265,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -126699,7 +126799,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -126803,7 +126903,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -126907,7 +127007,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -130358,7 +130458,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -130462,7 +130562,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -130566,7 +130666,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -130656,7 +130756,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -132472,7 +132572,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -132611,7 +132711,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -132740,7 +132840,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -132874,7 +132974,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -133223,7 +133323,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -133338,7 +133438,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -133458,7 +133558,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -133578,7 +133678,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134045,7 +134145,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134184,7 +134284,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134313,7 +134413,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134447,7 +134547,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134796,7 +134896,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -134911,7 +135011,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -135031,7 +135131,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -135151,7 +135251,7 @@
           },
           {
             "path": "packages/mobile-auth/src/oidc.ts",
-            "sha256": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673"
+            "sha256": "c712df3376f7b46cb20037b4034ffa23610b0964465a4afe94319fba5b6ef14e"
           },
           {
             "path": "packages/mobile-auth/src/platform.ts",
@@ -176173,6 +176273,22 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/oidc-browser-fetch.test.ts:0205b3997492:1",
+      "path": "tests/backend/oidc-browser-fetch.test.ts",
+      "line": 55,
+      "title": "browser fetch binding repair does not weaken discovery origin or status validation",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/oidc-browser-fetch.test.ts:348d1a17cfce:1",
+      "path": "tests/backend/oidc-browser-fetch.test.ts",
+      "line": 27,
+      "title": "OIDC invokes browser fetch without an illegal protocol-instance receiver",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/ownership-regressions.test.ts:175a9d4c6141:1",
       "path": "tests/backend/ownership-regressions.test.ts",
       "line": 28,
@@ -179471,11 +179587,11 @@
   ],
   "totals": {
     "features": 2214,
-    "sourceFiles": 648,
+    "sourceFiles": 649,
     "runtimeRegistrations": 466,
-    "testCatalogEntries": 606,
-    "unmappedWorkflows": 240,
-    "unresolvedFeatures": 1297,
+    "testCatalogEntries": 608,
+    "unmappedWorkflows": 239,
+    "unresolvedFeatures": 1273,
     "kind:account-lifecycle": 76,
     "kind:action": 143,
     "kind:api-call": 238,
