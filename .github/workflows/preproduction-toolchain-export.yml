@@ -1,0 +1,49 @@
+name: Preproduction isolated toolchain export
+on:
+  push:
+    branches: ['chore/preproduction-toolchain-20261129']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 63a266cfcc8c968a65e8b61237494f71ef8ad4a7
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Export only public source and locked development dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '63a266cfcc8c968a65e8b61237494f71ef8ad4a7'
+          test "$(git rev-parse HEAD^{tree})" = '7b11c96935ee3daaf3e2f2dcc0b87c6c7a62ecf1'
+          mkdir -p /tmp/elvorance-export/node/bin /tmp/elvorance-export/node/lib/node_modules
+          cp "$(command -v node)" /tmp/elvorance-export/node/bin/node
+          cp -a "$(npm root --global)/npm" /tmp/elvorance-export/node/lib/node_modules/npm
+          ln -s ../lib/node_modules/npm/bin/npm-cli.js /tmp/elvorance-export/node/bin/npm
+          ln -s ../lib/node_modules/npm/bin/npx-cli.js /tmp/elvorance-export/node/bin/npx
+          git archive --format=tar HEAD | gzip -n > /tmp/elvorance-export/source.tar.gz
+          git ls-tree -r HEAD > /tmp/elvorance-export/git-tree.txt
+          tar -czf /tmp/elvorance-export/node-modules.tar.gz node_modules
+          tar -C /tmp/elvorance-export -czf /tmp/elvorance-export/node-toolchain.tar.gz node
+          rm -rf /tmp/elvorance-export/node
+          node --version > /tmp/elvorance-export/versions.txt
+          npm --version >> /tmp/elvorance-export/versions.txt
+          git rev-parse HEAD HEAD^{tree} > /tmp/elvorance-export/source-identity.txt
+          sha256sum package-lock.json > /tmp/elvorance-export/lock.sha256
+          cd /tmp/elvorance-export
+          sha256sum source.tar.gz node-modules.tar.gz node-toolchain.tar.gz git-tree.txt versions.txt source-identity.txt lock.sha256 > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: elvorance-pinned-main-toolchain-20261129
+          path: /tmp/elvorance-export/
+          if-no-files-found: error
+          retention-days: 1
