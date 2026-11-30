@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "01ab049c11dcce0eaa9ceb21f6b621f06a71f6a2ca3ee4f7ca7a1dfa64e9a657",
+  "sourceDigest": "656c66105392c47f65f02bc357eeb7ab52a93b8d0d77774c0e3e482eff15dbcf",
   "workspaces": [
     {
       "name": "@elvorance/admin-web",
@@ -797,6 +797,20 @@
       "specifier": "../src/configuration.ts"
     },
     { "source": "packages/mobile-auth/test/authentication.test.ts", "specifier": "./fixtures.ts" },
+    { "source": "packages/mobile-auth/test/browser-fetch.test.ts", "specifier": "node:test" },
+    {
+      "source": "packages/mobile-auth/test/browser-fetch.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    { "source": "packages/mobile-auth/test/browser-fetch.test.ts", "specifier": "../src/oidc.ts" },
+    {
+      "source": "packages/mobile-auth/test/browser-fetch.test.ts",
+      "specifier": "../src/configuration.ts"
+    },
+    {
+      "source": "packages/mobile-auth/test/browser-fetch.test.ts",
+      "specifier": "../src/errors.ts"
+    },
     { "source": "packages/mobile-auth/test/fixtures.ts", "specifier": "node:assert/strict" },
     { "source": "packages/mobile-auth/test/fixtures.ts", "specifier": "../src/session.ts" },
     { "source": "packages/mobile-auth/test/fixtures.ts", "specifier": "../src/types.ts" },
