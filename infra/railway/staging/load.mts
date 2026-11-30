@@ -1,5 +1,6 @@
 import { performance } from 'node:perf_hooks';
 import { setTimeout as delay } from 'node:timers/promises';
+import { waitUntilMonotonicDeadline } from './deadline.mts';
 import type { HostedSession } from './identity-fixture.mts';
 import { assertStaging, ensure, requiredValue, stagingTarget } from './target.mts';
 
@@ -143,10 +144,10 @@ export async function sustainedLoad(input: HostedSession | readonly HostedSessio
         while (!abort) {
           const slot = reserve(worker, performance.now() - started);
           if (slot >= loadPlan.durationMs) {
-            await delay(Math.max(0, loadPlan.durationMs - (performance.now() - started)));
+            await waitUntilMonotonicDeadline(started + loadPlan.durationMs);
             break;
           }
-          await delay(Math.max(0, slot - (performance.now() - started)));
+          await waitUntilMonotonicDeadline(started + slot);
           if (abort || performance.now() - started >= loadPlan.durationMs) break;
           const t = performance.now();
           let status = 0;
@@ -248,7 +249,7 @@ export async function sustainedLoad(input: HostedSession | readonly HostedSessio
     scope: 'Seven-minute hosted staging rate-budget-aware read-only soak',
     startedAt,
     completedAt: new Date().toISOString(),
-    elapsedMs: Math.round(elapsedMs),
+    elapsedMs,
     capacityAcceptance: false,
     originalFiveMinuteProfile:
       'NOT_ESTABLISHED: this explicitly declared seven-minute profile does not prove the former five-minute throughput target.',

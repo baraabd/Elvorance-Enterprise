@@ -115,7 +115,7 @@
     "services/sales/src/transport/service-request-routes.ts": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5",
     "services/delivery/src/application/projects.ts": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca",
     "services/billing/src/domain/model.ts": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250",
-    "infra/railway/staging/load.mts": "7e7827d83742795bb3a0118710db3237fd31ba48389b4f0793a1736eea6ead92"
+    "infra/railway/staging/load.mts": "6c587e78ce4e5018ff66f01980ee4ef77affee7c707cbe27afa8de1c92e2fd6d"
   },
   "bindings": [
     {
@@ -7120,7 +7120,7 @@
     {
       "featureId": "handler:infra/railway/staging/load.mts:481f3e3c8210:1",
       "sourceFingerprint": "c0c1f3f7485921c4b3bb84285326dbb351449a2f4987d0c3f771d55bf31af50b",
-      "sourceFileSha256": "7e7827d83742795bb3a0118710db3237fd31ba48389b4f0793a1736eea6ead92",
+      "sourceFileSha256": "6c587e78ce4e5018ff66f01980ee4ef77affee7c707cbe27afa8de1c92e2fd6d",
       "category": "resource-lifecycle",
       "rationale": "This subscription observes the existing authentication session refreshing event and increments a local numeric evidence counter only. It does not send an HTTP request, grant roles, mutate provider state or establish successful refresh by itself. The actual token refresh remains in getAccessToken and the shared session implementation; hosted execution is separate.",
       "resolves": [

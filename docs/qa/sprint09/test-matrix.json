@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "656c66105392c47f65f02bc357eeb7ab52a93b8d0d77774c0e3e482eff15dbcf",
+  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -64405,6 +64405,73 @@
       ]
     },
     {
+      "id": "failure-state:infra/railway/staging/deadline.mts:1cd4b2c848d1:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/staging/deadline.mts",
+        "line": 9,
+        "endLine": 9,
+        "fingerprint": "69f44ff52dc9ef252a014e880fa942642826388cd9fdf84c0421c3423e62a05e"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/hosted-deadline.test.ts:3826c6a3c61c:1",
+          "T:tests/backend/hosted-deadline.test.ts:399df66b2b12:1",
+          "T:tests/backend/hosted-deadline.test.ts:53be27f63624:1",
+          "T:tests/backend/hosted-deadline.test.ts:91d7478f7a2b:1",
+          "T:tests/backend/hosted-deadline.test.ts:94ca9aa147bc:1",
+          "T:tests/backend/hosted-deadline.test.ts:bacc7a583d72:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/hosted-deadline.test.ts:3826c6a3c61c:1",
+          "T:tests/backend/hosted-deadline.test.ts:399df66b2b12:1",
+          "T:tests/backend/hosted-deadline.test.ts:53be27f63624:1",
+          "T:tests/backend/hosted-deadline.test.ts:91d7478f7a2b:1",
+          "T:tests/backend/hosted-deadline.test.ts:94ca9aa147bc:1",
+          "T:tests/backend/hosted-deadline.test.ts:bacc7a583d72:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/staging/deadline.mts:1cd4b2c848d1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/staging/deadline.mts:1cd4b2c848d1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/staging/deadline.mts:1cd4b2c848d1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:infra/railway/staging/entry.mts:3544ea1ccef4:1",
       "apps": [],
       "service": null,
@@ -64739,8 +64806,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 185,
-        "endLine": 187,
+        "line": 186,
+        "endLine": 188,
         "fingerprint": "b3b0f5bc442248e16f04478ead678611319b5b63cb54a50d7425541f8414f698"
       },
       "endpoints": [],
@@ -64800,8 +64867,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 201,
-        "endLine": 205,
+        "line": 202,
+        "endLine": 206,
         "fingerprint": "0775553d2abfa0d086cd04b6c72d1d5bcc9ed0b66453a7d7922caa95eea7805f"
       },
       "endpoints": [],
@@ -64861,8 +64928,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 45,
-        "endLine": 45,
+        "line": 46,
+        "endLine": 46,
         "fingerprint": "f6fb56e9a665d8939f1b35035294b1b4dcf1c88f4577eb71bc8340a7756296e0"
       },
       "endpoints": [],
@@ -64922,8 +64989,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 46,
-        "endLine": 46,
+        "line": 47,
+        "endLine": 47,
         "fingerprint": "7e6abfb9a6c17212ae02793b4e69c62fe3870f404301aa990ba740a5d920d9e3"
       },
       "endpoints": [],
@@ -64983,8 +65050,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 178,
-        "endLine": 180,
+        "line": 179,
+        "endLine": 181,
         "fingerprint": "36aaba7d323106d440c658936edda7c26f4c0fee48e869b912852335b3879bf3"
       },
       "endpoints": [],
@@ -97118,8 +97185,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 126,
-        "endLine": 128,
+        "line": 127,
+        "endLine": 129,
         "fingerprint": "c0c1f3f7485921c4b3bb84285326dbb351449a2f4987d0c3f771d55bf31af50b"
       },
       "endpoints": [],
@@ -129028,8 +129095,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 238,
-        "endLine": 238,
+        "line": 239,
+        "endLine": 239,
         "fingerprint": "5888aec810eab84e12aeaa88bc49d4f60a3247bf0fce99f587899088ac74ad03"
       },
       "endpoints": [],
@@ -129089,8 +129156,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 197,
-        "endLine": 197,
+        "line": 198,
+        "endLine": 198,
         "fingerprint": "97cdbc8ac9f86739711d913166ab300768171169fcf59c81ed0df05e31b2c6b6"
       },
       "endpoints": [],
@@ -129150,8 +129217,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 203,
-        "endLine": 203,
+        "line": 204,
+        "endLine": 204,
         "fingerprint": "97cdbc8ac9f86739711d913166ab300768171169fcf59c81ed0df05e31b2c6b6"
       },
       "endpoints": [],
@@ -129211,8 +129278,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 213,
-        "endLine": 213,
+        "line": 214,
+        "endLine": 214,
         "fingerprint": "97cdbc8ac9f86739711d913166ab300768171169fcf59c81ed0df05e31b2c6b6"
       },
       "endpoints": [],
@@ -129272,8 +129339,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 234,
-        "endLine": 234,
+        "line": 235,
+        "endLine": 235,
         "fingerprint": "6570428753065c025c11acbc17077ddb81487538a828d83996c31e8081e43591"
       },
       "endpoints": [],
@@ -129333,8 +129400,8 @@
       "mode": "backend",
       "source": {
         "path": "infra/railway/staging/load.mts",
-        "line": 11,
-        "endLine": 11,
+        "line": 12,
+        "endLine": 12,
         "fingerprint": "552a90431938a9c8dc87c8de45f5b08d3d176fb4a71bb1f4c007c6c10a3a457a"
       },
       "endpoints": [],

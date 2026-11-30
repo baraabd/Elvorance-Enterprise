@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "656c66105392c47f65f02bc357eeb7ab52a93b8d0d77774c0e3e482eff15dbcf",
+  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
   "workspaces": [
     {
       "name": "@elvorance/admin-web",
@@ -599,6 +599,8 @@
     },
     { "source": "infra/railway/staging/bootstrap.mts", "specifier": "./preview-origins.mts" },
     { "source": "infra/railway/staging/bootstrap.mts", "specifier": "./target.mts" },
+    { "source": "infra/railway/staging/deadline.mts", "specifier": "node:perf_hooks" },
+    { "source": "infra/railway/staging/deadline.mts", "specifier": "node:timers/promises" },
     { "source": "infra/railway/staging/entry.mts", "specifier": "node:fs/promises" },
     { "source": "infra/railway/staging/entry.mts", "specifier": "./bootstrap.mts" },
     { "source": "infra/railway/staging/entry.mts", "specifier": "./acceptance.mts" },
@@ -649,6 +651,7 @@
     { "source": "infra/railway/staging/journey.mts", "specifier": "./http.mts" },
     { "source": "infra/railway/staging/load.mts", "specifier": "node:perf_hooks" },
     { "source": "infra/railway/staging/load.mts", "specifier": "node:timers/promises" },
+    { "source": "infra/railway/staging/load.mts", "specifier": "./deadline.mts" },
     { "source": "infra/railway/staging/load.mts", "specifier": "./identity-fixture.mts" },
     { "source": "infra/railway/staging/load.mts", "specifier": "./target.mts" },
     { "source": "infra/railway/staging/pg-command.mts", "specifier": "./target.mts" },
@@ -2069,6 +2072,12 @@
     {
       "source": "tests/backend/hosted-admin-transport.test.ts",
       "specifier": "../../infra/identity/admin-client.mts"
+    },
+    { "source": "tests/backend/hosted-deadline.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/hosted-deadline.test.ts", "specifier": "node:assert/strict" },
+    {
+      "source": "tests/backend/hosted-deadline.test.ts",
+      "specifier": "../../infra/railway/staging/deadline.mts"
     },
     {
       "source": "tests/backend/hosted-delivery-completion.test.ts",
@@ -3968,6 +3977,7 @@
     "infra/railway/preproduction/retained-backup.mts",
     "infra/railway/staging/acceptance.mts",
     "infra/railway/staging/bootstrap.mts",
+    "infra/railway/staging/deadline.mts",
     "infra/railway/staging/entry.mts",
     "infra/railway/staging/http.mts",
     "infra/railway/staging/identity-fixture.mts",
