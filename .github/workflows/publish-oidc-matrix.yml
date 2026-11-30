@@ -1,0 +1,49 @@
+name: Publish OIDC source-bound QA matrix
+on:
+  push:
+    branches: [ops/publish-oidc-browser-fix-20261130]
+    paths: [.github/workflows/publish-oidc-matrix.yml]
+permissions:
+  contents: write
+jobs:
+  matrix:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/ops/publish-oidc-browser-fix-20261130'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Regenerate only the stale source-derived QA artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          git checkout --detach f4b83bd78c572255d71a3c06a0316c291821d0f3
+          npm install --global npm@11.19.0
+          npm ci --include=dev
+          node tooling/qa/sprint09-matrix.mts --write
+          node tooling/qa/sprint09-matrix.mts
+          npm run inventory:check
+          npm run check:format
+          test "$(git diff --name-only)" = 'docs/qa/sprint09/test-matrix.json'
+          git add docs/qa/sprint09/test-matrix.json
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tree=$(git write-tree)
+          commit=$(printf 'chore(qa): bind Sprint09 matrix to browser OIDC regression inventory\n' | git commit-tree "$tree" -p f4b83bd78c572255d71a3c06a0316c291821d0f3)
+          test -z "$(git ls-remote --heads origin refs/heads/ops/oidc-matrix-result-20261130)"
+          git push origin "$commit:refs/heads/ops/oidc-matrix-result-20261130"
+          mkdir -p /tmp/matrix-proof
+          printf '{"source":"%s","tree":"%s","parent":"f4b83bd78c572255d71a3c06a0316c291821d0f3","productionApproval":false}\n' "$commit" "$tree" > /tmp/matrix-proof/publication.json
+          git diff f4b83bd78c572255d71a3c06a0316c291821d0f3 "$commit" > /tmp/matrix-proof/matrix.patch
+          cat /tmp/matrix-proof/publication.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: oidc-qa-matrix-publication
+          path: /tmp/matrix-proof
+          retention-days: 30
+          if-no-files-found: error
