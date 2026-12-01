@@ -1,0 +1,74 @@
+name: Publish reviewed S10 tenant profile correction
+on:
+  push:
+    branches:
+      - ops/publish-tenant-profile-20261201
+    paths:
+      - .github/workflows/publish-tenant-profile-20261201.yml
+permissions:
+  contents: write
+concurrency:
+  group: publish-tenant-profile-20261201
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - name: Apply exact reviewed patch, regenerate closed inventories and run acceptance gates
+        shell: bash
+        env:
+          BASE_SHA: 998f16b40b1f971b264329efdad781d6cada02ff
+          PATCH_SHA256: 6935c16ea2f83e913bc17770e97eba187d2a32d0a568f513cf60edbf2b0f4f9f
+          GZ_SHA256: c0869b4864a2642b3e27bbde20c36d995e624431c39487e322c5f42b76386426
+          RELEASE_BRANCH: fix/admin-tenant-profile-20261201
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "ops/publish-tenant-profile-20261201"
+          test "$(git rev-parse "$BASE_SHA^{tree}")" = "60737f5f0f0d1f9983086c4bb9f39633539483c0"
+          printf '%s  %s\n' "$GZ_SHA256" .github/reviewed-patches/tenant-profile-20261201.patch.gz | sha256sum -c -
+          gzip -dc .github/reviewed-patches/tenant-profile-20261201.patch.gz > /tmp/tenant-profile.patch
+          printf '%s  %s\n' "$PATCH_SHA256" /tmp/tenant-profile.patch | sha256sum -c -
+          git switch --detach "$BASE_SHA"
+          git apply --check /tmp/tenant-profile.patch
+          git apply /tmp/tenant-profile.patch
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          evidence = Path('docs/production/semantic-bindings.json')
+          state = json.loads(evidence.read_text())
+          source = evidence.read_text()
+          for path in ('apps/admin-web/src/server/workspace.ts', 'services/identity/src/transport/routes.ts'):
+              old = state['evidenceFiles'][path]
+              new = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+              assert source.count(old) >= 1
+              source = source.replace(old, new)
+          evidence.write_text(source)
+          PY
+          npm ci
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          npm run check:types
+          npm run check:boundaries
+          npm run build
+          npm test
+          npm run inventory:check
+          node tooling/qa/sprint09-matrix.mts
+          npm run check:format
+          npm run test:parity
+          npm run test:regression
+          git add -- apps/admin-web/src/server/workspace.ts services/identity/src/application/identity.ts services/identity/src/transport/routes.ts packages/contracts/openapi.json packages/contracts/route-inventory.json tests/admin/admin.test.ts tests/backend/sprint04-contracts.test.ts tests/backend/tenant-profile.test.ts docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/feature-matrix.json docs/production/ownership-dependency-map.json docs/production/semantic-bindings.json docs/production/semantic-review.json docs/production/workflow-debt.json docs/qa/sprint09/test-matrix.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 16
+          git -c user.name='Elvorance CI publisher' -c user.email='actions@users.noreply.github.com' commit -m 'feat(admin): enable versioned tenant profile edits with tenant and role checks'
+          git push origin HEAD:refs/heads/"$RELEASE_BRANCH"
+          echo "PUBLISHED_SHA=$(git rev-parse HEAD)"
+          echo "PUBLISHED_TREE=$(git rev-parse HEAD^{tree})"
