@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
+  "sourceDigest": "5d1ed051bf45c9026d76d5e276d3af235e295ab2841aff5c3534e4d2d9da1fd1",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -173,7 +173,7 @@
     },
     {
       "path": "apps/admin-web/src/server/workspace.ts",
-      "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+      "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
     },
     {
       "path": "apps/admin-web/src/state/local-demo.ts",
@@ -841,7 +841,7 @@
     },
     {
       "path": "docs/production/semantic-bindings.json",
-      "sha256": "955c09aa7663c955d0f58fbf4e9e6cd1a05cde918fc1b5641b79c55d066f1443"
+      "sha256": "144f48b663a3d1675338618cf3f9f74f9ab92155972411ad182ebdf01f8e1ace"
     },
     {
       "path": "examples/configuration-preview.html",
@@ -1141,7 +1141,7 @@
     },
     {
       "path": "packages/contracts/openapi.json",
-      "sha256": "0f0c2f19ea6c029cedda5a8eb92cc5dc932757e15f2baf4fef87ae04b6c00b33"
+      "sha256": "cb71d60f4adb18f59cc61a8b217820a368295ecd6a6f2e83c5941196f227a2af"
     },
     {
       "path": "packages/contracts/package.json",
@@ -1149,7 +1149,7 @@
     },
     {
       "path": "packages/contracts/route-inventory.json",
-      "sha256": "5cc22017eaf76b67a658ca65bd4bc2bb10efb4868130cf27791c124136cbf515"
+      "sha256": "f38170cee1143f210971be04bd22b812a13da5bf9f9a1949d4d94528eade72cf"
     },
     {
       "path": "packages/contracts/sprint04-additions.json",
@@ -1681,7 +1681,7 @@
     },
     {
       "path": "services/identity/src/application/identity.ts",
-      "sha256": "a6f03a63b0a3f4e01c6624b258730650c1811b655851b635d13668ac659c7470"
+      "sha256": "cf1e55ec7c1b8da3a6401401d1196dc53dae8ac1fd54c85690537aafc045f46b"
     },
     {
       "path": "services/identity/src/application/profile.ts",
@@ -1705,7 +1705,7 @@
     },
     {
       "path": "services/identity/src/transport/routes.ts",
-      "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+      "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
     },
     {
       "path": "services/sales/package.json",
@@ -1857,7 +1857,7 @@
     },
     {
       "path": "tests/admin/admin.test.ts",
-      "sha256": "f8005a47df22afcd4ae2211d1c5b2c2ea20144249ca2fdcc9aa613009f6f80dc"
+      "sha256": "d479324ff2f82424f6868aceb69bc4868f387ef40619e1007e7013ba33bb4ef3"
     },
     {
       "path": "tests/admin/build.test.mts",
@@ -2065,7 +2065,7 @@
     },
     {
       "path": "tests/backend/sprint04-contracts.test.ts",
-      "sha256": "6fd64681deb2ecb4d129c323d0fc29daa876caa2e6d329e40a18e288e88ebd87"
+      "sha256": "f1d0d559e693634edebeae499ea9d8baee7e4c88ede5c2486e8678405b150965"
     },
     {
       "path": "tests/backend/sprint04-domains.test.ts",
@@ -2086,6 +2086,10 @@
     {
       "path": "tests/backend/staging-cors-config.test.ts",
       "sha256": "39c42a4db3379e1cd018f79ec6fb4471420d7b85e666fe9dfe76cb935d554c1e"
+    },
+    {
+      "path": "tests/backend/tenant-profile.test.ts",
+      "sha256": "1cd7d184ce0ff8d3caaca07ed5c002c08e42c7b632a586d219fd156c30da63fa"
     },
     {
       "path": "tests/backend/tracking-and-communications.test.ts",
@@ -3957,6 +3961,15 @@
       "key": "PATCH /v1/me/profile",
       "method": "PATCH",
       "path": "/v1/me/profile",
+      "automatic": false
+    },
+    {
+      "owner": "identity",
+      "mode": "backend",
+      "kind": "api-route",
+      "key": "PATCH /v1/tenant",
+      "method": "PATCH",
+      "path": "/v1/tenant",
       "automatic": false
     },
     {
@@ -18013,6 +18026,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
@@ -18053,8 +18068,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 677,
-        "endLine": 677,
+        "line": 678,
+        "endLine": 678,
         "fingerprint": "5bf7cd9d6f0af118debc6eaa5670b530732ce54c6398b94d8a128360ffa276b8"
       },
       "owningService": null,
@@ -18093,6 +18108,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1"
@@ -18127,8 +18143,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 743,
-        "endLine": 743,
+        "line": 744,
+        "endLine": 744,
         "fingerprint": "f8cf79ed15168787185b4f96d4b45d01bc3cc3ba5f5181763b158aafaf550176"
       },
       "owningService": null,
@@ -18157,14 +18173,17 @@
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": ["T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"],
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -18196,8 +18215,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 743,
-        "endLine": 743,
+        "line": 744,
+        "endLine": 744,
         "fingerprint": "f46e060e76d5f0df14850fcbf718cc694199b783f39781761c8efdc039278b08"
       },
       "owningService": null,
@@ -18226,14 +18245,17 @@
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": ["T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"],
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -18265,8 +18287,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 587,
-        "endLine": 597,
+        "line": 588,
+        "endLine": 598,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "owningService": null,
@@ -18308,7 +18330,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -18321,10 +18343,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -18356,8 +18381,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 588,
-        "endLine": 589,
+        "line": 589,
+        "endLine": 590,
         "fingerprint": "06ab6149d00680f77dceb2a8ffa5574aa7143c9a619e1cc77bb377ede7c20154"
       },
       "owningService": null,
@@ -18389,6 +18414,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -18422,8 +18448,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 807,
-        "endLine": 807,
+        "line": 845,
+        "endLine": 845,
         "fingerprint": "8a9499cb67119e451f78fa539a990c2e3b07ec1bc28d13a3fccce90f53009774"
       },
       "owningService": null,
@@ -18455,6 +18481,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -18488,8 +18515,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 677,
-        "endLine": 677,
+        "line": 678,
+        "endLine": 678,
         "fingerprint": "20c1b26a730aa4558f81d4924e42cf11f12cd41bf4e76e5029fedb9e0998c7b6"
       },
       "owningService": null,
@@ -18528,6 +18555,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1"
@@ -18562,8 +18590,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 588,
-        "endLine": 593,
+        "line": 589,
+        "endLine": 594,
         "fingerprint": "e06afb82e3cd14a82dc236f53c5bb7885f782845e38bdb168b666d0b6a9c5fc1"
       },
       "owningService": null,
@@ -18605,7 +18633,7 @@
       "targetSprint": "S03",
       "categories": ["configuration"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -18618,10 +18646,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -18653,8 +18684,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 588,
-        "endLine": 596,
+        "line": 589,
+        "endLine": 597,
         "fingerprint": "6203ce2602ac4890d5efde82be1b149fd2a5ce6220556203e83774c86cb2baf6"
       },
       "owningService": null,
@@ -18696,7 +18727,7 @@
       "targetSprint": "S03",
       "categories": ["configuration", "failure-states"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -18709,10 +18740,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -18744,8 +18778,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 678,
-        "endLine": 678,
+        "line": 679,
+        "endLine": 679,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "owningService": null,
@@ -18777,6 +18811,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -18810,8 +18845,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 807,
-        "endLine": 807,
+        "line": 845,
+        "endLine": 845,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "owningService": null,
@@ -18843,6 +18878,7 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -18876,8 +18912,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 586,
-        "endLine": 598,
+        "line": 587,
+        "endLine": 599,
         "fingerprint": "f56f0755cfed74f3362ba2ff8110bf542df7b49c54f12047459ac4f3d6467c95"
       },
       "owningService": null,
@@ -18919,7 +18955,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -18932,10 +18968,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -21909,6 +21948,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -21990,6 +22031,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -30520,6 +30563,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -30602,6 +30647,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
@@ -30685,6 +30732,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
@@ -30768,6 +30817,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
@@ -39626,6 +39677,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -39707,6 +39760,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -39788,6 +39843,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -39869,6 +39926,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -42491,6 +42550,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -44097,6 +44158,8 @@
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
@@ -45583,7 +45646,7 @@
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -45598,8 +45661,11 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -54956,6 +55022,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -54964,6 +55031,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/rep-workflows.test.ts:e907c4ab9a65:1",
@@ -54971,6 +55040,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -55005,8 +55075,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 37,
-        "endLine": 42,
+        "line": 42,
+        "endLine": 47,
         "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
       },
       "owningService": "identity",
@@ -55032,14 +55102,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/transport/routes.ts:37-42"
+          "services/identity/src/transport/routes.ts:42-47"
         ]
       },
       "persistenceEvent": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["memberships"],
         "events": [],
-        "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+        "evidence": ["services/identity/src/transport/routes.ts:42-47"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
@@ -55115,19 +55185,26 @@
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -55342,6 +55419,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -55350,6 +55428,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/rep-workflows.test.ts:e907c4ab9a65:1",
@@ -55357,6 +55437,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -55391,8 +55472,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 37,
-        "endLine": 42,
+        "line": 42,
+        "endLine": 47,
         "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
       },
       "owningService": "identity",
@@ -55418,14 +55499,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/transport/routes.ts:37-42"
+          "services/identity/src/transport/routes.ts:42-47"
         ]
       },
       "persistenceEvent": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["memberships"],
         "events": [],
-        "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+        "evidence": ["services/identity/src/transport/routes.ts:42-47"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
@@ -55501,19 +55582,26 @@
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -55617,6 +55705,97 @@
       "unresolved": []
     },
     {
+      "id": "api-route:identity:backend:PATCH /v1/tenant",
+      "key": "PATCH /v1/tenant",
+      "kind": "api-route",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/identity/src/transport/routes.ts",
+        "line": 37,
+        "endLine": 41,
+        "fingerprint": "56393e95f94cc32642e1233780aaf7392b01f3cddee1112cbf39154c922b26b7"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "endpoints": [
+        { "method": "PATCH", "path": "/v1/tenant", "service": "identity", "resolution": "literal" },
+        {
+          "method": "PATCH",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": ["requireRole"],
+        "roles": ["admin"],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:141-148",
+          "packages/service-kit/src/http.ts:124-150",
+          "services/identity/src/application/identity.ts:29-56",
+          "services/identity/src/transport/routes.ts:37-41"
+        ]
+      },
+      "persistenceEvent": {
+        "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+        "tables": ["tenant_profiles"],
+        "events": [],
+        "evidence": [
+          "packages/service-kit/src/http.ts:124-150",
+          "services/identity/src/application/identity.ts:29-56"
+        ]
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S02",
+      "categories": [],
+      "tests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [
+          "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
+          "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
+          "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
+          "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-route:identity:backend:PATCH /v1/tenant",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-route:identity:backend:PATCH /v1/tenant",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-route:identity:backend:PATCH /v1/tenant",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "api-route:identity:backend:POST /v1/memberships",
       "key": "POST /v1/memberships",
       "kind": "api-route",
@@ -55624,8 +55803,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 43,
-        "endLine": 47,
+        "line": 48,
+        "endLine": 52,
         "fingerprint": "c56ad82d62e01241fb01c83011fa2805ba45ead6f54e09c384ff4f84530efb2a"
       },
       "owningService": "identity",
@@ -55652,8 +55831,8 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:19-32",
-          "services/identity/src/transport/routes.ts:43-47"
+          "services/identity/src/application/identity.ts:58-71",
+          "services/identity/src/transport/routes.ts:48-52"
         ]
       },
       "persistenceEvent": {
@@ -55662,7 +55841,7 @@
         "events": [],
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:19-32"
+          "services/identity/src/application/identity.ts:58-71"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -55731,7 +55910,7 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:5-18",
+          "services/identity/src/application/identity.ts:14-27",
           "services/identity/src/transport/routes.ts:32-36"
         ]
       },
@@ -55741,26 +55920,33 @@
         "events": [],
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:5-18"
+          "services/identity/src/application/identity.ts:14-27"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S02",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/backend/security-and-gateway.test.ts:db9345798302:1",
           "T:tests/backend/sprint03-regressions.test.ts:849cc9d8d9b2:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
-          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1"
+          "T:tests/backend/sprint03-regressions.test.ts:dce72121cb72:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1",
+          "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71381,8 +71567,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 313,
-        "endLine": 313,
+        "line": 314,
+        "endLine": 314,
         "fingerprint": "c5580bbf62103a0fc80f7e20db65cef7b9beb8d4be6f74339646e1ef8d73e9b2"
       },
       "owningService": null,
@@ -71410,7 +71596,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71442,8 +71629,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 855,
-        "endLine": 864,
+        "line": 893,
+        "endLine": 902,
         "fingerprint": "66784cc37e21a3a5e51eb57e9dea35fbb73b853f76b094f0897820df5826cce3"
       },
       "owningService": null,
@@ -71485,7 +71672,7 @@
       "targetSprint": "S03",
       "categories": ["failure-states"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -71498,10 +71685,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71533,8 +71723,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 316,
-        "endLine": 319,
+        "line": 317,
+        "endLine": 320,
         "fingerprint": "2122e81415ec51772dc288a0197cf7eae1b0a97ddadb3fc358ba714245a304d4"
       },
       "owningService": null,
@@ -71562,7 +71752,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71594,8 +71785,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 809,
-        "endLine": 809,
+        "line": 847,
+        "endLine": 847,
         "fingerprint": "00cea166a2388c7a61a84b5a9b6c7997b668c7ab6d84051d6bad804c6935e855"
       },
       "owningService": null,
@@ -71623,7 +71814,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71655,8 +71847,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 815,
-        "endLine": 816,
+        "line": 853,
+        "endLine": 854,
         "fingerprint": "e6b09a75736b1316fbfa514a7498c7fac90c6f29ce1b7174740439f6833a292b"
       },
       "owningService": null,
@@ -71698,7 +71890,7 @@
       "targetSprint": "S03",
       "categories": ["failure-states"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -71711,10 +71903,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71746,8 +71941,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 532,
-        "endLine": 541,
+        "line": 533,
+        "endLine": 542,
         "fingerprint": "b3b38e85bb443528ba4a59f4d81a744c935308dba020725788150c11a08ecfed"
       },
       "owningService": null,
@@ -71775,7 +71970,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71807,8 +72003,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 570,
-        "endLine": 570,
+        "line": 571,
+        "endLine": 571,
         "fingerprint": "98eb11e7fa10546b58042a10ef1ff3a8154472e0e09530782d5f7e995f193925"
       },
       "owningService": null,
@@ -71836,7 +72032,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71868,8 +72065,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 814,
-        "endLine": 817,
+        "line": 852,
+        "endLine": 855,
         "fingerprint": "368ada6a752c8ab3d1e9fb9d6f4a456cf3df38c1ac2d1ae81f305ba9d8cd8b62"
       },
       "owningService": null,
@@ -71911,7 +72108,7 @@
       "targetSprint": "S03",
       "categories": ["failure-states"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -71924,10 +72121,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -71959,8 +72159,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 557,
-        "endLine": 557,
+        "line": 558,
+        "endLine": 558,
         "fingerprint": "58dd84af00bed6f29ac0005703cea93b9c9be58142a9dea005cc45599c32b8f5"
       },
       "owningService": null,
@@ -71988,7 +72188,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -72020,8 +72221,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 278,
-        "endLine": 282,
+        "line": 279,
+        "endLine": 283,
         "fingerprint": "b46b584a9448c7215ac8621d178560bd42dbc9abdd9c1f6208dd03ced9602923"
       },
       "owningService": null,
@@ -72063,7 +72264,7 @@
       "targetSprint": "S03",
       "categories": ["failure-states"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -72076,10 +72277,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -72111,8 +72315,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 180,
-        "endLine": 180,
+        "line": 181,
+        "endLine": 181,
         "fingerprint": "bf43e87b5a86428b99103df7576366fdaa81a82342ba254787d78433eb71b2a4"
       },
       "owningService": null,
@@ -72140,7 +72344,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -72172,8 +72377,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 185,
-        "endLine": 185,
+        "line": 186,
+        "endLine": 186,
         "fingerprint": "2508936c843580088fa9c8eea47a28b3501223e039efe1562f432c788c1f1e51"
       },
       "owningService": null,
@@ -72201,7 +72406,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -114827,7 +115033,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -114913,7 +115119,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -114999,7 +115205,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -115018,8 +115224,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 849,
-        "endLine": 849,
+        "line": 887,
+        "endLine": 887,
         "fingerprint": "bcf859db81970264a695648be039aeb9899c230bb907642665d1281fe6bb5c0a"
       },
       "owningService": null,
@@ -115047,7 +115253,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115081,7 +115288,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "packages/api-client/src/authenticated-workspace.ts",
@@ -115104,8 +115311,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 240,
-        "endLine": 240,
+        "line": 241,
+        "endLine": 241,
         "fingerprint": "813ce1461478eb4f660e6ac0914cd5e7a4d46172c1fe08e77ad37b2819496bda"
       },
       "owningService": null,
@@ -115133,7 +115340,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115167,7 +115375,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -115186,8 +115394,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 578,
-        "endLine": 578,
+        "line": 579,
+        "endLine": 579,
         "fingerprint": "20714a3e4524c42fafadca45a41c64544afb6638531b00382198b1aaf709c6f2"
       },
       "owningService": null,
@@ -115229,7 +115437,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115242,10 +115450,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115277,8 +115488,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 584,
-        "endLine": 584,
+        "line": 585,
+        "endLine": 585,
         "fingerprint": "cea4fa3b647da3aa6c297aecdefb058eabdf3c0e500d047b87324e6732fe90b0"
       },
       "owningService": null,
@@ -115320,7 +115531,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115333,10 +115544,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115368,8 +115582,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 587,
-        "endLine": 597,
+        "line": 588,
+        "endLine": 598,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "owningService": null,
@@ -115411,7 +115625,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115424,10 +115638,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115459,8 +115676,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 609,
-        "endLine": 625,
+        "line": 610,
+        "endLine": 626,
         "fingerprint": "d8a3af12f1275b5e034ba76836b1a772c9c6e7ad099868261b2f37d242320fcb"
       },
       "owningService": null,
@@ -115502,7 +115719,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115515,10 +115732,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115550,8 +115770,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 640,
-        "endLine": 640,
+        "line": 641,
+        "endLine": 641,
         "fingerprint": "320612c4490cef38df933dcc9905b7eaf1d2297e414ff603bdcce4f21f48ea3a"
       },
       "owningService": null,
@@ -115593,7 +115813,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115606,10 +115826,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115641,8 +115864,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 644,
-        "endLine": 650,
+        "line": 645,
+        "endLine": 651,
         "fingerprint": "bb7d6c5ef0d60896b5b58e6c8b88035a157687942eeb9721b6fece72e252ee4e"
       },
       "owningService": null,
@@ -115684,7 +115907,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115697,10 +115920,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115732,8 +115958,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 656,
-        "endLine": 656,
+        "line": 657,
+        "endLine": 657,
         "fingerprint": "688207e94f9c74b6dfe8b00e747f3bb67d1297620142d534c34681c73d523c64"
       },
       "owningService": null,
@@ -115775,7 +116001,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115788,10 +116014,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115823,8 +116052,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 730,
-        "endLine": 738,
+        "line": 731,
+        "endLine": 739,
         "fingerprint": "8a1550a9ea7e11bfe90111131677b9bd96f8d6b0224e832879a6e028bfb18c15"
       },
       "owningService": null,
@@ -115866,7 +116095,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115879,10 +116108,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -115914,8 +116146,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 748,
-        "endLine": 770,
+        "line": 749,
+        "endLine": 771,
         "fingerprint": "7a2efd277debfc08aecd5214b463a998e4f59a71776929a73eae3b1911516f48"
       },
       "owningService": null,
@@ -115957,7 +116189,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -115970,10 +116202,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116005,9 +116240,9 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 795,
-        "endLine": 795,
-        "fingerprint": "48e34b2d4a62d87908b9fea969200dd50bde0ad33116e43c68dfee4ce73e578c"
+        "line": 776,
+        "endLine": 801,
+        "fingerprint": "f252a0d7e85088e6c195a3a031b2a533f5e0e0f32327be0d24c0047e777ae4c4"
       },
       "owningService": null,
       "targetService": "crm",
@@ -116048,7 +116283,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116061,10 +116296,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116096,8 +116334,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 302,
-        "endLine": 302,
+        "line": 303,
+        "endLine": 303,
         "fingerprint": "8e8407c1c8a8efeeff6e45c1dc5c02ae551e2b8396090cc3d7d92e17c2bdefd5"
       },
       "owningService": null,
@@ -116139,7 +116377,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116152,10 +116390,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116180,6 +116421,100 @@
       "unresolved": []
     },
     {
+      "id": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+      "key": "button:doc",
+      "kind": "handler",
+      "apps": ["admin"],
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/workspace.ts",
+        "line": 833,
+        "endLine": 833,
+        "fingerprint": "48e34b2d4a62d87908b9fea969200dd50bde0ad33116e43c68dfee4ce73e578c"
+      },
+      "owningService": null,
+      "targetService": "crm",
+      "endpoints": [
+        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
+        {
+          "method": "GET",
+          "path": "/v1/crm/configuration",
+          "service": "crm",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": [
+          "apps/admin-web/src/server/api.ts:132-166",
+          "apps/admin-web/src/server/api.ts:167-174",
+          "apps/admin-web/src/server/api.ts:175-191",
+          "apps/admin-web/src/server/api.ts:72-76",
+          "apps/admin-web/src/server/api.ts:77-84"
+        ]
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S03",
+      "categories": [],
+      "tests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [
+          "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+        ],
+        "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
+          "T:tests/admin/e2e.ts:27fc2aae5f10:1",
+          "T:tests/admin/e2e.ts:a2a97a674cd0:1",
+          "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:3",
       "key": "button:doc",
       "kind": "handler",
@@ -116187,8 +116522,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 380,
-        "endLine": 380,
+        "line": 381,
+        "endLine": 381,
         "fingerprint": "2b9a3ac6b6c6e17a75f35ce768478bace5e2417c678462560f051734a7befa28"
       },
       "owningService": null,
@@ -116230,7 +116565,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116243,10 +116578,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116278,8 +116616,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 382,
-        "endLine": 382,
+        "line": 383,
+        "endLine": 383,
         "fingerprint": "5e0a98c8de88bd7a0438858505dc0f971e11bdaa4dd4d524c1415c0ebd597f84"
       },
       "owningService": null,
@@ -116321,7 +116659,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116334,10 +116672,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116369,8 +116710,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 384,
-        "endLine": 387,
+        "line": 385,
+        "endLine": 388,
         "fingerprint": "0dd0d330d10b65f86f70e065c6bc709212dd1772d26f0c8fc6b839a9e3d04fc4"
       },
       "owningService": null,
@@ -116412,7 +116753,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116425,10 +116766,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116460,8 +116804,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 479,
-        "endLine": 479,
+        "line": 480,
+        "endLine": 480,
         "fingerprint": "f6e60c1f46ad237d855f19bd361b11db0f30360e960c87b0364e0cbf060f625c"
       },
       "owningService": null,
@@ -116503,7 +116847,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116516,10 +116860,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116551,8 +116898,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 492,
-        "endLine": 499,
+        "line": 493,
+        "endLine": 500,
         "fingerprint": "1c23e6f8087a537809bf97a033b2d8e22316c0f96ba9ff7f93fbeb35ee871d5f"
       },
       "owningService": null,
@@ -116594,7 +116941,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116607,10 +116954,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116642,8 +116992,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 501,
-        "endLine": 517,
+        "line": 502,
+        "endLine": 518,
         "fingerprint": "5efc3d75afd3d8f5a8a3cb255c969acb3d391ede3c31ee92bf132fd8b88a9f61"
       },
       "owningService": null,
@@ -116685,7 +117035,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116698,10 +117048,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116733,8 +117086,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 577,
-        "endLine": 577,
+        "line": 578,
+        "endLine": 578,
         "fingerprint": "e69d0223e65b53fa6fe7d2bdf1d7f14e1a55e695ac0218b832baa315096de970"
       },
       "owningService": null,
@@ -116776,7 +117129,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116789,10 +117142,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116824,8 +117180,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 305,
-        "endLine": 354,
+        "line": 306,
+        "endLine": 355,
         "fingerprint": "31814f64a3720a79443da831534c5bdf924cf0e82a5a219ad1d65fab3b3a9ee2"
       },
       "owningService": null,
@@ -116867,7 +117223,7 @@
       "targetSprint": "S03",
       "categories": [],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -116880,10 +117236,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116915,8 +117274,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 214,
-        "endLine": 217,
+        "line": 215,
+        "endLine": 218,
         "fingerprint": "8caef01bd5cbe879d8826cad3c3060e7426f2145af716a644628091d2ebe2bd2"
       },
       "owningService": null,
@@ -116944,7 +117303,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -116977,7 +117337,7 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -116996,8 +117356,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 850,
-        "endLine": 850,
+        "line": 888,
+        "endLine": 888,
         "fingerprint": "ca09e6a452ffe5751247ab2dc5682c1b80ce0eb97653f62649187e2dc9b02072"
       },
       "owningService": null,
@@ -117025,7 +117385,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -117055,7 +117416,7 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -117098,8 +117459,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 426,
-        "endLine": 432,
+        "line": 427,
+        "endLine": 433,
         "fingerprint": "31fa4a66d52eabc4bd44325197b5816a2b17a98a66001a4b889d9a431c73d064"
       },
       "owningService": null,
@@ -117141,7 +117502,7 @@
       "targetSprint": "S03",
       "categories": ["search-filter"],
       "tests": {
-        "contract": [],
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
@@ -117154,10 +117515,13 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -117189,8 +117553,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 184,
-        "endLine": 184,
+        "line": 185,
+        "endLine": 185,
         "fingerprint": "510e423f8f1e258c13207e199fee9d2118675b72dc5b79690655d86e4cd67da5"
       },
       "owningService": null,
@@ -117218,7 +117582,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -117252,7 +117617,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "packages/api-client/src/authenticated-workspace.ts",
@@ -117275,8 +117640,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 851,
-        "endLine": 851,
+        "line": 889,
+        "endLine": 889,
         "fingerprint": "7a6b3f532c625004626411871b7119bf4c9f212fe764dda5060ec2a7d95cac6c"
       },
       "owningService": null,
@@ -117304,7 +117669,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -117338,7 +117704,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "packages/api-client/src/authenticated-workspace.ts",
@@ -137672,8 +138038,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/application/identity.ts",
-        "line": 10,
-        "endLine": 10,
+        "line": 19,
+        "endLine": 19,
         "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
       },
       "owningService": "identity",
@@ -137686,7 +138052,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/application/identity.ts:10-10"
+          "services/identity/src/application/identity.ts:19-19"
         ]
       },
       "persistenceEvent": {
@@ -137735,8 +138101,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/application/identity.ts",
-        "line": 24,
-        "endLine": 24,
+        "line": 34,
+        "endLine": 34,
         "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
       },
       "owningService": "identity",
@@ -137749,7 +138115,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/application/identity.ts:24-24"
+          "services/identity/src/application/identity.ts:34-34"
         ]
       },
       "persistenceEvent": {
@@ -137791,6 +138157,69 @@
       ]
     },
     {
+      "id": "permission:services/identity/src/application/identity.ts:afce00901668:3",
+      "key": "requireRole:admin",
+      "kind": "permission",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/identity/src/application/identity.ts",
+        "line": 63,
+        "endLine": 63,
+        "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "endpoints": [],
+      "authorization": {
+        "status": "SOURCE_CONTROLS_OBSERVED_NOT_RUNTIME_PROOF",
+        "controls": ["requireRole"],
+        "roles": ["admin"],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:141-148",
+          "services/identity/src/application/identity.ts:63-63"
+        ]
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "targetSprint": "S02",
+      "categories": ["permissions"],
+      "tests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": [
+        "No source-reference test mapping discovered; required tests remain planned, not executed."
+      ]
+    },
+    {
       "id": "permission:services/identity/src/transport/routes.ts:afce00901668:1",
       "key": "requireRole:admin",
       "kind": "permission",
@@ -137798,8 +138227,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 38,
-        "endLine": 38,
+        "line": 43,
+        "endLine": 43,
         "fingerprint": "ec1136b96969b04c48c2bf31871cf03b4cb688cdbd7844c3046cfed871465e43"
       },
       "owningService": "identity",
@@ -137812,7 +138241,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/transport/routes.ts:38-38"
+          "services/identity/src/transport/routes.ts:43-43"
         ]
       },
       "persistenceEvent": {
@@ -142732,8 +143161,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 53,
-        "endLine": 53,
+        "line": 54,
+        "endLine": 54,
         "fingerprint": "4298194025a996e66e1473ecb51f7ea2de06a6c702331adadde65ff9ee4baa4f"
       },
       "owningService": null,
@@ -142780,7 +143209,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -142822,7 +143252,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -142944,8 +143374,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 42,
-        "endLine": 42,
+        "line": 43,
+        "endLine": 43,
         "fingerprint": "86e721b52aecf87f186e31e134658bb28bbb9d26d00b0ebd66cc0dd6d044f5cd"
       },
       "owningService": null,
@@ -142973,7 +143403,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -143015,7 +143446,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -143034,8 +143465,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 38,
-        "endLine": 38,
+        "line": 39,
+        "endLine": 39,
         "fingerprint": "c97875f0d13998bdb501920a3b26648342597ec3fac20b633efefd2db2e3d54b"
       },
       "owningService": null,
@@ -143082,7 +143513,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -143128,7 +143560,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/discovery-routes.ts",
@@ -143234,8 +143666,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 54,
-        "endLine": 54,
+        "line": 55,
+        "endLine": 55,
         "fingerprint": "e7f11a391e14934e36bb44c381e2f78520012148a597deb5770e719d0b084cc8"
       },
       "owningService": null,
@@ -143282,7 +143714,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -143324,7 +143757,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/routes.ts",
@@ -143432,8 +143865,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 58,
-        "endLine": 58,
+        "line": 59,
+        "endLine": 59,
         "fingerprint": "b28861a83839819b96c783aace77f3b258106a4e7a4d4fa907514ea4e5b1de1b"
       },
       "owningService": null,
@@ -143492,7 +143925,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -143534,7 +143968,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/conversation-routes.ts",
@@ -143733,8 +144167,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 43,
-        "endLine": 43,
+        "line": 44,
+        "endLine": 44,
         "fingerprint": "b25a3933baf6dbe9e7d1c69e62fbd626709956f196fb009a5fdd5f89abde1133"
       },
       "owningService": null,
@@ -143787,7 +144221,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -143829,7 +144264,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -143985,8 +144420,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 37,
-        "endLine": 37,
+        "line": 38,
+        "endLine": 38,
         "fingerprint": "ba01d8920dabc3d6bee6c79ea040c180f0295a32a58ea668c77d3ebc76d8f409"
       },
       "owningService": null,
@@ -144069,7 +144504,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -144115,7 +144551,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -144419,8 +144855,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 56,
-        "endLine": 56,
+        "line": 57,
+        "endLine": 57,
         "fingerprint": "7dac654ea3c804ed5db7ed14fedd5da2699aa0f30c94bfe7e0642d6119939b8b"
       },
       "owningService": null,
@@ -144473,7 +144909,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -144515,7 +144952,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -144662,8 +145099,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 60,
-        "endLine": 60,
+        "line": 61,
+        "endLine": 61,
         "fingerprint": "02a9b5eafc8912db72703817d7a651771caa6c33c1ed94844913a789d643dfb6"
       },
       "owningService": null,
@@ -144704,7 +145141,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -144746,11 +145184,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -144761,8 +145199,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -144772,14 +145210,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           },
           {
@@ -144787,8 +145225,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 43,
-              "endLine": 47,
+              "line": 48,
+              "endLine": 52,
               "fingerprint": "c56ad82d62e01241fb01c83011fa2805ba45ead6f54e09c384ff4f84530efb2a"
             },
             "authorization": {
@@ -144799,8 +145237,8 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32",
-                "services/identity/src/transport/routes.ts:43-47"
+                "services/identity/src/application/identity.ts:58-71",
+                "services/identity/src/transport/routes.ts:48-52"
               ]
             },
             "persistenceEvent": {
@@ -144809,7 +145247,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32"
+                "services/identity/src/application/identity.ts:58-71"
               ]
             }
           }
@@ -144827,8 +145265,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 59,
-        "endLine": 59,
+        "line": 60,
+        "endLine": 60,
         "fingerprint": "f37c9c461dbdf634696f42f643ec32828ecfa59c0b3e48712637fa3642f74ab3"
       },
       "owningService": null,
@@ -144869,7 +145307,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -144911,7 +145350,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -144993,8 +145432,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 49,
-        "endLine": 49,
+        "line": 50,
+        "endLine": 50,
         "fingerprint": "3a19254d82a9cd359948233d877deb96e0d25c4ce5e5f8feccf0b186f0dba540"
       },
       "owningService": null,
@@ -145047,7 +145486,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -145089,7 +145529,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -145256,8 +145696,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 55,
-        "endLine": 55,
+        "line": 56,
+        "endLine": 56,
         "fingerprint": "968df2b33a46affab02910d258c22bfdab88f2798386599e7e8988722f38b031"
       },
       "owningService": null,
@@ -145340,7 +145780,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -145382,7 +145823,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
@@ -145708,8 +146149,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 51,
-        "endLine": 51,
+        "line": 52,
+        "endLine": 52,
         "fingerprint": "1b370c4a73f47e38523963eed06795b004683e6cb56961e69c7ff0019e148ed3"
       },
       "owningService": null,
@@ -145780,7 +146221,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -145826,7 +146268,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -146093,8 +146535,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 46,
-        "endLine": 46,
+        "line": 47,
+        "endLine": 47,
         "fingerprint": "89b1b96c88b00cd8c0a1f067d9a14c2fe59dbf730b3050077c96b89e0f77c757"
       },
       "owningService": null,
@@ -146141,7 +146583,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -146183,7 +146626,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -146291,8 +146734,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 39,
-        "endLine": 39,
+        "line": 40,
+        "endLine": 40,
         "fingerprint": "2b9720751098076d75fd5792bd67502b8a416dd92bb2475a4da4d40ab529d88e"
       },
       "owningService": null,
@@ -146375,7 +146818,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -146421,7 +146865,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -146725,8 +147169,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 45,
-        "endLine": 45,
+        "line": 46,
+        "endLine": 46,
         "fingerprint": "053991b9c28bf071e8cc05d74e9eb6df9a2b8200f730e9af92095df6aeb4b71c"
       },
       "owningService": null,
@@ -146761,7 +147205,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -146803,11 +147248,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -146818,8 +147263,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -146829,14 +147274,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           }
         ],
@@ -146853,8 +147298,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 41,
-        "endLine": 41,
+        "line": 42,
+        "endLine": 42,
         "fingerprint": "c7a63f8c2dd55f32269b254241bd85cd96dfb47c11436a8b5262534031fe6b2e"
       },
       "owningService": null,
@@ -146882,7 +147327,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -146924,7 +147370,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           }
         ],
         "originalEndpoints": [],
@@ -146943,8 +147389,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 50,
-        "endLine": 50,
+        "line": 51,
+        "endLine": 51,
         "fingerprint": "1f47e18ca9f7c6e774c4f2a4930daed2f4a8bfe6f809bba2ef162275187a3e3a"
       },
       "owningService": null,
@@ -146997,7 +147443,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -147039,7 +147486,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -147210,8 +147657,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 52,
-        "endLine": 52,
+        "line": 53,
+        "endLine": 53,
         "fingerprint": "500212f6dd3ee0c34e59fabed8e051ff7f1f53138abc55171ee879ad1e846666"
       },
       "owningService": null,
@@ -147258,7 +147705,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -147300,7 +147748,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/service-request-routes.ts",
@@ -147428,8 +147876,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 41,
+        "endLine": 41,
         "fingerprint": "4c0dc561211924d1aaf1c8e8241daa5e60309ad5191f962015ff9c779aa26dbe"
       },
       "owningService": null,
@@ -147470,7 +147918,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -147512,11 +147961,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -147561,7 +148010,7 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:5-18",
+                "services/identity/src/application/identity.ts:14-27",
                 "services/identity/src/transport/routes.ts:32-36"
               ]
             },
@@ -147571,7 +148020,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:5-18"
+                "services/identity/src/application/identity.ts:14-27"
               ]
             }
           }
@@ -147589,8 +148038,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 48,
-        "endLine": 48,
+        "line": 49,
+        "endLine": 49,
         "fingerprint": "814521613053bc4dd643e254348a4b5c02e8e349fa2dbdc350ec814163eec92a"
       },
       "owningService": null,
@@ -147643,7 +148092,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -147685,7 +148135,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -147850,8 +148300,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 57,
-        "endLine": 57,
+        "line": 58,
+        "endLine": 58,
         "fingerprint": "4d011e8f6b591a93714b74e584caad39cbaa0d0d98f6351195276af5cd3c7070"
       },
       "owningService": null,
@@ -147904,7 +148354,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -147946,7 +148397,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -148095,8 +148546,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 44,
-        "endLine": 44,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "c277ba318078cc9855f46ddbc4030e14794ec5e422df9ceff4bcdc385c90f4d4"
       },
       "owningService": null,
@@ -148137,7 +148588,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -148179,11 +148631,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -148194,8 +148646,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -148205,14 +148657,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           },
           {
@@ -148220,8 +148672,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 43,
-              "endLine": 47,
+              "line": 48,
+              "endLine": 52,
               "fingerprint": "c56ad82d62e01241fb01c83011fa2805ba45ead6f54e09c384ff4f84530efb2a"
             },
             "authorization": {
@@ -148232,8 +148684,8 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32",
-                "services/identity/src/transport/routes.ts:43-47"
+                "services/identity/src/application/identity.ts:58-71",
+                "services/identity/src/transport/routes.ts:48-52"
               ]
             },
             "persistenceEvent": {
@@ -148242,7 +148694,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32"
+                "services/identity/src/application/identity.ts:58-71"
               ]
             }
           }
@@ -148260,8 +148712,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 47,
-        "endLine": 47,
+        "line": 48,
+        "endLine": 48,
         "fingerprint": "86ad1dacc5c19dafcf703746901bb996b22ee7b8fd2c9f66242c00a2625e4394"
       },
       "owningService": null,
@@ -148332,7 +148784,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -148374,7 +148827,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/routes.ts",
@@ -152021,6 +152474,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -154601,6 +155056,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+          "T:tests/admin/admin.test.ts:d393fa71e765:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -161060,8 +161517,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 374,
-        "endLine": 374,
+        "line": 375,
+        "endLine": 375,
         "fingerprint": "05e44729542556fca279ddc958c01080aac5409b171ae2f17043d0d196641353"
       },
       "owningService": null,
@@ -161089,7 +161546,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -161121,8 +161579,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 408,
-        "endLine": 408,
+        "line": 409,
+        "endLine": 409,
         "fingerprint": "7901da8feb7562459e98f7a82a552dab53555011382d9980796957444981daeb"
       },
       "owningService": null,
@@ -161150,7 +161608,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -161182,8 +161641,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 151,
-        "endLine": 161,
+        "line": 152,
+        "endLine": 162,
         "fingerprint": "33b6cb654c223f356cd379bc7ec57388495a73cef5e49f082ea833bae44659c1"
       },
       "owningService": null,
@@ -161211,7 +161670,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -161243,8 +161703,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 369,
-        "endLine": 369,
+        "line": 370,
+        "endLine": 370,
         "fingerprint": "bcbd74801800e9a59924dd23241d9f57f976e44223efd3bb263606d6a1cc0f0b"
       },
       "owningService": null,
@@ -161272,7 +161732,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -161304,8 +161765,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 151,
-        "endLine": 174,
+        "line": 152,
+        "endLine": 175,
         "fingerprint": "eed087eddda7bc90c9e731a5af00e71317487c82009059b563da7613c73e4a80"
       },
       "owningService": null,
@@ -161333,7 +161794,8 @@
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
           "T:tests/admin/admin.test.ts:592366810442:1",
-          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1"
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -173751,8 +174213,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "b840b8e4e7f35a00daf24b1a5087d9490c9b47ad77944505fa95179e074693a2"
       },
       "owningService": "identity",
@@ -173768,7 +174230,7 @@
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["memberships"],
         "events": [],
-        "evidence": ["services/identity/src/transport/routes.ts:40-40"]
+        "evidence": ["services/identity/src/transport/routes.ts:45-45"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
       "targetSprint": "S02",
@@ -173810,8 +174272,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "215983c12f6db1552ddb99fa4f2415292e724364303159ccabb6db57581d6538"
       },
       "owningService": "identity",
@@ -175347,6 +175809,22 @@
       "path": "tests/admin/admin.test.ts",
       "line": 558,
       "title": "S05 opening a form reads each lookup list once and never loops or refetches while idle",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/admin/admin.test.ts:d183e5ae2681:1",
+      "path": "tests/admin/admin.test.ts",
+      "line": 660,
+      "title": "S10 Admin tenant settings edit persists through the real form contract and never exposes OIDC controls",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/admin/admin.test.ts:d393fa71e765:1",
+      "path": "tests/admin/admin.test.ts",
+      "line": 738,
+      "title": "S10 tenant metadata changes through the actual gateway and tenant-scoped service; no identity privilege grants",
       "scope": "unit",
       "environment": "node"
     },
@@ -176923,6 +177401,22 @@
       "path": "tests/backend/staging-cors-config.test.ts",
       "line": 11,
       "title": "staging preview CORS additions preserve every existing web/native origin",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+      "path": "tests/backend/tenant-profile.test.ts",
+      "line": 8,
+      "title": "S10 tenant profile edits persist, validate versions and replay safely without altering OIDC access",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/tenant-profile.test.ts:fea6dc36a407:1",
+      "path": "tests/backend/tenant-profile.test.ts",
+      "line": 88,
+      "title": "S10 tenant display profile cannot be updated before an admin creates it",
       "scope": "integration",
       "environment": "node"
     },
@@ -179592,24 +180086,24 @@
     }
   ],
   "totals": {
-    "features": 2215,
-    "sourceFiles": 651,
-    "runtimeRegistrations": 466,
-    "testCatalogEntries": 616,
+    "features": 2218,
+    "sourceFiles": 652,
+    "runtimeRegistrations": 467,
+    "testCatalogEntries": 620,
     "unmappedWorkflows": 239,
-    "unresolvedFeatures": 1273,
+    "unresolvedFeatures": 1274,
     "kind:account-lifecycle": 76,
     "kind:action": 143,
     "kind:api-call": 238,
-    "kind:api-route": 207,
+    "kind:api-route": 208,
     "kind:background-job": 25,
     "kind:configuration": 50,
     "kind:export": 30,
     "kind:failure-state": 541,
     "kind:form": 99,
-    "kind:handler": 255,
+    "kind:handler": 256,
     "kind:native-adapter": 28,
-    "kind:permission": 87,
+    "kind:permission": 88,
     "kind:route": 116,
     "kind:search-filter": 320
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
+  "sourceDigest": "5d1ed051bf45c9026d76d5e276d3af235e295ab2841aff5c3534e4d2d9da1fd1",
   "trustBoundaries": [
     {
       "id": "TB1",
@@ -20624,7 +20624,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/transport/routes.ts:37-42"
+          "services/identity/src/transport/routes.ts:42-47"
         ]
       },
       "tables": ["memberships"],
@@ -20749,7 +20749,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/identity/src/transport/routes.ts:37-42"
+          "services/identity/src/transport/routes.ts:42-47"
         ]
       },
       "tables": ["memberships"],
@@ -20818,6 +20818,37 @@
       "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
+      "featureId": "api-route:identity:backend:PATCH /v1/tenant",
+      "source": "services/identity/src/transport/routes.ts",
+      "mode": "backend",
+      "owner": "identity",
+      "endpoints": [
+        { "method": "PATCH", "path": "/v1/tenant", "service": "identity", "resolution": "literal" },
+        {
+          "method": "PATCH",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": ["requireRole"],
+        "roles": ["admin"],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:141-148",
+          "packages/service-kit/src/http.ts:124-150",
+          "services/identity/src/application/identity.ts:29-56",
+          "services/identity/src/transport/routes.ts:37-41"
+        ]
+      },
+      "tables": ["tenant_profiles"],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "api-route:identity:backend:POST /v1/memberships",
       "source": "services/identity/src/transport/routes.ts",
       "mode": "backend",
@@ -20844,8 +20875,8 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:19-32",
-          "services/identity/src/transport/routes.ts:43-47"
+          "services/identity/src/application/identity.ts:58-71",
+          "services/identity/src/transport/routes.ts:48-52"
         ]
       },
       "tables": ["memberships"],
@@ -20875,7 +20906,7 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
           "packages/service-kit/src/http.ts:124-150",
-          "services/identity/src/application/identity.ts:5-18",
+          "services/identity/src/application/identity.ts:14-27",
           "services/identity/src/transport/routes.ts:32-36"
         ]
       },
@@ -28386,6 +28417,43 @@
       "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
+      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+      "source": "apps/admin-web/src/server/workspace.ts",
+      "mode": "server",
+      "owner": null,
+      "endpoints": [
+        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
+        {
+          "method": "GET",
+          "path": "/v1/crm/configuration",
+          "service": "crm",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": [
+          "apps/admin-web/src/server/api.ts:132-166",
+          "apps/admin-web/src/server/api.ts:167-174",
+          "apps/admin-web/src/server/api.ts:175-191",
+          "apps/admin-web/src/server/api.ts:72-76",
+          "apps/admin-web/src/server/api.ts:77-84"
+        ]
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:3",
       "source": "apps/admin-web/src/server/workspace.ts",
       "mode": "server",
@@ -32471,7 +32539,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -32642,7 +32710,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/discovery-routes.ts",
@@ -32793,7 +32861,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/routes.ts",
@@ -32958,7 +33026,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/conversation-routes.ts",
@@ -33208,7 +33276,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -33449,7 +33517,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -33804,7 +33872,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -33990,11 +34058,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -34005,8 +34073,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -34016,14 +34084,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           },
           {
@@ -34031,8 +34099,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 43,
-              "endLine": 47,
+              "line": 48,
+              "endLine": 52,
               "fingerprint": "c56ad82d62e01241fb01c83011fa2805ba45ead6f54e09c384ff4f84530efb2a"
             },
             "authorization": {
@@ -34043,8 +34111,8 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32",
-                "services/identity/src/transport/routes.ts:43-47"
+                "services/identity/src/application/identity.ts:58-71",
+                "services/identity/src/transport/routes.ts:48-52"
               ]
             },
             "persistenceEvent": {
@@ -34053,7 +34121,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32"
+                "services/identity/src/application/identity.ts:58-71"
               ]
             }
           }
@@ -34110,7 +34178,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -34243,7 +34311,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -34491,7 +34559,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
@@ -34890,7 +34958,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -35202,7 +35270,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -35395,7 +35463,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -35732,11 +35800,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -35747,8 +35815,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -35758,14 +35826,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           }
         ],
@@ -35833,7 +35901,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -36049,7 +36117,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/service-request-routes.ts",
@@ -36216,11 +36284,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -36265,7 +36333,7 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:5-18",
+                "services/identity/src/application/identity.ts:14-27",
                 "services/identity/src/transport/routes.ts:32-36"
               ]
             },
@@ -36275,7 +36343,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:5-18"
+                "services/identity/src/application/identity.ts:14-27"
               ]
             }
           }
@@ -36344,7 +36412,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -36560,7 +36628,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -36748,11 +36816,11 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
-            "sha256": "3edf9663a29f35f5e81866f36a86e441e25698e3b803fb9c1d58f0724545c8b4"
+            "sha256": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9"
           }
         ],
         "originalEndpoints": [],
@@ -36763,8 +36831,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 37,
-              "endLine": 42,
+              "line": 42,
+              "endLine": 47,
               "fingerprint": "ec754177928fee2fae785a6c055a18ca1f64640f55dd101b454001789d510602"
             },
             "authorization": {
@@ -36774,14 +36842,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "services/identity/src/transport/routes.ts:37-42"
+                "services/identity/src/transport/routes.ts:42-47"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["memberships"],
               "events": [],
-              "evidence": ["services/identity/src/transport/routes.ts:37-42"]
+              "evidence": ["services/identity/src/transport/routes.ts:42-47"]
             }
           },
           {
@@ -36789,8 +36857,8 @@
             "owningService": "identity",
             "source": {
               "path": "services/identity/src/transport/routes.ts",
-              "line": 43,
-              "endLine": 47,
+              "line": 48,
+              "endLine": 52,
               "fingerprint": "c56ad82d62e01241fb01c83011fa2805ba45ead6f54e09c384ff4f84530efb2a"
             },
             "authorization": {
@@ -36801,8 +36869,8 @@
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32",
-                "services/identity/src/transport/routes.ts:43-47"
+                "services/identity/src/application/identity.ts:58-71",
+                "services/identity/src/transport/routes.ts:48-52"
               ]
             },
             "persistenceEvent": {
@@ -36811,7 +36879,7 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/identity/src/application/identity.ts:19-32"
+                "services/identity/src/application/identity.ts:58-71"
               ]
             }
           }
@@ -36898,7 +36966,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "6d4d9c4b6531cedd3927723972c34d7c4f5be714de7582a88d9bc7c765c1a411"
           },
           {
             "path": "services/sales/src/transport/routes.ts",

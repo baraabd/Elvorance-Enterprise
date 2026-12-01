@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
+  "sourceDigest": "5d1ed051bf45c9026d76d5e276d3af235e295ab2841aff5c3534e4d2d9da1fd1",
   "workspaces": [
     {
       "name": "@elvorance/admin-web",
@@ -2668,6 +2668,18 @@
       "source": "tests/backend/staging-cors-config.test.ts",
       "specifier": "../../services/api-gateway/src/infrastructure/cors.ts"
     },
+    { "source": "tests/backend/tenant-profile.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/tenant-profile.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/tenant-profile.test.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/backend/tenant-profile.test.ts",
+      "specifier": "../../services/identity/src/app.ts"
+    },
+    {
+      "source": "tests/backend/tenant-profile.test.ts",
+      "specifier": "../../services/identity/src/infrastructure/migrations/001_initial.ts"
+    },
+    { "source": "tests/backend/tenant-profile.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/tracking-and-communications.test.ts", "specifier": "node:test" },
     {
       "source": "tests/backend/tracking-and-communications.test.ts",
@@ -3803,6 +3815,7 @@
         "api-route:identity:backend:HEAD /v1/memberships",
         "api-route:identity:backend:HEAD /v1/tenant",
         "api-route:identity:backend:PATCH /v1/me/profile",
+        "api-route:identity:backend:PATCH /v1/tenant",
         "api-route:identity:backend:POST /v1/memberships",
         "api-route:identity:backend:POST /v1/tenant"
       ]

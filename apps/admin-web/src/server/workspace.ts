@@ -6,6 +6,7 @@ import {
   errorText,
   object,
   paths,
+  row,
   segment,
   type Resource,
   type Row,
@@ -769,7 +770,44 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
               }),
           ),
         );
-      content.append(el(doc, 'p', 'تعديل الملف وإعدادات الأمان غير متاحين في العقد الحالي.'));
+      if (data.tenant != null) {
+        const current = row(data.tenant);
+        content.append(
+          button(
+            doc,
+            'تعديل ملف المؤسسة',
+            () =>
+              void showForm(
+                {
+                  id: 'tenant-edit',
+                  label: 'تعديل ملف المؤسسة',
+                  method: 'PATCH',
+                  path: '/v1/identity/tenant',
+                  versioned: true,
+                  fields: [
+                    { key: 'name', label: 'اسم المؤسسة', min: 2, max: 150, required: true },
+                    {
+                      key: 'locale',
+                      label: 'اللغة',
+                      type: 'select',
+                      choices: ['ar', 'en'],
+                      required: true,
+                    },
+                    { key: 'currency', label: 'العملة', min: 3, max: 3, required: true },
+                  ],
+                },
+                current,
+              ),
+          ),
+        );
+      }
+      content.append(
+        el(
+          doc,
+          'p',
+          'حسابات الدخول والأدوار وإعدادات الأمان الفعلية تُدار لدى موفر الهوية ولا يغيّرها تعديل هذا الملف.',
+        ),
+      );
       return;
     }
     content.replaceChildren(el(doc, 'h2', screenTitles[screen]));

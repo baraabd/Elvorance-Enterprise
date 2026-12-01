@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "b89d5a24d9fc3575a5e91b38fe2de7b2f515abf7447fae86090464e0e62e0309",
+  "sourceDigest": "5d1ed051bf45c9026d76d5e276d3af235e295ab2841aff5c3534e4d2d9da1fd1",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
   "sourceBoundDecisions": 298,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1273,
+    "unresolvedRecords": 1274,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1273,
+    "recordsWithOnlyTestMappingDebt": 1274,
     "workflowsWithoutTestCandidates": 239
   },
-  "categoryCounts": { "test-mapping": 1273 },
+  "categoryCounts": { "test-mapping": 1274 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -960,6 +960,7 @@
       "permission:services/delivery/src/transport/routes.ts:f515fa2137b0:1",
       "permission:services/identity/src/application/identity.ts:afce00901668:1",
       "permission:services/identity/src/application/identity.ts:afce00901668:2",
+      "permission:services/identity/src/application/identity.ts:afce00901668:3",
       "permission:services/identity/src/transport/routes.ts:afce00901668:1",
       "permission:services/sales/src/application/assignment.ts:0ab17a2f1bc5:1",
       "permission:services/sales/src/application/assignment.ts:396a3df576e5:1",
@@ -36186,8 +36187,8 @@
       "featureId": "permission:services/identity/src/application/identity.ts:afce00901668:1",
       "source": {
         "path": "services/identity/src/application/identity.ts",
-        "line": 10,
-        "endLine": 10,
+        "line": 19,
+        "endLine": 19,
         "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
       },
       "owningService": "identity",
@@ -36223,8 +36224,8 @@
       "featureId": "permission:services/identity/src/application/identity.ts:afce00901668:2",
       "source": {
         "path": "services/identity/src/application/identity.ts",
-        "line": 24,
-        "endLine": 24,
+        "line": 34,
+        "endLine": 34,
         "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
       },
       "owningService": "identity",
@@ -36257,11 +36258,48 @@
       "disposition": "OPEN_NOT_ACCEPTED"
     },
     {
+      "featureId": "permission:services/identity/src/application/identity.ts:afce00901668:3",
+      "source": {
+        "path": "services/identity/src/application/identity.ts",
+        "line": 63,
+        "endLine": 63,
+        "fingerprint": "2088ed04437a47a5dd86b83c968fee1d34e1b5beb3abdae566b7692fa605566d"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:permission:services/identity/src/application/identity.ts:afce00901668:3",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
       "featureId": "permission:services/identity/src/transport/routes.ts:afce00901668:1",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 38,
-        "endLine": 38,
+        "line": 43,
+        "endLine": 43,
         "fingerprint": "ec1136b96969b04c48c2bf31871cf03b4cb688cdbd7844c3046cfed871465e43"
       },
       "owningService": "identity",
@@ -47841,8 +47879,8 @@
       "featureId": "search-filter:services/identity/src/transport/routes.ts:b218eb8cd8d0:1",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "b840b8e4e7f35a00daf24b1a5087d9490c9b47ad77944505fa95179e074693a2"
       },
       "owningService": "identity",
@@ -47878,8 +47916,8 @@
       "featureId": "search-filter:services/identity/src/transport/routes.ts:e07e155fcd80:1",
       "source": {
         "path": "services/identity/src/transport/routes.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "215983c12f6db1552ddb99fa4f2415292e724364303159ccabb6db57581d6538"
       },
       "owningService": "identity",
