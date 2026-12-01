@@ -1,0 +1,67 @@
+name: Publish audited dependency correction
+on:
+  push:
+    branches:
+      - ops/publish-cross-spawn-20261201
+    paths:
+      - .github/workflows/publish-cross-spawn-20261201.yml
+permissions:
+  contents: write
+concurrency:
+  group: publish-cross-spawn-20261201
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - name: Apply exact reviewed cross-spawn security update and rerun full checks
+        shell: bash
+        env:
+          BASE_SHA: 1322e27d78b9ede88ad08559b6975a3a4e8b29be
+          BASE_TREE: 651eea9def882bff719e81401c7c259a78b9c3ee
+          PATCH_SHA256: b7a5e0a811220eb79f70a1d4cb5462ac7dddfa9898a933866510bde35e3a2b28
+          GZ_SHA256: 42450900fc452e8e14f38e3ba4707f4900a5c3faab7a5bad71d7e7d193db192e
+          TARGET_BRANCH: fix/admin-tenant-profile-20261201
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "ops/publish-cross-spawn-20261201"
+          test "$(git rev-parse "$BASE_SHA^{tree}")" = "$BASE_TREE"
+          current=$(git ls-remote --heads origin "refs/heads/$TARGET_BRANCH" | cut -f1)
+          test "$current" = "$BASE_SHA"
+          printf '%s  %s\n' "$GZ_SHA256" .github/reviewed-patches/cross-spawn-20261201.patch.gz | sha256sum -c -
+          gzip -dc .github/reviewed-patches/cross-spawn-20261201.patch.gz > /tmp/secure-cross-spawn.patch
+          printf '%s  %s\n' "$PATCH_SHA256" /tmp/secure-cross-spawn.patch | sha256sum -c -
+          git switch --detach "$BASE_SHA"
+          git apply --check /tmp/secure-cross-spawn.patch
+          git apply /tmp/secure-cross-spawn.patch
+          npm ci
+          node -e 'const p=require("./package.json");const l=require("./package-lock.json");if(p.overrides?.["cross-spawn"]!=="7.1.0"||l.packages["node_modules/cross-spawn"]?.version!=="7.1.0")throw Error("Vulnerable cross-spawn remains")'
+          npm audit --audit-level=high
+          npm ls cross-spawn --all
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          npm run check:types
+          npm run check:boundaries
+          npm run build
+          npm test
+          npm run inventory:check
+          node tooling/qa/sprint09-matrix.mts
+          npm run check:format
+          npm run test:parity
+          npm run test:regression
+          git add -- package.json package-lock.json docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/feature-matrix.json docs/production/ownership-dependency-map.json docs/production/semantic-bindings.json docs/production/semantic-review.json docs/production/workflow-debt.json docs/qa/sprint09/test-matrix.json
+          test "$(git diff --cached --name-only | wc -l)" -ge 2
+          git -c user.name='Elvorance CI publisher' -c user.email='actions@users.noreply.github.com' commit -m 'fix(security): pin safe cross-spawn 7.1.0 and regenerate evidence'
+          git push origin HEAD:refs/heads/"$TARGET_BRANCH"
+          echo "PUBLISHED_SHA=$(git rev-parse HEAD)"
+          echo "PUBLISHED_TREE=$(git rev-parse HEAD^{tree})"
