@@ -1,0 +1,62 @@
+name: Verify reviewed PR stack repairs
+on:
+  push:
+    branches: ['repair/pr-stack-20261202']
+    paths:
+      - '.github/workflows/pr-stack-reconstruct.yml'
+      - 'tooling/repair-stack-reconstruct.py'
+permissions:
+  contents: read
+concurrency:
+  group: reviewed-pr-stack-reconstruction
+  cancel-in-progress: false
+jobs:
+  reconstruct:
+    if: github.ref == 'refs/heads/repair/pr-stack-20261202'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - name: Reproduce reviewed sources and run unchanged verification
+        run: python3 tooling/repair-stack-reconstruct.py
+      - name: Publish new candidate refs only, never main or existing PR heads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "$RUNNER_TEMP/repair-verified"
+          python3 - <<'PY'
+          import base64, json, os, subprocess
+          from pathlib import Path
+          assert os.environ['GITHUB_REF'] == 'refs/heads/repair/pr-stack-20261202'
+          manifest = json.loads((Path(os.environ['RUNNER_TEMP']) / 'repair-manifest.json').read_text())
+          assert [x['pr'] for x in manifest] == [25, 26, 27, 28, 29, 31, 32]
+          env = os.environ.copy()
+          token = env.pop('GH_TOKEN')
+          env['GIT_CONFIG_COUNT'] = '1'
+          env['GIT_CONFIG_KEY_0'] = 'http.https://github.com/.extraheader'
+          env['GIT_CONFIG_VALUE_0'] = 'AUTHORIZATION: basic ' + base64.b64encode(('x-access-token:' + token).encode()).decode()
+          refs = [x['sha'] + ':refs/heads/repair/verified-pr-' + str(x['pr']) + '-20261202' for x in manifest]
+          subprocess.run(['git', 'push', '--atomic', 'origin', *refs], env=env, check=True)
+          print(json.dumps(manifest, indent=2))
+          PY
+      - name: Retain verified commit and tree manifest
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reviewed-pr-stack-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/repair-manifest.json
+            ${{ runner.temp }}/repair-verified
+          if-no-files-found: warn
+          retention-days: 30
