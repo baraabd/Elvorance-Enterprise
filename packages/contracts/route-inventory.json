@@ -290,6 +290,22 @@
   {
     "service": "delivery",
     "method": "POST",
+    "gatewayPath": "/v1/delivery/projects/{id}/deliverables/{deliverableId}/file",
+    "servicePath": "/v1/projects/{id}/deliverables/{deliverableId}/file",
+    "roles": ["admin", "delivery"],
+    "summary": "Upload one immutable private PDF to the pending deliverable revision"
+  },
+  {
+    "service": "delivery",
+    "method": "GET",
+    "gatewayPath": "/v1/delivery/projects/{id}/deliverables/{deliverableId}/file",
+    "servicePath": "/v1/projects/{id}/deliverables/{deliverableId}/file",
+    "roles": ["admin", "delivery", "rep", "client"],
+    "summary": "Download an authorized PDF with integrity checking"
+  },
+  {
+    "service": "delivery",
+    "method": "POST",
     "gatewayPath": "/v1/delivery/projects/{id}/deliverables/{deliverableId}/revise",
     "servicePath": "/v1/projects/{id}/deliverables/{deliverableId}/revise",
     "roles": ["admin", "delivery"],

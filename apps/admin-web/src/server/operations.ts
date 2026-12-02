@@ -448,6 +448,18 @@ export function nestedProjectOperations(row: Row): Operation[] {
   for (const item of Array.isArray(row.deliverables) ? row.deliverables : []) {
     if (!item || typeof item !== 'object') continue;
     const value = item as Record<string, unknown>;
+    if (value.status === 'pending' && !value.file) {
+      result.push({
+        id: 'deliverable-file-' + String(value.id),
+        label: 'إرفاق PDF خاص بالمخرج: ' + String(value.title),
+        method: 'POST',
+        path: base + '/deliverables/' + segment(String(value.id)) + '/file',
+        versioned: true,
+        fields: [],
+        prepare: () => ({ revision: value.revision }),
+        notice: 'يرفع PDF إلى تخزين خاص؛ لا يُنشر رابط مباشر إلى المخزن. الحد 512 KiB.',
+      });
+    }
     if (value.status !== 'changes_requested') continue;
     result.push({
       id: `deliverable-${String(value.id)}`,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "515e0b38e872480b7734f9a2e133952cb33814da97a44319f045f25d3c38b9f2",
+  "sourceDigest": "0563f7b987a52be40d0877ccecd16ef9dc370d34d7fa9179389c98401449da0e",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -12085,6 +12085,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -12105,6 +12106,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -12140,8 +12142,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 678,
-        "endLine": 678,
+        "line": 711,
+        "endLine": 711,
         "fingerprint": "5bf7cd9d6f0af118debc6eaa5670b530732ce54c6398b94d8a128360ffa276b8"
       },
       "endpoints": [
@@ -12211,8 +12213,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 744,
-        "endLine": 744,
+        "line": 777,
+        "endLine": 777,
         "fingerprint": "f8cf79ed15168787185b4f96d4b45d01bc3cc3ba5f5181763b158aafaf550176"
       },
       "endpoints": [
@@ -12279,8 +12281,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 744,
-        "endLine": 744,
+        "line": 777,
+        "endLine": 777,
         "fingerprint": "f46e060e76d5f0df14850fcbf718cc694199b783f39781761c8efdc039278b08"
       },
       "endpoints": [
@@ -12347,8 +12349,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 588,
-        "endLine": 598,
+        "line": 621,
+        "endLine": 631,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "endpoints": [
@@ -12437,8 +12439,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 589,
-        "endLine": 590,
+        "line": 622,
+        "endLine": 623,
         "fingerprint": "06ab6149d00680f77dceb2a8ffa5574aa7143c9a619e1cc77bb377ede7c20154"
       },
       "endpoints": [
@@ -12500,8 +12502,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 845,
-        "endLine": 845,
+        "line": 878,
+        "endLine": 878,
         "fingerprint": "8a9499cb67119e451f78fa539a990c2e3b07ec1bc28d13a3fccce90f53009774"
       },
       "endpoints": [
@@ -12563,8 +12565,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 678,
-        "endLine": 678,
+        "line": 711,
+        "endLine": 711,
         "fingerprint": "20c1b26a730aa4558f81d4924e42cf11f12cd41bf4e76e5029fedb9e0998c7b6"
       },
       "endpoints": [
@@ -12634,8 +12636,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 589,
-        "endLine": 594,
+        "line": 622,
+        "endLine": 627,
         "fingerprint": "e06afb82e3cd14a82dc236f53c5bb7885f782845e38bdb168b666d0b6a9c5fc1"
       },
       "endpoints": [
@@ -12724,8 +12726,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 589,
-        "endLine": 597,
+        "line": 622,
+        "endLine": 630,
         "fingerprint": "6203ce2602ac4890d5efde82be1b149fd2a5ce6220556203e83774c86cb2baf6"
       },
       "endpoints": [
@@ -12814,8 +12816,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 679,
-        "endLine": 679,
+        "line": 712,
+        "endLine": 712,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "endpoints": [
@@ -12877,8 +12879,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 845,
-        "endLine": 845,
+        "line": 878,
+        "endLine": 878,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "endpoints": [
@@ -12940,8 +12942,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 587,
-        "endLine": 599,
+        "line": 620,
+        "endLine": 632,
         "fingerprint": "f56f0755cfed74f3362ba2ff8110bf542df7b49c54f12047459ac4f3d6467c95"
       },
       "endpoints": [
@@ -14201,6 +14203,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -14215,6 +14218,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -14280,6 +14284,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -14294,6 +14299,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19774,6 +19780,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19788,6 +19795,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19854,6 +19862,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19869,6 +19878,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19935,6 +19945,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -19950,6 +19961,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -20016,6 +20028,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -20031,6 +20044,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -20965,12 +20979,14 @@
         "contract": [],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -21529,9 +21545,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": ["T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1"],
+        "integration": [
+          "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
+        ],
         "e2e": [],
-        "related": ["T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1"],
+        "related": [
+          "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -24006,6 +24028,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24020,6 +24043,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24085,6 +24109,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24099,6 +24124,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24164,6 +24190,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24178,6 +24205,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24243,6 +24271,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -24257,6 +24286,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -25558,6 +25588,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -25572,6 +25603,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -25760,8 +25792,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 232,
-        "endLine": 232,
+        "line": 261,
+        "endLine": 261,
         "fingerprint": "40a56ecafa881d3305f54685514623b0bab157b418d7ff2245a88d0ca83b10df"
       },
       "endpoints": [
@@ -25966,8 +25998,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 228,
-        "endLine": 228,
+        "line": 257,
+        "endLine": 257,
         "fingerprint": "cdd53fcc504c38034b5058d1387e22fe4d180f0b3f7f36c15070e432886caf0b"
       },
       "endpoints": [
@@ -26025,6 +26057,76 @@
         }
       ],
       "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "api-call:packages/api-client/src/live-data.ts:40d2fcc0da9e:1",
+      "apps": ["admin", "client", "rep"],
+      "service": "delivery",
+      "kind": "api-call",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-data.ts",
+        "line": 238,
+        "endLine": 246,
+        "fingerprint": "528945a54577b93ad093d60aea12c27de2cd05f629690b4b5089241b9560e423"
+      },
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/postgres.test.ts:0567cd29ccfc:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/live-data.test.ts:255d356805bd:1",
+          "T:packages/api-client/test/live-data.test.ts:502f9e2ec5a3:1",
+          "T:packages/api-client/test/live-data.test.ts:88c40cf7fa0f:1",
+          "T:packages/api-client/test/live-data.test.ts:913b929e523f:1",
+          "T:packages/api-client/test/live-data.test.ts:ae44338405ef:1",
+          "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
+          "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
+          "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-call:packages/api-client/src/live-data.ts:40d2fcc0da9e:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-call:packages/api-client/src/live-data.ts:40d2fcc0da9e:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-call:packages/api-client/src/live-data.ts:40d2fcc0da9e:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "SOURCE_TRACE_BOUND_IMPLEMENTATION_UNVERIFIED",
       "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
       "remainingGaps": []
     },
@@ -26120,8 +26222,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 226,
-        "endLine": 226,
+        "line": 255,
+        "endLine": 255,
         "fingerprint": "919620f23d55b8f67a85f41a124fde84f08fb765df4652c5f002fae2e501a7d0"
       },
       "endpoints": [
@@ -26435,7 +26537,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
+          "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "e2e": [],
         "related": [
@@ -26448,7 +26551,8 @@
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
-          "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
+          "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -26666,6 +26770,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -26689,6 +26794,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -26798,8 +26904,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 231,
-        "endLine": 231,
+        "line": 260,
+        "endLine": 260,
         "fingerprint": "f6ab2102b8f64972dda861d618395980fb541bad6c6264ef7b2cd9d52e965400"
       },
       "endpoints": [
@@ -26868,8 +26974,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 220,
-        "endLine": 220,
+        "line": 249,
+        "endLine": 249,
         "fingerprint": "2192170c1664a94c3cb78496d8b5ad00aa21dcc4f060bd92f940c2fbd029b62a"
       },
       "endpoints": [
@@ -26896,6 +27002,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -26910,6 +27017,7 @@
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -27224,8 +27332,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 222,
-        "endLine": 222,
+        "line": 251,
+        "endLine": 251,
         "fingerprint": "1fc3866410442d73d132f52a80646e7fc4db5c8734c05de3e0e4add6369136bd"
       },
       "endpoints": [
@@ -27583,8 +27691,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-data.ts",
-        "line": 225,
-        "endLine": 225,
+        "line": 254,
+        "endLine": 254,
         "fingerprint": "bbf8ccf7eb4a11959b0bd64389d84df51b8b737842a6c1148ea5403937598544"
       },
       "endpoints": [
@@ -30966,6 +31074,7 @@
         "integration": [
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -30973,6 +31082,7 @@
         "related": [
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -31402,6 +31512,7 @@
         "integration": [
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -31409,6 +31520,7 @@
         "related": [
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
         ],
@@ -35303,8 +35415,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 21,
-        "endLine": 28,
+        "line": 26,
+        "endLine": 33,
         "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
       },
       "endpoints": [
@@ -35323,14 +35435,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:21-28"
+          "services/delivery/src/transport/routes.ts:26-33"
         ]
       },
       "persistence": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
+        "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
       },
       "candidateTests": {
         "contract": [],
@@ -35338,14 +35450,16 @@
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
-          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1"
+          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
-          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1"
+          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -35378,8 +35492,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 29,
-        "endLine": 33,
+        "line": 34,
+        "endLine": 38,
         "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
       },
       "endpoints": [
@@ -35405,7 +35519,7 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:29-33"
+          "services/delivery/src/transport/routes.ts:34-38"
         ]
       },
       "persistence": {
@@ -35414,7 +35528,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:29-33"
+          "services/delivery/src/transport/routes.ts:34-38"
         ]
       },
       "candidateTests": {
@@ -35437,6 +35551,82 @@
         },
         {
           "id": "PLANNED:e2e:api-route:delivery:backend:GET /v1/projects/:id",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file",
+      "apps": [],
+      "service": "delivery",
+      "kind": "api-route",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/transport/routes.ts",
+        "line": 99,
+        "endLine": 121,
+        "fingerprint": "6d25a69f6e95a15700bd28485bb26be1480afa80ceed40c0e4df3c4a1dd087ad"
+      },
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": ["requireOwner"],
+        "roles": [],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:149-161",
+          "packages/service-kit/src/auth.ts:162-168",
+          "services/delivery/src/application/artifact-files.ts:144-172",
+          "services/delivery/src/application/projects.ts:18-22",
+          "services/delivery/src/transport/routes.ts:99-121"
+        ]
+      },
+      "persistence": {
+        "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+        "tables": ["projects"],
+        "events": [],
+        "evidence": [
+          "services/delivery/src/application/projects.ts:18-22",
+          "services/delivery/src/transport/routes.ts:99-121"
+        ]
+      },
+      "candidateTests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [],
+        "e2e": [],
+        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -35583,8 +35773,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 21,
-        "endLine": 28,
+        "line": 26,
+        "endLine": 33,
         "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
       },
       "endpoints": [
@@ -35608,14 +35798,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:21-28"
+          "services/delivery/src/transport/routes.ts:26-33"
         ]
       },
       "persistence": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
+        "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
       },
       "candidateTests": {
         "contract": [],
@@ -35623,14 +35813,16 @@
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
-          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1"
+          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
-          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1"
+          "T:tests/backend/sprint04-domains.test.ts:154563acc577:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -35663,8 +35855,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 29,
-        "endLine": 33,
+        "line": 34,
+        "endLine": 38,
         "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
       },
       "endpoints": [
@@ -35690,7 +35882,7 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:29-33"
+          "services/delivery/src/transport/routes.ts:34-38"
         ]
       },
       "persistence": {
@@ -35699,7 +35891,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:29-33"
+          "services/delivery/src/transport/routes.ts:34-38"
         ]
       },
       "candidateTests": {
@@ -35731,6 +35923,82 @@
       "remainingGaps": []
     },
     {
+      "id": "api-route:delivery:backend:HEAD /v1/projects/:id/deliverables/:deliverableId/file",
+      "apps": [],
+      "service": "delivery",
+      "kind": "api-route",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/transport/routes.ts",
+        "line": 99,
+        "endLine": 121,
+        "fingerprint": "6d25a69f6e95a15700bd28485bb26be1480afa80ceed40c0e4df3c4a1dd087ad"
+      },
+      "endpoints": [
+        {
+          "method": "HEAD",
+          "path": "/v1/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        },
+        {
+          "method": "HEAD",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": ["requireOwner"],
+        "roles": [],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:149-161",
+          "packages/service-kit/src/auth.ts:162-168",
+          "services/delivery/src/application/artifact-files.ts:144-172",
+          "services/delivery/src/application/projects.ts:18-22",
+          "services/delivery/src/transport/routes.ts:99-121"
+        ]
+      },
+      "persistence": {
+        "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+        "tables": ["projects"],
+        "events": [],
+        "evidence": [
+          "services/delivery/src/application/projects.ts:18-22",
+          "services/delivery/src/transport/routes.ts:99-121"
+        ]
+      },
+      "candidateTests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [],
+        "e2e": [],
+        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-route:delivery:backend:HEAD /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-route:delivery:backend:HEAD /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-route:delivery:backend:HEAD /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "api-route:delivery:backend:PATCH /v1/projects/:id",
       "apps": [],
       "service": "delivery",
@@ -35738,8 +36006,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 34,
-        "endLine": 38,
+        "line": 39,
+        "endLine": 43,
         "fingerprint": "04083e7006e93c1271ee804a8d543664c8c957d3d12eb013b133d8c326f56c3d"
       },
       "endpoints": [
@@ -35768,7 +36036,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/project-metadata.ts:13-69",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:34-38"
+          "services/delivery/src/transport/routes.ts:39-43"
         ]
       },
       "persistence": {
@@ -35817,8 +36085,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 39,
-        "endLine": 49,
+        "line": 44,
+        "endLine": 54,
         "fingerprint": "0f518c642d9ddbf1c7ed1595896665059c67cbb5eb677c6d6677cc974c1c5c54"
       },
       "endpoints": [
@@ -35847,7 +36115,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/project-metadata.ts:13-69",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:39-49"
+          "services/delivery/src/transport/routes.ts:44-54"
         ]
       },
       "persistence": {
@@ -35902,8 +36170,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 93,
-        "endLine": 97,
+        "line": 144,
+        "endLine": 148,
         "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
       },
       "endpoints": [
@@ -35931,8 +36199,8 @@
           "packages/service-kit/src/auth.ts:162-168",
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/application/projects.ts:264-299",
-          "services/delivery/src/transport/routes.ts:93-97"
+          "services/delivery/src/application/projects.ts:272-307",
+          "services/delivery/src/transport/routes.ts:144-148"
         ]
       },
       "persistence": {
@@ -35942,7 +36210,7 @@
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/application/projects.ts:264-299"
+          "services/delivery/src/application/projects.ts:272-307"
         ]
       },
       "candidateTests": {
@@ -35981,8 +36249,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 66,
-        "endLine": 70,
+        "line": 71,
+        "endLine": 75,
         "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
       },
       "endpoints": [
@@ -36009,9 +36277,9 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "packages/service-kit/src/http.ts:124-150",
-          "services/delivery/src/application/projects.ts:132-170",
+          "services/delivery/src/application/projects.ts:132-171",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:66-70"
+          "services/delivery/src/transport/routes.ts:71-75"
         ]
       },
       "persistence": {
@@ -36020,7 +36288,7 @@
         "events": [],
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
-          "services/delivery/src/application/projects.ts:132-170",
+          "services/delivery/src/application/projects.ts:132-171",
           "services/delivery/src/application/projects.ts:18-22"
         ]
       },
@@ -36053,6 +36321,85 @@
       "remainingGaps": []
     },
     {
+      "id": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
+      "apps": [],
+      "service": "delivery",
+      "kind": "api-route",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/transport/routes.ts",
+        "line": 77,
+        "endLine": 98,
+        "fingerprint": "59b2c364a5e315dea0893e1b4f76bb1ad1e32bff35622b56d9ccf9b9c1ebed4f"
+      },
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "service": "delivery",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": ["requireOwner", "requireRole"],
+        "roles": ["admin", "client", "delivery", "rep"],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:141-148",
+          "packages/service-kit/src/auth.ts:149-161",
+          "packages/service-kit/src/auth.ts:162-168",
+          "packages/service-kit/src/http.ts:124-150",
+          "services/delivery/src/application/artifact-files.ts:72-142",
+          "services/delivery/src/application/projects.ts:18-22",
+          "services/delivery/src/transport/routes.ts:77-98"
+        ]
+      },
+      "persistence": {
+        "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+        "tables": ["projects"],
+        "events": [],
+        "evidence": [
+          "packages/service-kit/src/http.ts:124-150",
+          "services/delivery/src/application/artifact-files.ts:72-142",
+          "services/delivery/src/application/projects.ts:18-22"
+        ]
+      },
+      "candidateTests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [],
+        "e2e": [],
+        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
       "apps": [],
       "service": "delivery",
@@ -36060,8 +36407,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 82,
-        "endLine": 92,
+        "line": 133,
+        "endLine": 143,
         "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
       },
       "endpoints": [
@@ -36089,8 +36436,8 @@
           "packages/service-kit/src/auth.ts:162-168",
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/application/projects.ts:220-263",
-          "services/delivery/src/transport/routes.ts:82-92"
+          "services/delivery/src/application/projects.ts:228-271",
+          "services/delivery/src/transport/routes.ts:133-143"
         ]
       },
       "persistence": {
@@ -36100,7 +36447,7 @@
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/application/projects.ts:220-263"
+          "services/delivery/src/application/projects.ts:228-271"
         ]
       },
       "candidateTests": {
@@ -36139,8 +36486,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 71,
-        "endLine": 81,
+        "line": 122,
+        "endLine": 132,
         "fingerprint": "f61a6b8f502cf472ac92e87879098ad25724bd73a2806f50fe828d77d36a794e"
       },
       "endpoints": [
@@ -36167,9 +36514,9 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "packages/service-kit/src/http.ts:124-150",
-          "services/delivery/src/application/projects.ts:171-219",
+          "services/delivery/src/application/projects.ts:172-227",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:71-81"
+          "services/delivery/src/transport/routes.ts:122-132"
         ]
       },
       "persistence": {
@@ -36178,7 +36525,7 @@
         "events": [],
         "evidence": [
           "packages/service-kit/src/http.ts:124-150",
-          "services/delivery/src/application/projects.ts:171-219",
+          "services/delivery/src/application/projects.ts:172-227",
           "services/delivery/src/application/projects.ts:18-22"
         ]
       },
@@ -36218,8 +36565,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 50,
-        "endLine": 54,
+        "line": 55,
+        "endLine": 59,
         "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
       },
       "endpoints": [
@@ -36248,7 +36595,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:23-55",
-          "services/delivery/src/transport/routes.ts:50-54"
+          "services/delivery/src/transport/routes.ts:55-59"
         ]
       },
       "persistence": {
@@ -36303,8 +36650,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 55,
-        "endLine": 65,
+        "line": 60,
+        "endLine": 70,
         "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
       },
       "endpoints": [
@@ -36333,7 +36680,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:56-106",
-          "services/delivery/src/transport/routes.ts:55-65"
+          "services/delivery/src/transport/routes.ts:60-70"
         ]
       },
       "persistence": {
@@ -36559,6 +36906,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
           "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -36577,6 +36925,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
           "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -36936,6 +37285,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
           "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -36954,6 +37304,7 @@
           "T:tests/backend/sprint03-regressions.test.ts:7ab742f557f1:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
           "T:tests/backend/tenant-profile.test.ts:6bb61c4733da:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -43388,14 +43739,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -43412,6 +43764,131 @@
         },
         {
           "id": "PLANNED:e2e:background-job:packages/api-client/src/index.ts:e5a1f7170818:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "background-job:packages/api-client/src/index.ts:e5a1f7170818:2",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "background-job",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 141,
+        "endLine": 141,
+        "fingerprint": "ac061ec5e892cab61d583897a86326824a0f91ea5580fd29fe462062c82ed103"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:background-job:packages/api-client/src/index.ts:e5a1f7170818:2",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:background-job:packages/api-client/src/index.ts:e5a1f7170818:2",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:background-job:packages/api-client/src/index.ts:e5a1f7170818:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "background-job:packages/api-client/src/live-workspace.ts:36660fb66c38:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "background-job",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 340,
+        "endLine": 340,
+        "fingerprint": "f3df3699e5982ef35b9edb42404ab2c48396a044a62bc7ea9708d883c305adf8"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:background-job:packages/api-client/src/live-workspace.ts:36660fb66c38:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:background-job:packages/api-client/src/live-workspace.ts:36660fb66c38:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:background-job:packages/api-client/src/live-workspace.ts:36660fb66c38:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -44654,8 +45131,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 14,
-        "endLine": 19,
+        "line": 16,
+        "endLine": 21,
         "fingerprint": "61f07b959b928487f4e841e11f535b1ff836ae610602f8ad50894d9c4eb66d0d"
       },
       "endpoints": [],
@@ -47011,8 +47488,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 7,
-        "endLine": 7,
+        "line": 9,
+        "endLine": 9,
         "fingerprint": "20ad72de49a793d68c1de30db81d18f697e3b21284bb9d6691828514084ea69a"
       },
       "endpoints": [],
@@ -47066,8 +47543,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 12,
-        "endLine": 12,
+        "line": 14,
+        "endLine": 14,
         "fingerprint": "825bb572c07c18ad3caf7fd41866482b4f0297f5a56d545675c41d57e54a3f54"
       },
       "endpoints": [],
@@ -47114,6 +47591,61 @@
       ]
     },
     {
+      "id": "configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "configuration",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/main.ts",
+        "line": 23,
+        "endLine": 23,
+        "fingerprint": "9ae24e442aee3eb9a39a905e814a25fda88aec521fe249ec35ec709424fe9e27"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": [
+        "No source-reference test mapping discovered; required tests remain planned, not executed."
+      ]
+    },
+    {
       "id": "configuration:services/delivery/src/main.ts:c46469501b5f:1",
       "apps": [],
       "service": "delivery",
@@ -47121,8 +47653,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 21,
-        "endLine": 21,
+        "line": 37,
+        "endLine": 37,
         "fingerprint": "c46469501b5f86bc90b1fee9055515a1b4332936503fcbbb357c2b34f9d75701"
       },
       "endpoints": [],
@@ -49011,6 +49543,71 @@
       "remainingGaps": [
         "No source-reference test mapping discovered; required tests remain planned, not executed."
       ]
+    },
+    {
+      "id": "export:packages/api-client/src/live-workspace.ts:3cfcb6eaf969:1",
+      "apps": ["admin", "client", "rep"],
+      "service": "delivery",
+      "kind": "export",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 321,
+        "endLine": 321,
+        "fingerprint": "1b229a0790f36d28783a37927fba5fcf1a9c3c81e6de4f74f93cd7099c0ef4b5"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:export:packages/api-client/src/live-workspace.ts:3cfcb6eaf969:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:export:packages/api-client/src/live-workspace.ts:3cfcb6eaf969:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:export:packages/api-client/src/live-workspace.ts:3cfcb6eaf969:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
     },
     {
       "id": "export:packages/app-runtime/src/index.ts:475746a72ec6:1",
@@ -52152,8 +52749,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 314,
-        "endLine": 314,
+        "line": 325,
+        "endLine": 325,
         "fingerprint": "c5580bbf62103a0fc80f7e20db65cef7b9beb8d4be6f74339646e1ef8d73e9b2"
       },
       "endpoints": [],
@@ -52210,8 +52807,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 893,
-        "endLine": 902,
+        "line": 926,
+        "endLine": 935,
         "fingerprint": "66784cc37e21a3a5e51eb57e9dea35fbb73b853f76b094f0897820df5826cce3"
       },
       "endpoints": [
@@ -52300,8 +52897,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 317,
-        "endLine": 320,
+        "line": 328,
+        "endLine": 331,
         "fingerprint": "2122e81415ec51772dc288a0197cf7eae1b0a97ddadb3fc358ba714245a304d4"
       },
       "endpoints": [],
@@ -52358,8 +52955,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 847,
-        "endLine": 847,
+        "line": 880,
+        "endLine": 880,
         "fingerprint": "00cea166a2388c7a61a84b5a9b6c7997b668c7ab6d84051d6bad804c6935e855"
       },
       "endpoints": [],
@@ -52416,8 +53013,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 853,
-        "endLine": 854,
+        "line": 886,
+        "endLine": 887,
         "fingerprint": "e6b09a75736b1316fbfa514a7498c7fac90c6f29ce1b7174740439f6833a292b"
       },
       "endpoints": [
@@ -52506,8 +53103,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 533,
-        "endLine": 542,
+        "line": 566,
+        "endLine": 575,
         "fingerprint": "b3b38e85bb443528ba4a59f4d81a744c935308dba020725788150c11a08ecfed"
       },
       "endpoints": [],
@@ -52564,8 +53161,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 571,
-        "endLine": 571,
+        "line": 604,
+        "endLine": 604,
         "fingerprint": "98eb11e7fa10546b58042a10ef1ff3a8154472e0e09530782d5f7e995f193925"
       },
       "endpoints": [],
@@ -52622,8 +53219,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 852,
-        "endLine": 855,
+        "line": 885,
+        "endLine": 888,
         "fingerprint": "368ada6a752c8ab3d1e9fb9d6f4a456cf3df38c1ac2d1ae81f305ba9d8cd8b62"
       },
       "endpoints": [
@@ -52712,8 +53309,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 558,
-        "endLine": 558,
+        "line": 591,
+        "endLine": 591,
         "fingerprint": "58dd84af00bed6f29ac0005703cea93b9c9be58142a9dea005cc45599c32b8f5"
       },
       "endpoints": [],
@@ -52902,6 +53499,64 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:apps/admin-web/src/server/workspace.ts:ad74f959d816:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:apps/admin-web/src/server/workspace.ts:b0028fad2293:1",
+      "apps": ["admin"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/workspace.ts",
+        "line": 354,
+        "endLine": 354,
+        "fingerprint": "b976f31df25553ba01c9faa661d7c78ad1564356918a96898f410af57a9b9569"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/admin.test.ts:d183e5ae2681:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:apps/admin-web/src/server/workspace.ts:b0028fad2293:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:apps/admin-web/src/server/workspace.ts:b0028fad2293:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:apps/admin-web/src/server/workspace.ts:b0028fad2293:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -66376,14 +67031,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66435,14 +67091,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66494,14 +67151,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66553,14 +67211,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66612,14 +67271,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66671,14 +67331,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66695,6 +67356,126 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:4d25195710f7:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:5064e6460d19:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 170,
+        "endLine": 170,
+        "fingerprint": "641828661ea04a5481dab43a25a1a92a46c717ad3d44a249610f2fd128ae1bc0"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:5064e6460d19:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:5064e6460d19:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:5064e6460d19:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:5f1f168d3420:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 158,
+        "endLine": 162,
+        "fingerprint": "4e8c349cd70bcc75e3d9a96b5d47af24de5db797e51669650ebac27fdf44c77b"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:5f1f168d3420:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:5f1f168d3420:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:5f1f168d3420:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -66730,14 +67511,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66789,14 +67571,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66813,6 +67596,66 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:87ef05b37e94:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:9fc192e8bc01:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 164,
+        "endLine": 164,
+        "fingerprint": "9435c4b841c68b36056b69115dece50eb046dc60fc3cca81fcf2e477e18a602a"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:9fc192e8bc01:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:9fc192e8bc01:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:9fc192e8bc01:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -66848,14 +67691,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66907,14 +67751,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66966,14 +67811,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -66990,6 +67836,186 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:b0f890788a95:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:bcfe8ccfc59d:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 167,
+        "endLine": 167,
+        "fingerprint": "11b4bba3af6b4034ffcdcd300f6ce737c32714deb086ca433e1ec0ee6582d826"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:bcfe8ccfc59d:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:bcfe8ccfc59d:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:bcfe8ccfc59d:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:c700ab1e26b5:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 136,
+        "endLine": 136,
+        "fingerprint": "95c65a1573f85e0198da001cf1dc9a7224b1675bbf33a1ae84b9a08869bd2984"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:c700ab1e26b5:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:c700ab1e26b5:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:c700ab1e26b5:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/index.ts:df88fbc60daf:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/index.ts",
+        "line": 139,
+        "endLine": 139,
+        "fingerprint": "70911e2864049a4d7f7e84dd61a20a483c9388123ceb2ba409015424d38b83ed"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
+        "e2e": [],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
+          "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/index.ts:df88fbc60daf:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/index.ts:df88fbc60daf:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/index.ts:df88fbc60daf:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -67025,14 +68051,15 @@
       },
       "candidateTests": {
         "contract": [],
-        "integration": [],
+        "integration": ["T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"],
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:5b7586b6812d:1",
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
           "T:packages/api-client/test/client.test.ts:7edcac8c2c99:1",
-          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1"
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/integration/delivery-live-ui.test.ts:f77bff420488:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -67875,8 +68902,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 221,
-        "endLine": 231,
+        "line": 270,
+        "endLine": 280,
         "fingerprint": "e0b132f664620f99f5b57918c8afe8e82019f76e05c332a70ce38ad86c0de352"
       },
       "endpoints": [],
@@ -67895,6 +68922,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -67902,6 +68930,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -67938,8 +68967,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 187,
-        "endLine": 191,
+        "line": 236,
+        "endLine": 240,
         "fingerprint": "19480585479afcab01623e5bfc9fa4138efa79ec16f174a9f4bea3313fda9c10"
       },
       "endpoints": [],
@@ -67958,6 +68987,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -67965,6 +68995,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68001,8 +69032,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 123,
-        "endLine": 123,
+        "line": 172,
+        "endLine": 172,
         "fingerprint": "56c0bcf5932a2aa85f76f189dad240987141605f4e73a4aad77d27c15e09a7d9"
       },
       "endpoints": [],
@@ -68021,6 +69052,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68028,6 +69060,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68057,6 +69090,71 @@
       "remainingGaps": []
     },
     {
+      "id": "failure-state:packages/api-client/src/live-workspace.ts:191e450dd4e7:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 428,
+        "endLine": 428,
+        "fingerprint": "c3227fb149a0d8d0f436fee7920683781edca62b05b921de590dab3112d7f874"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/live-workspace.ts:191e450dd4e7:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/live-workspace.ts:191e450dd4e7:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/live-workspace.ts:191e450dd4e7:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:packages/api-client/src/live-workspace.ts:1f97b05b53fc:1",
       "apps": ["admin", "client", "rep"],
       "service": null,
@@ -68064,8 +69162,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 78,
-        "endLine": 78,
+        "line": 126,
+        "endLine": 126,
         "fingerprint": "ef0f745cdfbbc8deb48861866201a60649c353d16a5bfb8d60d60c343345d37c"
       },
       "endpoints": [],
@@ -68084,6 +69182,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68091,6 +69190,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68127,8 +69227,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 326,
-        "endLine": 326,
+        "line": 466,
+        "endLine": 466,
         "fingerprint": "33278ef07870054c0c7da59f3ab10e3a468a2972440b745ba292274f6f619f59"
       },
       "endpoints": [],
@@ -68147,6 +69247,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68154,6 +69255,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68183,6 +69285,71 @@
       "remainingGaps": []
     },
     {
+      "id": "failure-state:packages/api-client/src/live-workspace.ts:35b25a3faef2:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 425,
+        "endLine": 425,
+        "fingerprint": "66a26ce50915fa83bd69246381d411763be6bde32407028aeafbc23b2c88fabb"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/live-workspace.ts:35b25a3faef2:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/live-workspace.ts:35b25a3faef2:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/live-workspace.ts:35b25a3faef2:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:packages/api-client/src/live-workspace.ts:363398a2e7fd:1",
       "apps": ["admin", "client", "rep"],
       "service": null,
@@ -68190,8 +69357,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 316,
-        "endLine": 316,
+        "line": 456,
+        "endLine": 456,
         "fingerprint": "c60af251d8074329904ae5b71e3053f32b4bee8b5463fa7800aaa0a9842d2df6"
       },
       "endpoints": [],
@@ -68210,6 +69377,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68217,6 +69385,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68246,6 +69415,71 @@
       "remainingGaps": []
     },
     {
+      "id": "failure-state:packages/api-client/src/live-workspace.ts:393d581ac5ab:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 329,
+        "endLine": 333,
+        "fingerprint": "21154a0ca406e6e56ef3542a80402fe7eac23997022ea91674ce2d4367df0160"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/live-workspace.ts:393d581ac5ab:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/live-workspace.ts:393d581ac5ab:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/live-workspace.ts:393d581ac5ab:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:packages/api-client/src/live-workspace.ts:43a7d0ce7852:1",
       "apps": ["admin", "client", "rep"],
       "service": null,
@@ -68253,8 +69487,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 372,
-        "endLine": 381,
+        "line": 512,
+        "endLine": 521,
         "fingerprint": "4843cedec7833e7adbb52c7fc056fe0703cff73e910f0ba8e9f762e60be51fc6"
       },
       "endpoints": [],
@@ -68273,6 +69507,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68280,6 +69515,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68316,8 +69552,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 124,
-        "endLine": 125,
+        "line": 173,
+        "endLine": 174,
         "fingerprint": "9ad00b8d355d2e4a8258e99170a5856f5c1210db5bf66635905dc7122bf0eeb5"
       },
       "endpoints": [],
@@ -68336,6 +69572,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68343,6 +69580,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68372,6 +69610,136 @@
       "remainingGaps": []
     },
     {
+      "id": "failure-state:packages/api-client/src/live-workspace.ts:61932904c90b:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 420,
+        "endLine": 420,
+        "fingerprint": "659e4c24b8c7c268c4bcfadba1c76c0a71359670f0d93213392e1839a6faf2ce"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/live-workspace.ts:61932904c90b:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/live-workspace.ts:61932904c90b:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/live-workspace.ts:61932904c90b:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:packages/api-client/src/live-workspace.ts:6929f8dc0c45:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 422,
+        "endLine": 422,
+        "fingerprint": "a866ab875b17bf5c8c9dd27519c61c027b6fe5ce0fa37ce0712133165163bf33"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:packages/api-client/src/live-workspace.ts:6929f8dc0c45:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:packages/api-client/src/live-workspace.ts:6929f8dc0c45:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:packages/api-client/src/live-workspace.ts:6929f8dc0c45:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:packages/api-client/src/live-workspace.ts:aad91bbae37f:1",
       "apps": ["admin", "client", "rep"],
       "service": null,
@@ -68379,8 +69747,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 122,
-        "endLine": 122,
+        "line": 171,
+        "endLine": 171,
         "fingerprint": "96646a9890a0434ff0e8407e9f661f4a4ce971cccc48863d75423dd4bca0b161"
       },
       "endpoints": [],
@@ -68399,6 +69767,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68406,6 +69775,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68442,8 +69812,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 110,
-        "endLine": 110,
+        "line": 159,
+        "endLine": 159,
         "fingerprint": "655a751824300acf4c3eee71b73c0d1b54716b0367cc38a8f10f4216b20a5cf0"
       },
       "endpoints": [],
@@ -68462,6 +69832,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68469,6 +69840,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68505,8 +69877,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 79,
-        "endLine": 79,
+        "line": 128,
+        "endLine": 128,
         "fingerprint": "5f78dcdb0c5b006d0bf691d7c9dac62764844bee7fe8dc65e79cf64da3052d3a"
       },
       "endpoints": [],
@@ -68525,6 +69897,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68532,6 +69905,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68568,8 +69942,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 179,
-        "endLine": 179,
+        "line": 228,
+        "endLine": 228,
         "fingerprint": "efb162486eca203bc1234dfe1331ee58b5703162da03627906b886e97fe8cf40"
       },
       "endpoints": [],
@@ -68588,6 +69962,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68595,6 +69970,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68631,8 +70007,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 370,
-        "endLine": 370,
+        "line": 510,
+        "endLine": 510,
         "fingerprint": "2eb4ba094c3aa5953d140ffac688c0068dc3dcad516dc3fa379b8ad497b8f3c8"
       },
       "endpoints": [],
@@ -68651,6 +70027,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -68658,6 +70035,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -80298,6 +81676,360 @@
       ]
     },
     {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 115,
+        "endLine": 119,
+        "fingerprint": "b2103def998f89c7688c7fc20d8ddce9ac65e4504cd51072c3d51c5a5460ebef"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:2",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 162,
+        "endLine": 166,
+        "fingerprint": "b2103def998f89c7688c7fc20d8ddce9ac65e4504cd51072c3d51c5a5460ebef"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:2",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:2",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:212c338a2be1:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 133,
+        "endLine": 141,
+        "fingerprint": "c5828f6aadd8a24371a281359f231423102b87b5bb9bcefdfcbd53e41e558979"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:212c338a2be1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:212c338a2be1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:212c338a2be1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:677118952068:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 137,
+        "endLine": 139,
+        "fingerprint": "9cf354df13148ccfe54760098507a7ccf6ca6ea3fbe8da1cf1bab3b2551b291f"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:677118952068:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:677118952068:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:677118952068:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 140,
+        "endLine": 140,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:e834c8ad3541:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 170,
+        "endLine": 170,
+        "fingerprint": "c72d61f61036b77cf22afc3edc294e419877ee60a6470e7acc0472086ad11ea9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:e834c8ad3541:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:e834c8ad3541:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:e834c8ad3541:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:services/delivery/src/application/projects.ts:0f90b7ace075:1",
       "apps": [],
       "service": "delivery",
@@ -80351,6 +82083,218 @@
       "remainingGaps": [
         "No source-reference test mapping discovered; required tests remain planned, not executed."
       ]
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:10905f7400de:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+        "line": 74,
+        "endLine": 83,
+        "fingerprint": "e3dd176fb181c830a34c4e8074e6f9ee2c7e2b568cdc0f2ed47a3ea52248656f"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "e2e": [],
+        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:10905f7400de:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:10905f7400de:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:10905f7400de:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:7f8dbb076785:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+        "line": 81,
+        "endLine": 81,
+        "fingerprint": "e28a74ec910e078cc670b4c2b1d7cee446232ef9cf9ff21fb5d877c13b87b2d6"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "e2e": [],
+        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:7f8dbb076785:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:7f8dbb076785:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:7f8dbb076785:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:a869ffb2f7e0:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+        "line": 82,
+        "endLine": 82,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "e2e": [],
+        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:feca1acebed2:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+        "line": 72,
+        "endLine": 72,
+        "fingerprint": "f945fce96b7e64791ce70ac20999e1ca2fbef6198f4e04578b0a4e5174bbe0fb"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "e2e": [],
+        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:feca1acebed2:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:feca1acebed2:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:feca1acebed2:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
     },
     {
       "id": "failure-state:services/identity/src/application/profile.ts:ed607161c154:1",
@@ -86161,6 +88105,78 @@
       ]
     },
     {
+      "id": "form:packages/api-client/src/live-workspace.ts:389ff82ae408:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "form",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 81,
+        "endLine": 81,
+        "fingerprint": "34c7d89a791fbe78880c8314e1adbc6873c45807b7c0a1e56c48292373c1409d"
+      },
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:form:packages/api-client/src/live-workspace.ts:389ff82ae408:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:form:packages/api-client/src/live-workspace.ts:389ff82ae408:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:form:packages/api-client/src/live-workspace.ts:389ff82ae408:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "SOURCE_TRACE_BOUND_IMPLEMENTATION_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "form:packages/api-client/src/live-workspace.ts:54e9e9db402e:1",
       "apps": ["admin", "client", "rep"],
       "service": "crm",
@@ -86168,8 +88184,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 134,
-        "endLine": 134,
+        "line": 183,
+        "endLine": 183,
         "fingerprint": "ffb7b06b5dca483cc60de2808082af84e9c14dec772e0dcb0e4eb9c9ac70755b"
       },
       "endpoints": [
@@ -86195,6 +88211,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86202,6 +88219,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86238,8 +88256,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 146,
-        "endLine": 146,
+        "line": 195,
+        "endLine": 195,
         "fingerprint": "a36218a78504cdffd743d989554200e917e7d28cfc32c78b07714f41e0752ba4"
       },
       "endpoints": [
@@ -86265,6 +88283,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86272,6 +88291,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86308,8 +88328,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 134,
-        "endLine": 134,
+        "line": 183,
+        "endLine": 183,
         "fingerprint": "ffb7b06b5dca483cc60de2808082af84e9c14dec772e0dcb0e4eb9c9ac70755b"
       },
       "endpoints": [
@@ -86335,6 +88355,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86342,6 +88363,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86371,6 +88393,78 @@
       "remainingGaps": []
     },
     {
+      "id": "form:packages/api-client/src/live-workspace.ts:9c9d8a069a77:1",
+      "apps": ["admin", "client", "rep"],
+      "service": "delivery",
+      "kind": "form",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 81,
+        "endLine": 81,
+        "fingerprint": "34c7d89a791fbe78880c8314e1adbc6873c45807b7c0a1e56c48292373c1409d"
+      },
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:form:packages/api-client/src/live-workspace.ts:9c9d8a069a77:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:form:packages/api-client/src/live-workspace.ts:9c9d8a069a77:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:form:packages/api-client/src/live-workspace.ts:9c9d8a069a77:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "SOURCE_TRACE_BOUND_IMPLEMENTATION_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "form:packages/api-client/src/live-workspace.ts:ce288e0869c9:1",
       "apps": ["admin", "client", "rep"],
       "service": "communications",
@@ -86378,8 +88472,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 146,
-        "endLine": 146,
+        "line": 195,
+        "endLine": 195,
         "fingerprint": "a36218a78504cdffd743d989554200e917e7d28cfc32c78b07714f41e0752ba4"
       },
       "endpoints": [
@@ -86405,6 +88499,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -86412,6 +88507,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -89797,8 +91893,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 887,
-        "endLine": 887,
+        "line": 920,
+        "endLine": 920,
         "fingerprint": "bcf859db81970264a695648be039aeb9899c230bb907642665d1281fe6bb5c0a"
       },
       "endpoints": [],
@@ -89913,8 +92009,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 579,
-        "endLine": 579,
+        "line": 612,
+        "endLine": 612,
         "fingerprint": "20714a3e4524c42fafadca45a41c64544afb6638531b00382198b1aaf709c6f2"
       },
       "endpoints": [
@@ -90003,8 +92099,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 585,
-        "endLine": 585,
+        "line": 618,
+        "endLine": 618,
         "fingerprint": "cea4fa3b647da3aa6c297aecdefb058eabdf3c0e500d047b87324e6732fe90b0"
       },
       "endpoints": [
@@ -90093,8 +92189,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 588,
-        "endLine": 598,
+        "line": 621,
+        "endLine": 631,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "endpoints": [
@@ -90183,8 +92279,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 610,
-        "endLine": 626,
+        "line": 643,
+        "endLine": 659,
         "fingerprint": "d8a3af12f1275b5e034ba76836b1a772c9c6e7ad099868261b2f37d242320fcb"
       },
       "endpoints": [
@@ -90273,8 +92369,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 641,
-        "endLine": 641,
+        "line": 674,
+        "endLine": 674,
         "fingerprint": "320612c4490cef38df933dcc9905b7eaf1d2297e414ff603bdcce4f21f48ea3a"
       },
       "endpoints": [
@@ -90363,8 +92459,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 645,
-        "endLine": 651,
+        "line": 678,
+        "endLine": 684,
         "fingerprint": "bb7d6c5ef0d60896b5b58e6c8b88035a157687942eeb9721b6fece72e252ee4e"
       },
       "endpoints": [
@@ -90453,8 +92549,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 657,
-        "endLine": 657,
+        "line": 690,
+        "endLine": 690,
         "fingerprint": "688207e94f9c74b6dfe8b00e747f3bb67d1297620142d534c34681c73d523c64"
       },
       "endpoints": [
@@ -90543,8 +92639,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 731,
-        "endLine": 739,
+        "line": 764,
+        "endLine": 772,
         "fingerprint": "8a1550a9ea7e11bfe90111131677b9bd96f8d6b0224e832879a6e028bfb18c15"
       },
       "endpoints": [
@@ -90633,8 +92729,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 749,
-        "endLine": 771,
+        "line": 782,
+        "endLine": 804,
         "fingerprint": "7a2efd277debfc08aecd5214b463a998e4f59a71776929a73eae3b1911516f48"
       },
       "endpoints": [
@@ -90723,8 +92819,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 776,
-        "endLine": 801,
+        "line": 809,
+        "endLine": 834,
         "fingerprint": "f252a0d7e85088e6c195a3a031b2a533f5e0e0f32327be0d24c0047e777ae4c4"
       },
       "endpoints": [
@@ -90813,8 +92909,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 303,
-        "endLine": 303,
+        "line": 314,
+        "endLine": 314,
         "fingerprint": "8e8407c1c8a8efeeff6e45c1dc5c02ae551e2b8396090cc3d7d92e17c2bdefd5"
       },
       "endpoints": [
@@ -90903,8 +92999,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 833,
-        "endLine": 833,
+        "line": 866,
+        "endLine": 866,
         "fingerprint": "48e34b2d4a62d87908b9fea969200dd50bde0ad33116e43c68dfee4ce73e578c"
       },
       "endpoints": [
@@ -90993,8 +93089,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 381,
-        "endLine": 381,
+        "line": 414,
+        "endLine": 414,
         "fingerprint": "2b9a3ac6b6c6e17a75f35ce768478bace5e2417c678462560f051734a7befa28"
       },
       "endpoints": [
@@ -91083,8 +93179,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 383,
-        "endLine": 383,
+        "line": 416,
+        "endLine": 416,
         "fingerprint": "5e0a98c8de88bd7a0438858505dc0f971e11bdaa4dd4d524c1415c0ebd597f84"
       },
       "endpoints": [
@@ -91173,8 +93269,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 385,
-        "endLine": 388,
+        "line": 418,
+        "endLine": 421,
         "fingerprint": "0dd0d330d10b65f86f70e065c6bc709212dd1772d26f0c8fc6b839a9e3d04fc4"
       },
       "endpoints": [
@@ -91263,8 +93359,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 480,
-        "endLine": 480,
+        "line": 513,
+        "endLine": 513,
         "fingerprint": "f6e60c1f46ad237d855f19bd361b11db0f30360e960c87b0364e0cbf060f625c"
       },
       "endpoints": [
@@ -91353,8 +93449,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 493,
-        "endLine": 500,
+        "line": 526,
+        "endLine": 533,
         "fingerprint": "1c23e6f8087a537809bf97a033b2d8e22316c0f96ba9ff7f93fbeb35ee871d5f"
       },
       "endpoints": [
@@ -91443,8 +93539,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 502,
-        "endLine": 518,
+        "line": 535,
+        "endLine": 551,
         "fingerprint": "5efc3d75afd3d8f5a8a3cb255c969acb3d391ede3c31ee92bf132fd8b88a9f61"
       },
       "endpoints": [
@@ -91533,8 +93629,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 578,
-        "endLine": 578,
+        "line": 611,
+        "endLine": 611,
         "fingerprint": "e69d0223e65b53fa6fe7d2bdf1d7f14e1a55e695ac0218b832baa315096de970"
       },
       "endpoints": [
@@ -91623,9 +93719,9 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 306,
-        "endLine": 355,
-        "fingerprint": "31814f64a3720a79443da831534c5bdf924cf0e82a5a219ad1d65fab3b3a9ee2"
+        "line": 317,
+        "endLine": 388,
+        "fingerprint": "f95c0b9979f05485eea5d82a98c674fd20a54bef57a80f575aac6128ff802d49"
       },
       "endpoints": [
         { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
@@ -91771,8 +93867,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 888,
-        "endLine": 888,
+        "line": 921,
+        "endLine": 921,
         "fingerprint": "ca09e6a452ffe5751247ab2dc5682c1b80ce0eb97653f62649187e2dc9b02072"
       },
       "endpoints": [],
@@ -91829,8 +93925,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 427,
-        "endLine": 433,
+        "line": 460,
+        "endLine": 466,
         "fingerprint": "31fa4a66d52eabc4bd44325197b5816a2b17a98a66001a4b889d9a431c73d064"
       },
       "endpoints": [
@@ -91977,8 +94073,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 889,
-        "endLine": 889,
+        "line": 922,
+        "endLine": 922,
         "fingerprint": "7a6b3f532c625004626411871b7119bf4c9f212fe764dda5060ec2a7d95cac6c"
       },
       "endpoints": [],
@@ -97756,8 +99852,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 363,
-        "endLine": 363,
+        "line": 503,
+        "endLine": 503,
         "fingerprint": "bdbcdeee509fc528067aa3fff3111b8b5ad90fa02b0b192b679ea41b6645bb2c"
       },
       "endpoints": [
@@ -97819,6 +99915,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97826,6 +99923,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97862,8 +99960,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 361,
-        "endLine": 361,
+        "line": 501,
+        "endLine": 501,
         "fingerprint": "cb538803856bc39eaa9082201a2d49d24996b724b5884bcb042763b6455f4a18"
       },
       "endpoints": [],
@@ -97882,6 +99980,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97889,6 +99988,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97925,8 +100025,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 362,
-        "endLine": 362,
+        "line": 502,
+        "endLine": 502,
         "fingerprint": "ddd0ea04f82bc2532d87429647299376fe4777aee154457f1ecaa0b5d3c2be90"
       },
       "endpoints": [],
@@ -97945,6 +100045,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97952,6 +100053,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -97988,8 +100090,8 @@
       "mode": "server",
       "source": {
         "path": "packages/api-client/src/live-workspace.ts",
-        "line": 364,
-        "endLine": 364,
+        "line": 504,
+        "endLine": 504,
         "fingerprint": "282a06751971b87d1f2c7285910ec577b16eebe5f83e8e64691faaf972d3d091"
       },
       "endpoints": [],
@@ -98008,6 +100110,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -98015,6 +100118,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -104826,6 +106930,69 @@
       ]
     },
     {
+      "id": "permission:services/delivery/src/application/artifact-files.ts:ba98b96f0c21:1",
+      "apps": [],
+      "service": "delivery",
+      "kind": "permission",
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 80,
+        "endLine": 80,
+        "fingerprint": "d6d3a47f1e5bcf47f1dfef8096d463e99c4d311b6268b9c4b64f6cf196e4c812"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "SOURCE_CONTROLS_OBSERVED_NOT_RUNTIME_PROOF",
+        "controls": ["requireRole"],
+        "roles": ["admin", "delivery"],
+        "evidence": [
+          "packages/service-kit/src/auth.ts:139-140",
+          "packages/service-kit/src/auth.ts:141-148",
+          "services/delivery/src/application/artifact-files.ts:80-80"
+        ]
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:permission:services/delivery/src/application/artifact-files.ts:ba98b96f0c21:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:permission:services/delivery/src/application/artifact-files.ts:ba98b96f0c21:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:permission:services/delivery/src/application/artifact-files.ts:ba98b96f0c21:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "permission:services/delivery/src/application/project-metadata.ts:ba98b96f0c21:1",
       "apps": [],
       "service": "delivery",
@@ -104892,8 +107059,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 227,
-        "endLine": 227,
+        "line": 235,
+        "endLine": 235,
         "fingerprint": "44c386af0999ef65820f10109661fec4ebf4b91fa99d78012fd36f96af57e296"
       },
       "endpoints": [],
@@ -104904,7 +107071,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/delivery/src/application/projects.ts:227-227"
+          "services/delivery/src/application/projects.ts:235-235"
         ]
       },
       "persistence": {
@@ -105188,8 +107355,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 178,
-        "endLine": 178,
+        "line": 179,
+        "endLine": 179,
         "fingerprint": "d6d3a47f1e5bcf47f1dfef8096d463e99c4d311b6268b9c4b64f6cf196e4c812"
       },
       "endpoints": [],
@@ -105200,7 +107367,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/delivery/src/application/projects.ts:178-178"
+          "services/delivery/src/application/projects.ts:179-179"
         ]
       },
       "persistence": {
@@ -105247,8 +107414,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 270,
-        "endLine": 270,
+        "line": 278,
+        "endLine": 278,
         "fingerprint": "d6d3a47f1e5bcf47f1dfef8096d463e99c4d311b6268b9c4b64f6cf196e4c812"
       },
       "endpoints": [],
@@ -105259,7 +107426,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:141-148",
-          "services/delivery/src/application/projects.ts:270-270"
+          "services/delivery/src/application/projects.ts:278-278"
         ]
       },
       "persistence": {
@@ -105306,8 +107473,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 25,
-        "endLine": 25,
+        "line": 30,
+        "endLine": 30,
         "fingerprint": "f1ee31c4121e9c24c4286c8fc42ef93b00b7b9166c96b8d37f512b50b8bb8170"
       },
       "endpoints": [],
@@ -105318,7 +107485,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:25-25"
+          "services/delivery/src/transport/routes.ts:30-30"
         ]
       },
       "persistence": {
@@ -113634,6 +115801,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113641,6 +115809,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113704,6 +115873,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113712,6 +115882,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113776,6 +115947,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113783,6 +115955,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113847,6 +116020,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113855,6 +116029,7 @@
         "e2e": [],
         "related": [
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113916,6 +116091,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/security-and-gateway.test.ts:0864ffe23c68:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113927,6 +116103,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/security-and-gateway.test.ts:0864ffe23c68:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113991,6 +116168,7 @@
       "candidateTests": {
         "contract": [],
         "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -113998,6 +116176,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
@@ -115301,6 +117480,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -115315,6 +117495,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -116483,6 +118664,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -116497,6 +118679,7 @@
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
           "T:tests/backend/sprint09-auth-regression.test.ts:db3a85705e1d:1",
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
           "T:tests/integration/live-commercial.test.ts:03e613141013:1",
           "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
           "T:tests/integration/rep-auth-lifecycle.test.mts:2d9d1680f67b:1"
@@ -122162,8 +124345,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 375,
-        "endLine": 375,
+        "line": 408,
+        "endLine": 408,
         "fingerprint": "05e44729542556fca279ddc958c01080aac5409b171ae2f17043d0d196641353"
       },
       "endpoints": [],
@@ -122220,8 +124403,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 409,
-        "endLine": 409,
+        "line": 442,
+        "endLine": 442,
         "fingerprint": "7901da8feb7562459e98f7a82a552dab53555011382d9980796957444981daeb"
       },
       "endpoints": [],
@@ -122336,8 +124519,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 370,
-        "endLine": 370,
+        "line": 403,
+        "endLine": 403,
         "fingerprint": "bcbd74801800e9a59924dd23241d9f57f976e44223efd3bb263606d6a1cc0f0b"
       },
       "endpoints": [],
@@ -130761,6 +132944,71 @@
       ]
     },
     {
+      "id": "search-filter:packages/api-client/src/live-workspace.ts:ba007c3f7df0:1",
+      "apps": ["admin", "client", "rep"],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "server",
+      "source": {
+        "path": "packages/api-client/src/live-workspace.ts",
+        "line": 58,
+        "endLine": 59,
+        "fingerprint": "74dbd8804e211cd420c91a95758b1b2adf18c52f08cd813995efae36719e4d16"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/integration/delivery-live-ui.test.ts:2ccd6a41b042:1",
+          "T:tests/integration/live-commercial.test.ts:03e613141013:1",
+          "T:tests/integration/live-commercial.test.ts:fba8c3e58172:1",
+          "T:tests/integration/live-workspace.test.mts:3a6f30218d30:1",
+          "T:tests/integration/live-workspace.test.mts:da6b7157acfe:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:packages/api-client/src/live-workspace.ts:ba007c3f7df0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:packages/api-client/src/live-workspace.ts:ba007c3f7df0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:packages/api-client/src/live-workspace.ts:ba007c3f7df0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "search-filter:packages/app-runtime/src/demo-workflows.ts:0606e329f17f:1",
       "apps": ["admin", "client", "rep"],
       "service": "billing",
@@ -133920,8 +136168,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 23,
-        "endLine": 26,
+        "line": 28,
+        "endLine": 31,
         "fingerprint": "2f419d0d8cdb43450d80da3b9a15d642db4ea69b85abecf206bb24603b4be1cb"
       },
       "endpoints": [],
@@ -133932,14 +136180,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:23-26"
+          "services/delivery/src/transport/routes.ts:28-31"
         ]
       },
       "persistence": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:23-26"]
+        "evidence": ["services/delivery/src/transport/routes.ts:28-31"]
       },
       "candidateTests": {
         "contract": [],
@@ -133979,8 +136227,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 25,
-        "endLine": 25,
+        "line": 30,
+        "endLine": 30,
         "fingerprint": "d2c0e53aae51cd257b92163bbf500ff2dfd290216f91fbc773d4b10113a22d7c"
       },
       "endpoints": [],
@@ -133991,7 +136239,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:25-25"
+          "services/delivery/src/transport/routes.ts:30-30"
         ]
       },
       "persistence": {

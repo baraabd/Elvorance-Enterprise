@@ -286,6 +286,17 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
     }
     const editor = fields(doc, definitions, start);
     form.append(editor.root);
+    const pdfInput = operation.path.endsWith('/file') ? el(doc, 'input') : null;
+    if (pdfInput) {
+      pdfInput.type = 'file';
+      pdfInput.accept = 'application/pdf,.pdf';
+      pdfInput.name = '_pdf';
+      pdfInput.required = true;
+      const label = el(doc, 'label', 'اختر ملف PDF للتسليم (حتى 512 KiB)');
+      label.append(pdfInput);
+      form.append(label);
+    }
+
     const confirm = el(doc, 'label', 'أؤكد مراجعة البيانات وتنفيذ العملية على الخادم.');
     const check = el(doc, 'input');
     check.type = 'checkbox';
@@ -330,8 +341,30 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
         control.disabled = true;
       });
       status.textContent = 'جارٍ حفظ البيانات…';
-      void api
-        .mutate(operation.method, operation.path, body)
+      void (async () => {
+        if (pdfInput) {
+          const file = pdfInput.files?.item(0);
+          if (
+            !file ||
+            file.size < 16 ||
+            file.size > 512 * 1024 ||
+            file.type !== 'application/pdf' ||
+            !file.name.toLowerCase().endsWith('.pdf')
+          )
+            throw new Error('يجب اختيار PDF صالح لا يتجاوز 512 KiB.');
+          const bytes = new Uint8Array(await file.arrayBuffer());
+          let binary = '';
+          for (let offset = 0; offset < bytes.length; offset += 8192)
+            binary += String.fromCharCode(...bytes.subarray(offset, offset + 8192));
+          body = {
+            ...body,
+            filename: file.name,
+            contentType: 'application/pdf',
+            base64: win.btoa(binary),
+          };
+        }
+        return api.mutate(operation.method, operation.path, body);
+      })()
         .then(async () => {
           if (!active()) return;
           saving = false;

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "515e0b38e872480b7734f9a2e133952cb33814da97a44319f045f25d3c38b9f2",
+  "sourceDigest": "0563f7b987a52be40d0877ccecd16ef9dc370d34d7fa9179389c98401449da0e",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
-  "sourceBoundDecisions": 298,
+  "sourceBoundDecisions": 301,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1274,
+    "unresolvedRecords": 1275,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1274,
+    "recordsWithOnlyTestMappingDebt": 1275,
     "workflowsWithoutTestCandidates": 239
   },
-  "categoryCounts": { "test-mapping": 1274 },
+  "categoryCounts": { "test-mapping": 1275 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -344,6 +344,7 @@
       "configuration:services/crm/src/main.ts:c46469501b5f:1",
       "configuration:services/delivery/src/main.ts:20ad72de49a7:1",
       "configuration:services/delivery/src/main.ts:825bb572c07c:1",
+      "configuration:services/delivery/src/main.ts:9ae24e442aee:1",
       "configuration:services/delivery/src/main.ts:c46469501b5f:1",
       "configuration:services/identity/src/main.ts:20ad72de49a7:1",
       "configuration:services/identity/src/main.ts:825bb572c07c:1",
@@ -12396,8 +12397,8 @@
       "featureId": "background-job:services/delivery/src/main.ts:c4228d94aed3:1",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 14,
-        "endLine": 19,
+        "line": 16,
+        "endLine": 21,
         "fingerprint": "61f07b959b928487f4e841e11f535b1ff836ae610602f8ad50894d9c4eb66d0d"
       },
       "owningService": "delivery",
@@ -13395,8 +13396,8 @@
       "featureId": "configuration:services/delivery/src/main.ts:20ad72de49a7:1",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 7,
-        "endLine": 7,
+        "line": 9,
+        "endLine": 9,
         "fingerprint": "20ad72de49a793d68c1de30db81d18f697e3b21284bb9d6691828514084ea69a"
       },
       "owningService": "delivery",
@@ -13432,8 +13433,8 @@
       "featureId": "configuration:services/delivery/src/main.ts:825bb572c07c:1",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 12,
-        "endLine": 12,
+        "line": 14,
+        "endLine": 14,
         "fingerprint": "825bb572c07c18ad3caf7fd41866482b4f0297f5a56d545675c41d57e54a3f54"
       },
       "owningService": "delivery",
@@ -13466,11 +13467,48 @@
       "disposition": "OPEN_NOT_ACCEPTED"
     },
     {
+      "featureId": "configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+      "source": {
+        "path": "services/delivery/src/main.ts",
+        "line": 23,
+        "endLine": 23,
+        "fingerprint": "9ae24e442aee3eb9a39a905e814a25fda88aec521fe249ec35ec709424fe9e27"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:configuration:services/delivery/src/main.ts:9ae24e442aee:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
       "featureId": "configuration:services/delivery/src/main.ts:c46469501b5f:1",
       "source": {
         "path": "services/delivery/src/main.ts",
-        "line": 21,
-        "endLine": 21,
+        "line": 37,
+        "endLine": 37,
         "fingerprint": "c46469501b5f86bc90b1fee9055515a1b4332936503fcbbb357c2b34f9d75701"
       },
       "owningService": "delivery",
@@ -35891,8 +35929,8 @@
       "featureId": "permission:services/delivery/src/application/projects.ts:2bb97ce7f2da:1",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 227,
-        "endLine": 227,
+        "line": 235,
+        "endLine": 235,
         "fingerprint": "44c386af0999ef65820f10109661fec4ebf4b91fa99d78012fd36f96af57e296"
       },
       "owningService": "delivery",
@@ -36076,8 +36114,8 @@
       "featureId": "permission:services/delivery/src/application/projects.ts:ba98b96f0c21:4",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 178,
-        "endLine": 178,
+        "line": 179,
+        "endLine": 179,
         "fingerprint": "d6d3a47f1e5bcf47f1dfef8096d463e99c4d311b6268b9c4b64f6cf196e4c812"
       },
       "owningService": "delivery",
@@ -36113,8 +36151,8 @@
       "featureId": "permission:services/delivery/src/application/projects.ts:ba98b96f0c21:5",
       "source": {
         "path": "services/delivery/src/application/projects.ts",
-        "line": 270,
-        "endLine": 270,
+        "line": 278,
+        "endLine": 278,
         "fingerprint": "d6d3a47f1e5bcf47f1dfef8096d463e99c4d311b6268b9c4b64f6cf196e4c812"
       },
       "owningService": "delivery",
@@ -36150,8 +36188,8 @@
       "featureId": "permission:services/delivery/src/transport/routes.ts:f515fa2137b0:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 25,
-        "endLine": 25,
+        "line": 30,
+        "endLine": 30,
         "fingerprint": "f1ee31c4121e9c24c4286c8fc42ef93b00b7b9166c96b8d37f512b50b8bb8170"
       },
       "owningService": "delivery",
@@ -47805,8 +47843,8 @@
       "featureId": "search-filter:services/delivery/src/transport/routes.ts:b218eb8cd8d0:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 23,
-        "endLine": 26,
+        "line": 28,
+        "endLine": 31,
         "fingerprint": "2f419d0d8cdb43450d80da3b9a15d642db4ea69b85abecf206bb24603b4be1cb"
       },
       "owningService": "delivery",
@@ -47842,8 +47880,8 @@
       "featureId": "search-filter:services/delivery/src/transport/routes.ts:e07e155fcd80:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 25,
-        "endLine": 25,
+        "line": 30,
+        "endLine": 30,
         "fingerprint": "d2c0e53aae51cd257b92163bbf500ff2dfd290216f91fbc773d4b10113a22d7c"
       },
       "owningService": "delivery",
