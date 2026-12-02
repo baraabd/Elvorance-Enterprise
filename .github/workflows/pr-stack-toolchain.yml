@@ -1,0 +1,40 @@
+name: PR stack verification toolchain
+on:
+  push:
+    branches: ['repair/pr-stack-20261202']
+    paths: ['.github/workflows/pr-stack-toolchain.yml']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: eec71e48c7d264de521b98aa845de568518858a1
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - name: Materialize both pinned dependency graphs without production access
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm ci --cache "$RUNNER_TEMP/review-npm-cache"
+          git worktree add --detach "$RUNNER_TEMP/review-main" e29242988163f8d4efd2a8d3bc426da72c391765
+          (cd "$RUNNER_TEMP/review-main" && npm ci --cache "$RUNNER_TEMP/review-npm-cache")
+          mkdir -p "$RUNNER_TEMP/review-tools"
+          prefix="$(dirname "$(dirname "$(command -v node)")")"
+          tar -czf "$RUNNER_TEMP/review-tools/node24-npm11.tgz" -C "$prefix" .
+          tar -czf "$RUNNER_TEMP/review-tools/npm-public-cache.tgz" -C "$RUNNER_TEMP/review-npm-cache" _cacache
+          cd "$RUNNER_TEMP/review-tools"
+          sha256sum *.tgz > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pr-stack-offline-tools-${{ github.run_id }}
+          path: ${{ runner.temp }}/review-tools/
+          if-no-files-found: error
+          retention-days: 1
