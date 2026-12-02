@@ -1,0 +1,78 @@
+name: PR stack raster diagnostic
+on:
+  push:
+    branches: ['repair/pr-stack-20261202']
+    paths: ['.github/workflows/pr-stack-raster-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 96385002162f8c6ff8ad5c46c8483edd17b2d510
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - run: npm ci && npm run build:apps
+      - name: Install the unchanged pinned browser audit tools
+        run: |
+          (cd tests/ux/tooling && npm ci --ignore-scripts)
+          python3 -m venv "$RUNNER_TEMP/raster-venv"
+          "$RUNNER_TEMP/raster-venv/bin/pip" install -r tests/ux/requirements.txt
+          "$RUNNER_TEMP/raster-venv/bin/python" -m playwright install --with-deps chromium
+          echo "$RUNNER_TEMP/raster-venv/bin" >> "$GITHUB_PATH"
+      - name: Compare controlled renderer variants without changing thresholds or app sources
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import argparse, importlib.util, json, os
+          from pathlib import Path
+          from PIL import Image, ImageChops
+          from playwright.sync_api import sync_playwright
+          spec = importlib.util.spec_from_file_location('audit', 'tests/ux/browser_audit.py')
+          audit = importlib.util.module_from_spec(spec); spec.loader.exec_module(audit)
+          with sync_playwright() as pw:
+              chromium = pw.chromium.executable_path
+          output = Path(os.environ['RUNNER_TEMP']) / 'raster-diagnostic'
+          output.mkdir()
+          variants = {
+            'existing': list(audit.RENDER_ARGS),
+            'cpu-compositor': [*audit.RENDER_ARGS, '--disable-gpu'],
+            'single-raster-thread': [*audit.RENDER_ARGS, '--num-raster-threads=1'],
+          }
+          results = []
+          for name, flags in variants.items():
+              audit.RENDER_ARGS = flags
+              for repeat in range(2):
+                  first = output / name / str(repeat) / 'with-axe'
+                  second = output / name / str(repeat) / 'without-axe'
+                  for path, axe in [(first, Path('tests/ux/tooling/node_modules/axe-core/axe.min.js')), (second, None)]:
+                      audit.run(argparse.Namespace(output=path, apps='rep', widths='390', dist=Path('dist'), chromium=chromium, axe=axe, routes=None, screenshots=True, strict=bool(axe)))
+                  mismatches = []
+                  for file in sorted(first.glob('*.png')):
+                      a, b = Image.open(file).convert('RGB'), Image.open(second / file.name).convert('RGB')
+                      if a.size != b.size:
+                          mismatches.append({'file': file.name, 'dimensions': [a.size, b.size]}); continue
+                      diff = ImageChops.difference(a, b)
+                      pixels = list(diff.getdata())
+                      changed = sum(any(p) for p in pixels)
+                      if changed:
+                          mismatches.append({'file': file.name, 'pixels': changed, 'maxDelta': max(max(p) for p in pixels)})
+                  results.append({'variant': name, 'iteration': repeat, 'flags': flags, 'mismatches': mismatches})
+                  (output / 'summary.json').write_text(json.dumps(results, indent=2))
+                  print('DIAGNOSTIC', json.dumps(results[-1]))
+          PY
+      - name: Preserve diagnostic comparisons, never update goldens
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: raster-diagnostic-${{ github.run_id }}
+          path: ${{ runner.temp }}/raster-diagnostic/
+          if-no-files-found: error
+          retention-days: 7
