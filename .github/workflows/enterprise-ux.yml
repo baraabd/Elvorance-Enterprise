@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 30
     env:
       PYTHONDONTWRITEBYTECODE: '1'
+      DEMO_CAPTURE_WIDTHS: '320,390,768,1440'
       BASE_SHA: ${{ github.event.pull_request.base.sha || '453242e1256f6d876d170142b8ad235be9120344' }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -58,17 +59,19 @@ jobs:
         run: |
           E=dist/ux-evidence
           AXE=tests/ux/tooling/node_modules/axe-core/axe.min.js
-          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --dist "$RUNNER_TEMP/ux-before/dist" --output "$E/baseline/screens" --axe "$AXE" --screenshots
+          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --dist "$RUNNER_TEMP/ux-before/dist" --output "$E/baseline/screens" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots
           python tests/ux/server_audit.py --chromium "$CHROMIUM" --build "$E/baseline/server-build" --output "$E/baseline/server-screens" --axe "$AXE" --states --screenshots
-          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/screens" --axe "$AXE" --screenshots --strict
+          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/screens" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots --strict
           python tests/ux/server_audit.py --chromium "$CHROMIUM" --build "$E/after/server-build" --output "$E/after/server-screens" --axe "$AXE" --states --screenshots --strict
           python tests/ux/interactions.py --chromium "$CHROMIUM" --server-build "$E/after/server-build" --output "$E/after/interactions"
       - name: Pixel regression evidence and deterministic repeat
         shell: bash
         run: |
           E=dist/ux-evidence
+          AXE=tests/ux/tooling/node_modules/axe-core/axe.min.js
           python -m unittest discover -s tests/ux -p 'test_*.py' -v
-          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/repeat" --widths 390,768,1440 --screenshots
+          # Repeat the same viewport order and accessibility pass, not a different capture pipeline.
+          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/repeat" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots --strict
           python tests/ux/visual_compare.py --before "$E/baseline/screens" --after "$E/after/screens" --repeat "$E/after/repeat" --output "$E/visual/demo" --diffs
           python tests/ux/visual_compare.py --before "$E/baseline/server-screens" --after "$E/after/server-screens" --output "$E/visual/server" --diffs
       - name: Upload real screenshots and exact-source audit evidence
