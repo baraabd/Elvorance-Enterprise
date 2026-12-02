@@ -1,0 +1,62 @@
+name: Publish reviewed private PDF handover
+on:
+  push:
+    branches: [ops/publish-private-delivery-20261202]
+    paths: [.github/workflows/publish-private-delivery-20261202.yml]
+permissions:
+  contents: write
+concurrency:
+  group: publish-private-delivery-20261202
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/ops/publish-private-delivery-20261202'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - name: Materialize and verify isolated reviewed source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse --verify HEAD)" = 'a96fbce09ffcbe1b6a83cd0c95a3ae80ed6221d8'
+          base64 --decode .github/patches/elvorance-20261202-src.b64 > /tmp/elv-reviewed.patch.gz
+          echo 'fe5de2f854e6978a112a73c59d4da962ffce1661bd2256576e49a22fe16e03be  /tmp/elv-reviewed.patch.gz' | sha256sum --check
+          gzip -dc /tmp/elv-reviewed.patch.gz > /tmp/elv-reviewed.patch
+          cp .github/patches/elv-20261202-semantic-rebuild.py /tmp/elv-semantic-rebuild.py
+          git switch --detach f036802f3b7e5eb645183d18583c04980a3ffb6d
+          test ! -f .github/workflows/publish-private-delivery-20261202.yml
+          git apply --index /tmp/elv-reviewed.patch
+          npm install --global npm@11.19.0
+          npm ci --include=dev
+          python3 /tmp/elv-semantic-rebuild.py
+          npx prettier --write docs/production/semantic-bindings.json
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          npm run test:parity
+          npm run check:types
+          npm run check:boundaries
+          npm run build
+          npm test
+          npm run test:regression
+          npm run inventory:check
+          npm run check:format
+          npm audit --audit-level=high
+          git add -A
+          git diff --cached --check
+          observed="$(git diff --cached --name-only f036802f3b7e5eb645183d18583c04980a3ffb6d | grep -v '^tests/design-parity/artifacts/latest-results.json$' | while IFS= read -r path; do sha256sum "$path"; done | sha256sum | awk '{print $1}')"
+          test "$observed" = '181865d4975e5abb217e38a7172b4a21cd56405340cc13472e8537c9c99f1ba2'
+          if git ls-remote --exit-code origin refs/heads/feat/private-delivery-handover-20261202 >/dev/null 2>&1; then
+            echo 'Publication target already exists; refusing to overwrite it.'
+            exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'feat(delivery): bounded private PDF handover with authenticated review and integrity checks'
+          git push origin HEAD:refs/heads/feat/private-delivery-handover-20261202
+          echo 'PUBLISHED_PRIVATE_DELIVERY_SHA='"$(git rev-parse HEAD)"
