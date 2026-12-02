@@ -17,7 +17,7 @@ import { project } from './projects.ts';
 export const MAX_DELIVERY_FILE_BYTES = 512 * 1024;
 export interface ArtifactStore {
   put(key: string, bytes: Uint8Array, contentType: string): Promise<void>;
-  read(key: string): Promise<Uint8Array>;
+  read(key: string, signal?: AbortSignal): Promise<Uint8Array>;
   delete(key: string): Promise<void>;
 }
 
@@ -141,13 +141,13 @@ export async function uploadArtifact(
   }
 }
 
-export async function readArtifact(
+/** Resolve ownership and immutable current-revision metadata in a short database transaction. */
+export async function authorizeArtifact(
   tx: Transaction,
   principal: Principal,
   projectId: string,
   deliverableId: string,
-  store: ArtifactStore | undefined,
-): Promise<{ bytes: Uint8Array; file: ArtifactFile }> {
+): Promise<ArtifactFile> {
   const value = await project(tx, principal, projectId);
   const deliverable = value.deliverables.find((item) => item.id === deliverableId);
   assert(deliverable, 'NOT_FOUND', 'Deliverable was not found', 404);
@@ -158,15 +158,33 @@ export async function readArtifact(
     'No file on this revision',
     404,
   );
+  return { ...file };
+}
+
+/** Object storage is accessed only after the tenant's DB transaction/lock is released. */
+export async function downloadArtifact(
+  file: ArtifactFile,
+  tenantId: string,
+  projectId: string,
+  store: ArtifactStore | undefined,
+): Promise<Uint8Array> {
   if (!store)
     throw new AppError(
       503,
       'ARTIFACT_STORAGE_UNAVAILABLE',
       'Private artifact storage is not configured',
     );
-  const bytes = await store.read(artifactKey(principal.tenantId, projectId, file.id));
+  const signal = AbortSignal.timeout(9_000);
+  let bytes: Uint8Array;
+  try {
+    bytes = await store.read(artifactKey(tenantId, projectId, file.id), signal);
+  } catch (error) {
+    if (signal.aborted)
+      throw new AppError(503, 'ARTIFACT_TIMEOUT', 'Private artifact download timed out');
+    throw error;
+  }
   const sha256 = createHash('sha256').update(bytes).digest('hex');
   if (bytes.length !== file.byteLength || sha256 !== file.sha256)
     throw new AppError(502, 'ARTIFACT_INTEGRITY', 'Stored artifact failed integrity verification');
-  return { bytes, file };
+  return bytes;
 }

@@ -614,7 +614,18 @@ function resolveRegistration(
       }
     });
   }
-  let matched = matches[0];
+  // Shared registration loops can yield the same AST declaration once per
+  // service. Multiple references to the identical node are not multiple
+  // competing endpoint implementations; distinct source nodes still fail closed.
+  const distinctMatches = [
+    ...new Map(
+      matches.map((entry) => [
+        entry.source.path + ':' + entry.node.pos + ':' + entry.node.end,
+        entry,
+      ]),
+    ).values(),
+  ];
+  let matched = distinctMatches[0];
   const unresolved: string[] = [];
   if (!matched) {
     const fallbackPath =
@@ -630,7 +641,7 @@ function resolveRegistration(
       'Runtime registration exists but declaration is shared/dynamic; source file is a review anchor, not resolved handler.',
     );
   }
-  if (matches.length > 1)
+  if (distinctMatches.length > 1)
     unresolved.push(
       'Multiple compatible source declarations; inspect conditional/shared registrations.',
     );

@@ -29,7 +29,7 @@ class PrivateObjectStore implements ArtifactStore {
     this.puts++;
     this.files.set(key, new Uint8Array(bytes));
   }
-  async read(key: string) {
+  async read(key: string, _signal?: AbortSignal) {
     const found = this.files.get(key);
     if (!found) throw new Error('Missing fixture object');
     return found;
@@ -263,4 +263,52 @@ test('private storage fails closed and verifies data corruption before any bytes
     payload: fileBody(pendingProject.version),
   });
   assert.equal(unavailable.statusCode, 503);
+});
+
+test('private object GET executes after the tenant transaction is released', async (t) => {
+  const { repository, store, project } = await fixture(t);
+  let insideTransaction = 0;
+  const tracked = new Proxy(repository, {
+    get(target, property) {
+      if (property === 'transaction') {
+        return <T>(
+          tenantId: string,
+          operation: (tx: Parameters<Parameters<typeof target.transaction>[1]>[0]) => Promise<T>,
+        ) =>
+          target.transaction(tenantId, async (tx) => {
+            insideTransaction++;
+            try {
+              return await operation(tx);
+            } finally {
+              insideTransaction--;
+            }
+          });
+      }
+      const value: unknown = Reflect.get(target, property);
+      return typeof value === 'function' ? value.bind(target) : value;
+    },
+  });
+  const app = createApp({ repository: tracked, auth, artifactStore: store });
+  t.after(() => app.close());
+  const path = `/v1/projects/${project.id}/deliverables/d1/file`;
+  const upload = await call(app, 'POST', path, 'admin', fileBody(project.version));
+  assert.equal(upload.status, 200, JSON.stringify(upload.body));
+  const read = store.read.bind(store);
+  store.read = async (key, signal) => {
+    assert.equal(
+      insideTransaction,
+      0,
+      'External object storage must not block a tenant DB transaction',
+    );
+    assert.ok(signal, 'A remote object read must have an explicit abort deadline');
+    return read(key);
+  };
+  const response = await app.inject({
+    method: 'GET',
+    url: path,
+    headers: { authorization: 'Bearer client' },
+  });
+  assert.equal(response.statusCode, 200, response.body);
+  assert.deepEqual(response.rawPayload, pdf);
+  assert.equal(insideTransaction, 0);
 });

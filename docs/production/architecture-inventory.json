@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "0563f7b987a52be40d0877ccecd16ef9dc370d34d7fa9179389c98401449da0e",
+  "sourceDigest": "d32f917454b26fdb8a43062cfc1eb69bc61c57732dfc740c888c59554dbb53ae",
   "workspaces": [
     {
       "name": "@elvorance/admin-web",
@@ -974,9 +974,14 @@
     { "source": "services/api-gateway/src/app.ts", "specifier": "./transport/routes.ts" },
     { "source": "services/api-gateway/src/app.ts", "specifier": "./domain/routes.ts" },
     { "source": "services/api-gateway/src/app.ts", "specifier": "./application/readiness.ts" },
+    { "source": "services/api-gateway/src/application/proxy.ts", "specifier": "node:crypto" },
     {
       "source": "services/api-gateway/src/application/proxy.ts",
       "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/api-gateway/src/application/proxy.ts",
+      "specifier": "../domain/routes.ts"
     },
     {
       "source": "services/api-gateway/src/application/readiness.ts",
@@ -2117,6 +2122,18 @@
       "specifier": "../../services/api-gateway/src/domain/routes.ts"
     },
     { "source": "tests/backend/gateway-input-errors.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/gateway-private-file.test.ts",
+      "specifier": "../../services/api-gateway/src/app.ts"
+    },
+    {
+      "source": "tests/backend/gateway-private-file.test.ts",
+      "specifier": "../../services/api-gateway/src/domain/routes.ts"
+    },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/gateway-readiness.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/gateway-readiness.test.ts", "specifier": "node:assert/strict" },
     {
@@ -3752,6 +3769,7 @@
         "api-route:api-gateway:backend:POST /v1/communications/*",
         "api-route:api-gateway:backend:POST /v1/crm/*",
         "api-route:api-gateway:backend:POST /v1/delivery/*",
+        "api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
         "api-route:api-gateway:backend:POST /v1/identity/*",
         "api-route:api-gateway:backend:POST /v1/sales/*",
         "api-route:api-gateway:backend:POST /v1/tracking/*",

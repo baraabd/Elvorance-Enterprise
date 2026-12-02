@@ -7,7 +7,12 @@ import {
   type Repository,
 } from '@elvorance/service-kit';
 import { updateProjectMetadata } from '../application/project-metadata.ts';
-import { readArtifact, uploadArtifact, type ArtifactStore } from '../application/artifact-files.ts';
+import {
+  authorizeArtifact,
+  downloadArtifact,
+  uploadArtifact,
+  type ArtifactStore,
+} from '../application/artifact-files.ts';
 import type { Project } from '../domain/model.ts';
 import {
   addDeliverable,
@@ -97,14 +102,15 @@ export function registerRoutes(
       ),
   );
   app.get('/v1/projects/:id/deliverables/:deliverableId/file', async (request, reply) => {
-    const { bytes, file } = await repository.transaction(request.principal.tenantId, (tx) =>
-      readArtifact(
-        tx,
-        request.principal,
-        routeId(request),
-        routeId(request, 'deliverableId'),
-        artifactStore,
-      ),
+    const projectId = routeId(request);
+    const file = await repository.transaction(request.principal.tenantId, (tx) =>
+      authorizeArtifact(tx, request.principal, projectId, routeId(request, 'deliverableId')),
+    );
+    const bytes = await downloadArtifact(
+      file,
+      request.principal.tenantId,
+      projectId,
+      artifactStore,
     );
     // Content is always downloaded, not rendered inline as a privileged origin.
     const ascii = file.filename.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 100);

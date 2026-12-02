@@ -57,20 +57,43 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
           ContentType: contentType,
           CacheControl: 'private, no-store',
         }),
+        { abortSignal: AbortSignal.timeout(9_000) },
       );
     },
-    async read(key) {
+    async read(key, signal) {
       try {
-        const response = await client.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
+        const response = await client.send(new GetObjectCommand({ Bucket: bucket, Key: key }), {
+          abortSignal: signal ?? AbortSignal.timeout(9_000),
+        });
         assert(
-          response.ContentLength !== undefined && response.ContentLength <= 512 * 1024,
+          Number.isSafeInteger(response.ContentLength) &&
+            Number(response.ContentLength) >= 16 &&
+            Number(response.ContentLength) <= 512 * 1024,
           'ARTIFACT_TOO_LARGE',
           'Stored artifact exceeds the supported bound',
           502,
         );
-        const bytes = await response.Body?.transformToByteArray();
-        if (!bytes) throw new AppError(502, 'ARTIFACT_MISSING', 'Storage returned no file body');
-        return bytes;
+        const body = response.Body;
+        if (!body) throw new AppError(502, 'ARTIFACT_MISSING', 'Storage returned no file body');
+        const chunks: Uint8Array[] = [];
+        let received = 0;
+        for await (const chunk of body as AsyncIterable<Uint8Array>) {
+          received += chunk.byteLength;
+          assert(
+            received <= 512 * 1024,
+            'ARTIFACT_TOO_LARGE',
+            'Stored artifact exceeded the supported bound during streaming',
+            502,
+          );
+          chunks.push(chunk);
+        }
+        assert(
+          received === response.ContentLength,
+          'ARTIFACT_INTEGRITY',
+          'Stored artifact length mismatch',
+          502,
+        );
+        return Buffer.concat(chunks, received);
       } catch (error) {
         if (
           typeof error === 'object' &&
@@ -83,7 +106,9 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
       }
     },
     async delete(key) {
-      await client.send(new DeleteObjectCommand({ Bucket: bucket, Key: key }));
+      await client.send(new DeleteObjectCommand({ Bucket: bucket, Key: key }), {
+        abortSignal: AbortSignal.timeout(3_000),
+      });
     },
   };
 }

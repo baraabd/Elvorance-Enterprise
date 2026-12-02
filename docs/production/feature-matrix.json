@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "0563f7b987a52be40d0877ccecd16ef9dc370d34d7fa9179389c98401449da0e",
+  "sourceDigest": "d32f917454b26fdb8a43062cfc1eb69bc61c57732dfc740c888c59554dbb53ae",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -841,7 +841,7 @@
     },
     {
       "path": "docs/production/semantic-bindings.json",
-      "sha256": "c1498d1c06f4d5712913322a2bf52b0d607af6989f7ec288fae874b2b68a2fdd"
+      "sha256": "119d8745fd7f16ff25c78baa88267bf2ce8cb32e8189b3a2f2a8c70d5658466f"
     },
     {
       "path": "examples/configuration-preview.html",
@@ -1469,7 +1469,7 @@
     },
     {
       "path": "services/api-gateway/src/application/proxy.ts",
-      "sha256": "d5961f397c6e7236e2157831241c0f4abedec864ec00326dae8b8044551960af"
+      "sha256": "527a178ac294b6b2ea4dd65d7cdfcfcaa1f9359efee69858c6f78770d7059a62"
     },
     {
       "path": "services/api-gateway/src/application/readiness.ts",
@@ -1493,7 +1493,7 @@
     },
     {
       "path": "services/api-gateway/src/transport/routes.ts",
-      "sha256": "de34ac7d0a1e1e372761ad48943681f3172ee860b217c1b1789efa3f95682cdf"
+      "sha256": "ed59204f7a3cb64e70fb2eb134048182de0b36fe226445287c6665b44964e594"
     },
     {
       "path": "services/billing/package.json",
@@ -1641,7 +1641,7 @@
     },
     {
       "path": "services/delivery/src/application/artifact-files.ts",
-      "sha256": "7494bd68e881421ae32316083ee3144a0e1ed54457ad813c8c4ec656057cefe5"
+      "sha256": "311a00e23800d0812fb29e60cfff03ace15d6fc2ec13e9708504ddcf30d37fa3"
     },
     {
       "path": "services/delivery/src/application/events.ts",
@@ -1669,7 +1669,7 @@
     },
     {
       "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-      "sha256": "b84322e7056d888b6aaccb81fcdfa10d6e09c92f02bc1aee3afd96b6df1edaed"
+      "sha256": "ad6c450561bf7e7a2454a0f205bdfd71bf036e76a6dd5f6b440a76b82b9f7b9a"
     },
     {
       "path": "services/delivery/src/main.ts",
@@ -1677,7 +1677,7 @@
     },
     {
       "path": "services/delivery/src/transport/routes.ts",
-      "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+      "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
     },
     {
       "path": "services/identity/package.json",
@@ -1921,7 +1921,7 @@
     },
     {
       "path": "tests/backend/delivery-artifact.test.ts",
-      "sha256": "ed77070db4efdcb9f04886956b87bddb934503ab4bad8d96ec1aa9b8d08b8985"
+      "sha256": "e563ff52cbad7de62fb9ab83f1fcdae8e1938156ea000d1970a32b2fcee35be6"
     },
     {
       "path": "tests/backend/discount-fulfillment.test.ts",
@@ -1942,6 +1942,10 @@
     {
       "path": "tests/backend/gateway-input-errors.test.ts",
       "sha256": "cbe6397f7444241772785153da78063a81ce22b60c944e2407a6075949575008"
+    },
+    {
+      "path": "tests/backend/gateway-private-file.test.ts",
+      "sha256": "5b4dab52c53a4d6d98731ae16326fd618b6145773eaeda061f9890b0503d3fbc"
     },
     {
       "path": "tests/backend/gateway-readiness.test.ts",
@@ -2361,7 +2365,7 @@
     },
     {
       "path": "tooling/production/discover.mts",
-      "sha256": "5d625319de33e801a538b2eb925fa8092901f3c263968c3c24a2051b0bd20b1f"
+      "sha256": "4a4725c0d034daff0a694fb19920e9c36650f9e6b7d7f69a9e4811445ab765e6"
     },
     {
       "path": "tooling/production/dispositions.mts",
@@ -3062,6 +3066,15 @@
       "key": "POST /v1/delivery/*",
       "method": "POST",
       "path": "/v1/delivery/*",
+      "automatic": false
+    },
+    {
+      "owner": "api-gateway",
+      "mode": "backend",
+      "kind": "api-route",
+      "key": "POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+      "method": "POST",
+      "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/file",
       "automatic": false
     },
     {
@@ -9531,6 +9544,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -9547,6 +9563,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -22214,6 +22233,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22227,6 +22248,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22356,6 +22379,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22369,6 +22394,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22434,6 +22461,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22447,6 +22476,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22512,6 +22543,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22525,6 +22558,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22654,6 +22689,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22667,6 +22704,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -31340,6 +31379,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -31353,6 +31394,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -31418,6 +31461,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -31431,6 +31476,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -31554,7 +31601,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -31582,8 +31629,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 34,
-              "endLine": 38,
+              "line": 39,
+              "endLine": 43,
               "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
             },
             "authorization": {
@@ -31595,7 +31642,7 @@
                 "packages/service-kit/src/auth.ts:149-161",
                 "packages/service-kit/src/auth.ts:162-168",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             },
             "persistenceEvent": {
@@ -31604,7 +31651,7 @@
               "events": [],
               "evidence": [
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             }
           }
@@ -31708,7 +31755,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -31736,8 +31783,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 34,
-              "endLine": 38,
+              "line": 39,
+              "endLine": 43,
               "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
             },
             "authorization": {
@@ -31749,7 +31796,7 @@
                 "packages/service-kit/src/auth.ts:149-161",
                 "packages/service-kit/src/auth.ts:162-168",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             },
             "persistenceEvent": {
@@ -31758,7 +31805,7 @@
               "events": [],
               "evidence": [
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             }
           }
@@ -31862,7 +31909,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -31890,8 +31937,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -31906,7 +31953,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32020,7 +32067,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32048,8 +32095,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32064,7 +32111,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32178,7 +32225,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32206,8 +32253,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32222,7 +32269,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32336,7 +32383,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32364,8 +32411,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32380,7 +32427,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32494,7 +32541,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32522,8 +32569,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32538,7 +32585,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32652,7 +32699,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32680,8 +32727,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32696,7 +32743,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -32810,7 +32857,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -32838,8 +32885,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -32854,7 +32901,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -34410,6 +34457,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -34423,6 +34472,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -34488,6 +34539,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -34501,6 +34554,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -34566,6 +34621,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -34579,6 +34636,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -35460,7 +35519,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -35488,8 +35547,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 55,
-              "endLine": 59,
+              "line": 60,
+              "endLine": 64,
               "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
             },
             "authorization": {
@@ -35504,7 +35563,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:23-55",
-                "services/delivery/src/transport/routes.ts:55-59"
+                "services/delivery/src/transport/routes.ts:60-64"
               ]
             },
             "persistenceEvent": {
@@ -36015,7 +36074,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36043,8 +36102,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -36059,7 +36118,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -36173,7 +36232,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36201,8 +36260,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -36217,7 +36276,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -36331,7 +36390,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36359,8 +36418,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -36375,7 +36434,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -36489,7 +36548,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36517,8 +36576,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -36533,7 +36592,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -36647,7 +36706,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36675,8 +36734,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -36691,7 +36750,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -36805,7 +36864,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36833,8 +36892,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 71,
-              "endLine": 75,
+              "line": 76,
+              "endLine": 80,
               "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
             },
             "authorization": {
@@ -36849,7 +36908,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:132-171",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:71-75"
+                "services/delivery/src/transport/routes.ts:76-80"
               ]
             },
             "persistenceEvent": {
@@ -36963,7 +37022,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -36991,8 +37050,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 71,
-              "endLine": 75,
+              "line": 76,
+              "endLine": 80,
               "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
             },
             "authorization": {
@@ -37007,7 +37066,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:132-171",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:71-75"
+                "services/delivery/src/transport/routes.ts:76-80"
               ]
             },
             "persistenceEvent": {
@@ -37121,7 +37180,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -37149,8 +37208,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 71,
-              "endLine": 75,
+              "line": 76,
+              "endLine": 80,
               "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
             },
             "authorization": {
@@ -37165,7 +37224,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:132-171",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:71-75"
+                "services/delivery/src/transport/routes.ts:76-80"
               ]
             },
             "persistenceEvent": {
@@ -37279,7 +37338,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -37309,8 +37368,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 122,
-              "endLine": 132,
+              "line": 128,
+              "endLine": 138,
               "fingerprint": "f61a6b8f502cf472ac92e87879098ad25724bd73a2806f50fe828d77d36a794e"
             },
             "authorization": {
@@ -37325,7 +37384,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:172-227",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:122-132"
+                "services/delivery/src/transport/routes.ts:128-138"
               ]
             },
             "persistenceEvent": {
@@ -38507,7 +38566,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -38537,8 +38596,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -38553,7 +38612,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -38667,7 +38726,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -38697,8 +38756,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -38713,7 +38772,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -38827,7 +38886,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -38857,8 +38916,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -38873,7 +38932,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -38987,7 +39046,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -39017,8 +39076,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -39033,7 +39092,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -39147,7 +39206,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -39177,8 +39236,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -39193,7 +39252,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -39307,7 +39366,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -39337,8 +39396,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -39353,7 +39412,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -39467,7 +39526,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -39497,8 +39556,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -39513,7 +39572,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -40408,6 +40467,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -40421,6 +40482,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -43376,7 +43439,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           },
           {
             "path": "services/delivery/src/application/projects.ts",
@@ -43410,8 +43473,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -43426,7 +43489,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -43482,6 +43545,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -43504,6 +43569,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -44125,6 +44192,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -44147,6 +44216,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -45940,9 +46011,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46006,9 +46077,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46072,9 +46143,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46138,9 +46209,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46204,9 +46275,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46270,9 +46341,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46336,9 +46407,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46433,6 +46504,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -46449,6 +46523,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -46520,6 +46597,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -46536,6 +46616,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -46576,9 +46659,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46642,9 +46725,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46708,9 +46791,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46769,9 +46852,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46835,9 +46918,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46901,9 +46984,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -46967,9 +47050,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47064,6 +47147,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47080,6 +47166,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47151,6 +47240,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47167,6 +47259,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47207,9 +47302,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47273,9 +47368,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47339,9 +47434,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47400,9 +47495,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47466,9 +47561,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47532,9 +47627,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47598,9 +47693,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47695,6 +47790,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47711,6 +47809,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -47751,9 +47852,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47817,9 +47918,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47883,9 +47984,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -47949,9 +48050,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48015,9 +48116,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48081,9 +48182,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48147,9 +48248,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48213,9 +48314,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48279,9 +48380,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48345,9 +48446,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48406,9 +48507,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48465,6 +48566,70 @@
       ]
     },
     {
+      "id": "api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+      "key": "POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+      "kind": "api-route",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/transport/routes.ts",
+        "line": 44,
+        "endLine": 49,
+        "fingerprint": "e0f31e54aad6e357f3947564858bee8cc43ae67dd4b8938097b7d89401380687"
+      },
+      "owningService": "api-gateway",
+      "targetService": "api-gateway",
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "service": "api-gateway",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S10",
+      "categories": [],
+      "tests": {
+        "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "integration": [],
+        "e2e": [],
+        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "api-route:api-gateway:backend:POST /v1/identity/*",
       "key": "POST /v1/identity/*",
       "kind": "api-route",
@@ -48472,9 +48637,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48538,9 +48703,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48604,9 +48769,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48670,9 +48835,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48736,9 +48901,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48802,9 +48967,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48863,9 +49028,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48929,9 +49094,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -48995,9 +49160,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -49061,9 +49226,9 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -52160,6 +52325,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -52178,6 +52345,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -52879,6 +53048,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -52897,6 +53068,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -53498,6 +53671,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -53516,6 +53691,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -53945,8 +54122,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 26,
-        "endLine": 33,
+        "line": 31,
+        "endLine": 38,
         "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
       },
       "owningService": "delivery",
@@ -53967,14 +54144,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:26-33"
+          "services/delivery/src/transport/routes.ts:31-38"
         ]
       },
       "persistenceEvent": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+        "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S05",
@@ -54026,8 +54203,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 34,
-        "endLine": 38,
+        "line": 39,
+        "endLine": 43,
         "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
       },
       "owningService": "delivery",
@@ -54055,7 +54232,7 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:34-38"
+          "services/delivery/src/transport/routes.ts:39-43"
         ]
       },
       "persistenceEvent": {
@@ -54064,7 +54241,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:34-38"
+          "services/delivery/src/transport/routes.ts:39-43"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -54105,9 +54282,9 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 99,
-        "endLine": 121,
-        "fingerprint": "6d25a69f6e95a15700bd28485bb26be1480afa80ceed40c0e4df3c4a1dd087ad"
+        "line": 104,
+        "endLine": 127,
+        "fingerprint": "57ef96f3b48af19bb446785937fef76db46d9a9e4a6211ac36d164353aeba72c"
       },
       "owningService": "delivery",
       "targetService": "delivery",
@@ -54133,9 +54310,9 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
-          "services/delivery/src/application/artifact-files.ts:144-172",
+          "services/delivery/src/application/artifact-files.ts:145-162",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:99-121"
+          "services/delivery/src/transport/routes.ts:104-127"
         ]
       },
       "persistenceEvent": {
@@ -54144,7 +54321,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:99-121"
+          "services/delivery/src/transport/routes.ts:104-127"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -54152,9 +54329,12 @@
       "categories": [],
       "tests": {
         "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
-        "integration": [],
+        "integration": ["T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1"],
         "e2e": [],
-        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "related": [
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -54323,8 +54503,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 26,
-        "endLine": 33,
+        "line": 31,
+        "endLine": 38,
         "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
       },
       "owningService": "delivery",
@@ -54350,14 +54530,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:26-33"
+          "services/delivery/src/transport/routes.ts:31-38"
         ]
       },
       "persistenceEvent": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+        "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "targetSprint": "S05",
@@ -54409,8 +54589,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 34,
-        "endLine": 38,
+        "line": 39,
+        "endLine": 43,
         "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
       },
       "owningService": "delivery",
@@ -54438,7 +54618,7 @@
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:34-38"
+          "services/delivery/src/transport/routes.ts:39-43"
         ]
       },
       "persistenceEvent": {
@@ -54447,7 +54627,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:34-38"
+          "services/delivery/src/transport/routes.ts:39-43"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -54488,9 +54668,9 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 99,
-        "endLine": 121,
-        "fingerprint": "6d25a69f6e95a15700bd28485bb26be1480afa80ceed40c0e4df3c4a1dd087ad"
+        "line": 104,
+        "endLine": 127,
+        "fingerprint": "57ef96f3b48af19bb446785937fef76db46d9a9e4a6211ac36d164353aeba72c"
       },
       "owningService": "delivery",
       "targetService": "delivery",
@@ -54516,9 +54696,9 @@
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/auth.ts:149-161",
           "packages/service-kit/src/auth.ts:162-168",
-          "services/delivery/src/application/artifact-files.ts:144-172",
+          "services/delivery/src/application/artifact-files.ts:145-162",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:99-121"
+          "services/delivery/src/transport/routes.ts:104-127"
         ]
       },
       "persistenceEvent": {
@@ -54527,7 +54707,7 @@
         "events": [],
         "evidence": [
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:99-121"
+          "services/delivery/src/transport/routes.ts:104-127"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -54535,9 +54715,12 @@
       "categories": [],
       "tests": {
         "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
-        "integration": [],
+        "integration": ["T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1"],
         "e2e": [],
-        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "related": [
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -54568,8 +54751,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 39,
-        "endLine": 43,
+        "line": 44,
+        "endLine": 48,
         "fingerprint": "04083e7006e93c1271ee804a8d543664c8c957d3d12eb013b133d8c326f56c3d"
       },
       "owningService": "delivery",
@@ -54600,7 +54783,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/project-metadata.ts:13-69",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:39-43"
+          "services/delivery/src/transport/routes.ts:44-48"
         ]
       },
       "persistenceEvent": {
@@ -54651,8 +54834,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 44,
-        "endLine": 54,
+        "line": 49,
+        "endLine": 59,
         "fingerprint": "0f518c642d9ddbf1c7ed1595896665059c67cbb5eb677c6d6677cc974c1c5c54"
       },
       "owningService": "delivery",
@@ -54683,7 +54866,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/project-metadata.ts:13-69",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:44-54"
+          "services/delivery/src/transport/routes.ts:49-59"
         ]
       },
       "persistenceEvent": {
@@ -54740,8 +54923,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 144,
-        "endLine": 148,
+        "line": 150,
+        "endLine": 154,
         "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
       },
       "owningService": "delivery",
@@ -54772,7 +54955,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:272-307",
-          "services/delivery/src/transport/routes.ts:144-148"
+          "services/delivery/src/transport/routes.ts:150-154"
         ]
       },
       "persistenceEvent": {
@@ -54823,8 +55006,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 71,
-        "endLine": 75,
+        "line": 76,
+        "endLine": 80,
         "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
       },
       "owningService": "delivery",
@@ -54855,7 +55038,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:132-171",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:71-75"
+          "services/delivery/src/transport/routes.ts:76-80"
         ]
       },
       "persistenceEvent": {
@@ -54906,8 +55089,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 77,
-        "endLine": 98,
+        "line": 82,
+        "endLine": 103,
         "fingerprint": "59b2c364a5e315dea0893e1b4f76bb1ad1e32bff35622b56d9ccf9b9c1ebed4f"
       },
       "owningService": "delivery",
@@ -54938,7 +55121,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/artifact-files.ts:72-142",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:77-98"
+          "services/delivery/src/transport/routes.ts:82-103"
         ]
       },
       "persistenceEvent": {
@@ -54956,9 +55139,12 @@
       "categories": [],
       "tests": {
         "contract": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
-        "integration": [],
+        "integration": ["T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1"],
         "e2e": [],
-        "related": ["T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"],
+        "related": [
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
+          "T:tests/backend/sprint04-contracts.test.ts:f0cada4342e0:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -54989,8 +55175,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 133,
-        "endLine": 143,
+        "line": 139,
+        "endLine": 149,
         "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
       },
       "owningService": "delivery",
@@ -55021,7 +55207,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:228-271",
-          "services/delivery/src/transport/routes.ts:133-143"
+          "services/delivery/src/transport/routes.ts:139-149"
         ]
       },
       "persistenceEvent": {
@@ -55072,8 +55258,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 122,
-        "endLine": 132,
+        "line": 128,
+        "endLine": 138,
         "fingerprint": "f61a6b8f502cf472ac92e87879098ad25724bd73a2806f50fe828d77d36a794e"
       },
       "owningService": "delivery",
@@ -55104,7 +55290,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:172-227",
           "services/delivery/src/application/projects.ts:18-22",
-          "services/delivery/src/transport/routes.ts:122-132"
+          "services/delivery/src/transport/routes.ts:128-138"
         ]
       },
       "persistenceEvent": {
@@ -55155,8 +55341,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 55,
-        "endLine": 59,
+        "line": 60,
+        "endLine": 64,
         "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
       },
       "owningService": "delivery",
@@ -55187,7 +55373,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:23-55",
-          "services/delivery/src/transport/routes.ts:55-59"
+          "services/delivery/src/transport/routes.ts:60-64"
         ]
       },
       "persistenceEvent": {
@@ -55244,8 +55430,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 60,
-        "endLine": 70,
+        "line": 65,
+        "endLine": 75,
         "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
       },
       "owningService": "delivery",
@@ -55276,7 +55462,7 @@
           "packages/service-kit/src/http.ts:124-150",
           "services/delivery/src/application/projects.ts:18-22",
           "services/delivery/src/application/projects.ts:56-106",
-          "services/delivery/src/transport/routes.ts:60-70"
+          "services/delivery/src/transport/routes.ts:65-75"
         ]
       },
       "persistenceEvent": {
@@ -69178,6 +69364,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -69197,6 +69384,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -69287,6 +69475,65 @@
       ],
       "presentationOnly": null,
       "unresolved": []
+    },
+    {
+      "id": "export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+      "key": "downloadArtifact",
+      "kind": "export",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/transport/routes.ts",
+        "line": 109,
+        "endLine": 114,
+        "fingerprint": "280bddf42bad4c8a67d56d996449d47b33a350dcce00c13c0aa9387700af15d9"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": ["services/delivery/src/transport/routes.ts:109-114"]
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "targetSprint": "S05",
+      "categories": ["exports"],
+      "tests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": [
+        "No source-reference test mapping discovered; required tests remain planned, not executed."
+      ]
     },
     {
       "id": "export:services/sales/src/application/discounts.ts:44863b03e990:1",
@@ -86225,7 +86472,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [
@@ -86253,8 +86500,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 55,
-              "endLine": 59,
+              "line": 60,
+              "endLine": 64,
               "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
             },
             "authorization": {
@@ -86269,7 +86516,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:23-55",
-                "services/delivery/src/transport/routes.ts:55-59"
+                "services/delivery/src/transport/routes.ts:60-64"
               ]
             },
             "persistenceEvent": {
@@ -102523,6 +102770,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -102539,6 +102789,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -102608,6 +102861,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -102624,6 +102880,9 @@
           "T:tests/backend/gateway-input-errors.test.ts:58c5d55226e0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
@@ -102657,6 +102916,69 @@
       "unresolved": []
     },
     {
+      "id": "failure-state:services/api-gateway/src/application/proxy.ts:050de96e9e18:1",
+      "key": "throw:70882af5d958",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/application/proxy.ts",
+        "line": 106,
+        "endLine": 106,
+        "fingerprint": "70882af5d958e3d66a28c3360e12b82e14095740e9f30375e91719c0de569fce"
+      },
+      "owningService": "api-gateway",
+      "targetService": "api-gateway",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S10",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/application/proxy.ts:050de96e9e18:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/application/proxy.ts:050de96e9e18:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/application/proxy.ts:050de96e9e18:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "failure-state:services/api-gateway/src/application/proxy.ts:06546b873e13:1",
       "key": "catch:4d9811d7c65b",
       "kind": "failure-state",
@@ -102664,8 +102986,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 65,
-        "endLine": 67,
+        "line": 140,
+        "endLine": 142,
         "fingerprint": "356b57a386016c37da05c23bb03711324fe66d036d2e2cbfd5adf3f70527237d"
       },
       "owningService": "api-gateway",
@@ -102727,8 +103049,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 66,
-        "endLine": 66,
+        "line": 141,
+        "endLine": 141,
         "fingerprint": "d66df9541530c5f5cf8420dd06d9fd29de1c0f4a524a8cd94dee7a7c6449ff78"
       },
       "owningService": "api-gateway",
@@ -102790,8 +103112,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 44,
-        "endLine": 50,
+        "line": 51,
+        "endLine": 57,
         "fingerprint": "78fad5220bba3899c0e060564044f04c3997d6f8bb3ca010a89abe98468e3403"
       },
       "owningService": "api-gateway",
@@ -102846,6 +103168,69 @@
       "unresolved": []
     },
     {
+      "id": "failure-state:services/api-gateway/src/application/proxy.ts:a869ffb2f7e0:1",
+      "key": "throw:8c468a57ba68",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/application/proxy.ts",
+        "line": 105,
+        "endLine": 105,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "owningService": "api-gateway",
+      "targetService": "api-gateway",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S10",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/application/proxy.ts:a869ffb2f7e0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/application/proxy.ts:a869ffb2f7e0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/application/proxy.ts:a869ffb2f7e0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "failure-state:services/api-gateway/src/application/proxy.ts:b8534469b82c:1",
       "key": "throw:4098a3d1defd",
       "kind": "failure-state",
@@ -102853,8 +103238,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 45,
-        "endLine": 49,
+        "line": 52,
+        "endLine": 56,
         "fingerprint": "8128cbb07816cd24450b7dd69426e9d728b1154cefd4c73cbaf74042a5e2c016"
       },
       "owningService": "api-gateway",
@@ -102901,6 +103286,69 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:services/api-gateway/src/application/proxy.ts:b8534469b82c:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/api-gateway/src/application/proxy.ts:fe0568a87e91:1",
+      "key": "catch:a208116553d3",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/api-gateway/src/application/proxy.ts",
+        "line": 104,
+        "endLine": 107,
+        "fingerprint": "4c6af6175f08dfa0be1e1b86ce2ba3c8c332e011e3bb88531d9c5d9eced11ac7"
+      },
+      "owningService": "api-gateway",
+      "targetService": "api-gateway",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S10",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/http-response-semantics.test.ts:088e3dffe9a0:1",
+          "T:tests/backend/http-response-semantics.test.ts:b452d08aa790:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/api-gateway/src/application/proxy.ts:fe0568a87e91:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/api-gateway/src/application/proxy.ts:fe0568a87e91:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/api-gateway/src/application/proxy.ts:fe0568a87e91:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -103558,8 +104006,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/application/artifact-files.ts",
-        "line": 162,
-        "endLine": 166,
+        "line": 172,
+        "endLine": 176,
         "fingerprint": "b2103def998f89c7688c7fc20d8ddce9ac65e4504cd51072c3d51c5a5460ebef"
       },
       "owningService": "delivery",
@@ -103606,6 +104054,69 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:0a005834f4df:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:1f70e72f69a6:1",
+      "key": "condition:signal.aborted",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 182,
+        "endLine": 183,
+        "fingerprint": "71fd514aa92a6699207cd571b91ae1428e4301ebe08cf779ecc6cadbea1e9950"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:1f70e72f69a6:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:1f70e72f69a6:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:1f70e72f69a6:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -103669,6 +104180,69 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:212c338a2be1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:5ba802030f7f:1",
+      "key": "throw:54d7c9bed434",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 183,
+        "endLine": 183,
+        "fingerprint": "54d7c9bed43475ed642439979aba20bb89980d87a0205d0f6732cb56b088a2dc"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:5ba802030f7f:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:5ba802030f7f:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:5ba802030f7f:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -103803,6 +104377,132 @@
       "unresolved": []
     },
     {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:2",
+      "key": "throw:8c468a57ba68",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 184,
+        "endLine": 184,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:2",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:2",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:a869ffb2f7e0:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/application/artifact-files.ts:c9a7cc6945e7:1",
+      "key": "catch:58267b34bde3",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/application/artifact-files.ts",
+        "line": 181,
+        "endLine": 185,
+        "fingerprint": "cb0e4d48078c7ae9403df4d5ae820b8ea94da987454d365dd7cec904e7792e37"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/application/artifact-files.ts:c9a7cc6945e7:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/application/artifact-files.ts:c9a7cc6945e7:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/application/artifact-files.ts:c9a7cc6945e7:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "failure-state:services/delivery/src/application/artifact-files.ts:e834c8ad3541:1",
       "key": "throw:c72d61f61036",
       "kind": "failure-state",
@@ -103810,8 +104510,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/application/artifact-files.ts",
-        "line": 170,
-        "endLine": 170,
+        "line": 188,
+        "endLine": 188,
         "fingerprint": "c72d61f61036b77cf22afc3edc294e419877ee60a6470e7acc0472086ad11ea9"
       },
       "owningService": "delivery",
@@ -103932,8 +104632,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 74,
-        "endLine": 83,
+        "line": 97,
+        "endLine": 106,
         "fingerprint": "e3dd176fb181c830a34c4e8074e6f9ee2c7e2b568cdc0f2ed47a3ea52248656f"
       },
       "owningService": "delivery",
@@ -103989,8 +104689,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 81,
-        "endLine": 81,
+        "line": 104,
+        "endLine": 104,
         "fingerprint": "e28a74ec910e078cc670b4c2b1d7cee446232ef9cf9ff21fb5d877c13b87b2d6"
       },
       "owningService": "delivery",
@@ -104046,8 +104746,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 82,
-        "endLine": 82,
+        "line": 105,
+        "endLine": 105,
         "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
       },
       "owningService": "delivery",
@@ -104103,8 +104803,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 72,
-        "endLine": 72,
+        "line": 77,
+        "endLine": 77,
         "fingerprint": "f945fce96b7e64791ce70ac20999e1ca2fbef6198f4e04578b0a4e5174bbe0fb"
       },
       "owningService": "delivery",
@@ -109503,6 +110203,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -109516,6 +110218,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -113172,7 +113876,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           },
           {
             "path": "services/delivery/src/application/projects.ts",
@@ -113187,8 +113891,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -113203,7 +113907,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -113786,7 +114490,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           },
           {
             "path": "services/delivery/src/application/projects.ts",
@@ -113801,8 +114505,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 133,
-              "endLine": 143,
+              "line": 139,
+              "endLine": 149,
               "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
             },
             "authorization": {
@@ -113817,7 +114521,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:228-271",
-                "services/delivery/src/transport/routes.ts:133-143"
+                "services/delivery/src/transport/routes.ts:139-149"
               ]
             },
             "persistenceEvent": {
@@ -123547,6 +124251,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -123560,6 +124266,8 @@
           "T:tests/admin/admin.test.ts:592366810442:1",
           "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -134227,6 +134935,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -134246,6 +134955,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -140543,8 +141253,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 30,
-        "endLine": 30,
+        "line": 35,
+        "endLine": 35,
         "fingerprint": "f1ee31c4121e9c24c4286c8fc42ef93b00b7b9166c96b8d37f512b50b8bb8170"
       },
       "owningService": "delivery",
@@ -140557,7 +141267,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:30-30"
+          "services/delivery/src/transport/routes.ts:35-35"
         ]
       },
       "persistenceEvent": {
@@ -147131,7 +147841,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -147362,8 +148072,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 26,
-              "endLine": 33,
+              "line": 31,
+              "endLine": 38,
               "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
@@ -147373,14 +148083,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:26-33"
+                "services/delivery/src/transport/routes.ts:31-38"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["projects"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+              "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
             }
           },
           {
@@ -148395,7 +149105,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [],
@@ -148406,8 +149116,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 26,
-              "endLine": 33,
+              "line": 31,
+              "endLine": 38,
               "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
@@ -148417,14 +149127,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:26-33"
+                "services/delivery/src/transport/routes.ts:31-38"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["projects"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+              "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
             }
           },
           {
@@ -148432,8 +149142,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 34,
-              "endLine": 38,
+              "line": 39,
+              "endLine": 43,
               "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
             },
             "authorization": {
@@ -148445,7 +149155,7 @@
                 "packages/service-kit/src/auth.ts:149-161",
                 "packages/service-kit/src/auth.ts:162-168",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             },
             "persistenceEvent": {
@@ -148454,7 +149164,7 @@
               "events": [],
               "evidence": [
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/transport/routes.ts:39-43"
               ]
             }
           },
@@ -148463,8 +149173,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 55,
-              "endLine": 59,
+              "line": 60,
+              "endLine": 64,
               "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
             },
             "authorization": {
@@ -148479,7 +149189,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:23-55",
-                "services/delivery/src/transport/routes.ts:55-59"
+                "services/delivery/src/transport/routes.ts:60-64"
               ]
             },
             "persistenceEvent": {
@@ -148498,8 +149208,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 60,
-              "endLine": 70,
+              "line": 65,
+              "endLine": 75,
               "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
@@ -148514,7 +149224,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:60-70"
+                "services/delivery/src/transport/routes.ts:65-75"
               ]
             },
             "persistenceEvent": {
@@ -148533,8 +149243,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 71,
-              "endLine": 75,
+              "line": 76,
+              "endLine": 80,
               "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
             },
             "authorization": {
@@ -148549,7 +149259,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:132-171",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:71-75"
+                "services/delivery/src/transport/routes.ts:76-80"
               ]
             },
             "persistenceEvent": {
@@ -148568,8 +149278,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 122,
-              "endLine": 132,
+              "line": 128,
+              "endLine": 138,
               "fingerprint": "f61a6b8f502cf472ac92e87879098ad25724bd73a2806f50fe828d77d36a794e"
             },
             "authorization": {
@@ -148584,7 +149294,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:172-227",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:122-132"
+                "services/delivery/src/transport/routes.ts:128-138"
               ]
             },
             "persistenceEvent": {
@@ -148603,8 +149313,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 144,
-              "endLine": 148,
+              "line": 150,
+              "endLine": 154,
               "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
@@ -148619,7 +149329,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
                 "services/delivery/src/application/projects.ts:272-307",
-                "services/delivery/src/transport/routes.ts:144-148"
+                "services/delivery/src/transport/routes.ts:150-154"
               ]
             },
             "persistenceEvent": {
@@ -148638,8 +149348,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 39,
-              "endLine": 43,
+              "line": 44,
+              "endLine": 48,
               "fingerprint": "04083e7006e93c1271ee804a8d543664c8c957d3d12eb013b133d8c326f56c3d"
             },
             "authorization": {
@@ -148654,7 +149364,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/project-metadata.ts:13-69",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:39-43"
+                "services/delivery/src/transport/routes.ts:44-48"
               ]
             },
             "persistenceEvent": {
@@ -148673,8 +149383,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 44,
-              "endLine": 54,
+              "line": 49,
+              "endLine": 59,
               "fingerprint": "0f518c642d9ddbf1c7ed1595896665059c67cbb5eb677c6d6677cc974c1c5c54"
             },
             "authorization": {
@@ -148689,7 +149399,7 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/project-metadata.ts:13-69",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:44-54"
+                "services/delivery/src/transport/routes.ts:49-59"
               ]
             },
             "persistenceEvent": {
@@ -149445,7 +150155,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -149676,8 +150386,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 26,
-              "endLine": 33,
+              "line": 31,
+              "endLine": 38,
               "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
@@ -149687,14 +150397,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:26-33"
+                "services/delivery/src/transport/routes.ts:31-38"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["projects"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+              "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
             }
           },
           {
@@ -155593,6 +156303,8 @@
         "contract": [],
         "integration": [
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -155612,6 +156324,8 @@
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
+          "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+          "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/hosted-delivery-completion.test.ts:c63903dba0ff:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -156727,7 +157441,7 @@
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
-            "sha256": "d89640d303846bd73ce133c700ad94125fe2e943de07bc1e8ceb93525084652e"
+            "sha256": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2"
           }
         ],
         "originalEndpoints": [],
@@ -156738,8 +157452,8 @@
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 26,
-              "endLine": 33,
+              "line": 31,
+              "endLine": 38,
               "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
@@ -156749,14 +157463,14 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:26-33"
+                "services/delivery/src/transport/routes.ts:31-38"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["projects"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:26-33"]
+              "evidence": ["services/delivery/src/transport/routes.ts:31-38"]
             }
           }
         ],
@@ -174646,6 +175360,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174665,6 +175380,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174733,6 +175449,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174752,6 +175469,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174820,6 +175538,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174839,6 +175558,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174907,6 +175627,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174926,6 +175647,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -174994,6 +175716,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -175013,6 +175736,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -175081,6 +175805,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -175100,6 +175825,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -175168,6 +175894,7 @@
         "contract": [],
         "integration": [
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -175187,6 +175914,7 @@
           "T:tests/admin/discount-event.test.ts:7abba161c65c:1",
           "T:tests/admin/discount-event.test.ts:b5db2ebcd2aa:1",
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
+          "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
           "T:tests/backend/lifecycle.test.ts:e1e8b15aa499:1",
@@ -176740,8 +177468,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 28,
-        "endLine": 31,
+        "line": 33,
+        "endLine": 36,
         "fingerprint": "2f419d0d8cdb43450d80da3b9a15d642db4ea69b85abecf206bb24603b4be1cb"
       },
       "owningService": "delivery",
@@ -176754,14 +177482,14 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:28-31"
+          "services/delivery/src/transport/routes.ts:33-36"
         ]
       },
       "persistenceEvent": {
         "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
         "tables": ["projects"],
         "events": [],
-        "evidence": ["services/delivery/src/transport/routes.ts:28-31"]
+        "evidence": ["services/delivery/src/transport/routes.ts:33-36"]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
       "targetSprint": "S05",
@@ -176803,8 +177531,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 30,
-        "endLine": 30,
+        "line": 35,
+        "endLine": 35,
         "fingerprint": "d2c0e53aae51cd257b92163bbf500ff2dfd290216f91fbc773d4b10113a22d7c"
       },
       "owningService": "delivery",
@@ -176817,7 +177545,7 @@
         "evidence": [
           "packages/service-kit/src/auth.ts:139-140",
           "packages/service-kit/src/pagination.ts:32-44",
-          "services/delivery/src/transport/routes.ts:30-30"
+          "services/delivery/src/transport/routes.ts:35-35"
         ]
       },
       "persistenceEvent": {
@@ -179002,6 +179730,14 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
+      "path": "tests/backend/delivery-artifact.test.ts",
+      "line": 268,
+      "title": "private object GET executes after the tenant transaction is released",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
       "path": "tests/backend/discount-fulfillment.test.ts",
       "line": 49,
@@ -179110,6 +179846,30 @@
       "path": "tests/backend/gateway-input-errors.test.ts",
       "line": 22,
       "title": "gateway preserves client status for ${sample.name}",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
+      "path": "tests/backend/gateway-private-file.test.ts",
+      "line": 50,
+      "title": "gateway rejects altered private PDF content and binary responses on unrelated paths",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+      "path": "tests/backend/gateway-private-file.test.ts",
+      "line": 18,
+      "title": "gateway forwards only the authenticated private PDF endpoint with bytes and integrity metadata",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
+      "path": "tests/backend/gateway-private-file.test.ts",
+      "line": 79,
+      "title": "gateway body limit is raised only for the exact bounded private-file upload route",
       "scope": "integration",
       "environment": "node"
     },
@@ -182779,20 +183539,20 @@
     }
   ],
   "totals": {
-    "features": 2252,
-    "sourceFiles": 656,
-    "runtimeRegistrations": 470,
-    "testCatalogEntries": 625,
+    "features": 2261,
+    "sourceFiles": 657,
+    "runtimeRegistrations": 471,
+    "testCatalogEntries": 629,
     "unmappedWorkflows": 239,
-    "unresolvedFeatures": 1275,
+    "unresolvedFeatures": 1276,
     "kind:account-lifecycle": 76,
     "kind:action": 143,
     "kind:api-call": 239,
-    "kind:api-route": 211,
+    "kind:api-route": 212,
     "kind:background-job": 27,
     "kind:configuration": 51,
-    "kind:export": 31,
-    "kind:failure-state": 563,
+    "kind:export": 32,
+    "kind:failure-state": 570,
     "kind:form": 101,
     "kind:handler": 256,
     "kind:native-adapter": 28,

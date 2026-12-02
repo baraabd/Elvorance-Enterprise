@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "0563f7b987a52be40d0877ccecd16ef9dc370d34d7fa9179389c98401449da0e",
+  "sourceDigest": "d32f917454b26fdb8a43062cfc1eb69bc61c57732dfc740c888c59554dbb53ae",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
   "sourceBoundDecisions": 301,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1275,
+    "unresolvedRecords": 1276,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1275,
+    "recordsWithOnlyTestMappingDebt": 1276,
     "workflowsWithoutTestCandidates": 239
   },
-  "categoryCounts": { "test-mapping": 1275 },
+  "categoryCounts": { "test-mapping": 1276 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -370,6 +370,7 @@
       "export:packages/app-runtime/src/index.ts:475746a72ec6:1",
       "export:packages/app-runtime/src/index.ts:68ff63fb82e0:1",
       "export:packages/app-runtime/src/index.ts:68ff63fb82e0:2",
+      "export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
       "export:services/sales/src/application/discounts.ts:44863b03e990:1",
       "failure-state:apps/admin-web/src/app.ts:0f7074363991:1",
       "failure-state:apps/admin-web/src/app.ts:81c277226197:1",
@@ -9807,9 +9808,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -9844,9 +9845,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -9881,9 +9882,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -9918,9 +9919,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -9955,9 +9956,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -9992,9 +9993,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10029,9 +10030,9 @@
       "featureId": "api-route:api-gateway:backend:DELETE /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10066,9 +10067,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10103,9 +10104,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10140,9 +10141,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10177,9 +10178,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10214,9 +10215,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10251,9 +10252,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10288,9 +10289,9 @@
       "featureId": "api-route:api-gateway:backend:GET /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10325,9 +10326,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10362,9 +10363,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10399,9 +10400,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10436,9 +10437,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10473,9 +10474,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10510,9 +10511,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10547,9 +10548,9 @@
       "featureId": "api-route:api-gateway:backend:HEAD /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10584,9 +10585,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10621,9 +10622,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10658,9 +10659,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10695,9 +10696,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10732,9 +10733,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10769,9 +10770,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10806,9 +10807,9 @@
       "featureId": "api-route:api-gateway:backend:PATCH /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10843,9 +10844,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10880,9 +10881,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10917,9 +10918,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10954,9 +10955,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -10991,9 +10992,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11028,9 +11029,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11065,9 +11066,9 @@
       "featureId": "api-route:api-gateway:backend:POST /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11102,9 +11103,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/billing/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11139,9 +11140,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/communications/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11176,9 +11177,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/crm/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11213,9 +11214,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/delivery/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11250,9 +11251,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/identity/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11287,9 +11288,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/sales/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -11324,9 +11325,9 @@
       "featureId": "api-route:api-gateway:backend:PUT /v1/tracking/*",
       "source": {
         "path": "services/api-gateway/src/transport/routes.ts",
-        "line": 11,
-        "endLine": 40,
-        "fingerprint": "b605dfdde03ee7b42501eda91cbe77fccf1b0cf32aaef7d9c47ac339485f6ac1"
+        "line": 50,
+        "endLine": 54,
+        "fingerprint": "3da4605c7d9c136834c8e5f382e08868d653bdce791f1b3b6d029e76b7c4fdef"
       },
       "owningService": "api-gateway",
       "targetService": "api-gateway",
@@ -14422,6 +14423,43 @@
         },
         {
           "id": "PLANNED:e2e:export:packages/app-runtime/src/index.ts:68ff63fb82e0:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+      "source": {
+        "path": "services/delivery/src/transport/routes.ts",
+        "line": 109,
+        "endLine": 114,
+        "fingerprint": "280bddf42bad4c8a67d56d996449d47b33a350dcce00c13c0aa9387700af15d9"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "mode": "backend",
+      "targetSprint": "S05",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:export:services/delivery/src/transport/routes.ts:eb07add47b66:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -36188,8 +36226,8 @@
       "featureId": "permission:services/delivery/src/transport/routes.ts:f515fa2137b0:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 30,
-        "endLine": 30,
+        "line": 35,
+        "endLine": 35,
         "fingerprint": "f1ee31c4121e9c24c4286c8fc42ef93b00b7b9166c96b8d37f512b50b8bb8170"
       },
       "owningService": "delivery",
@@ -47843,8 +47881,8 @@
       "featureId": "search-filter:services/delivery/src/transport/routes.ts:b218eb8cd8d0:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 28,
-        "endLine": 31,
+        "line": 33,
+        "endLine": 36,
         "fingerprint": "2f419d0d8cdb43450d80da3b9a15d642db4ea69b85abecf206bb24603b4be1cb"
       },
       "owningService": "delivery",
@@ -47880,8 +47918,8 @@
       "featureId": "search-filter:services/delivery/src/transport/routes.ts:e07e155fcd80:1",
       "source": {
         "path": "services/delivery/src/transport/routes.ts",
-        "line": 30,
-        "endLine": 30,
+        "line": 35,
+        "endLine": 35,
         "fingerprint": "d2c0e53aae51cd257b92163bbf500ff2dfd290216f91fbc773d4b10113a22d7c"
       },
       "owningService": "delivery",
