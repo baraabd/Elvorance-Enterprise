@@ -1,0 +1,139 @@
+name: Verify PR stack CI reliability repair
+on:
+  push:
+    branches: ['repair/pr-stack-20261202']
+    paths: ['.github/workflows/pr-stack-ci-reliability.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ea8e4f3bbbeafad5f989135c3c6130312f970575
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Apply the reviewed bounded repair
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path.cwd()
+          for name in ['rep-native-verification.yml', 'acceptance-verification.yml']:
+              p=root/'.github/workflows'/name
+              s=p.read_text(); assert s.count('runs-on: macos-26\n') == 1
+              s=s.replace('    runs-on: macos-26\n', '    # Standard x64 pool: preserve Xcode/iOS 26+ tests during ARM runner shortages.\n    runs-on: macos-26-intel\n')
+              p.write_text(s)
+          p=root/'.github/workflows/enterprise-ux.yml';s=p.read_text()
+          s=s.replace("      PYTHONDONTWRITEBYTECODE: '1'\n", "      PYTHONDONTWRITEBYTECODE: '1'\n      DEMO_CAPTURE_WIDTHS: '320,390,768,1440'\n")
+          s=s.replace('--output "$E/baseline/screens" --axe "$AXE" --screenshots', '--output "$E/baseline/screens" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots')
+          s=s.replace('--output "$E/after/screens" --axe "$AXE" --screenshots --strict', '--output "$E/after/screens" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots --strict')
+          s=s.replace('          python -m unittest discover', '          AXE=tests/ux/tooling/node_modules/axe-core/axe.min.js\n          python -m unittest discover')
+          s=s.replace('          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/repeat" --widths 390,768,1440 --screenshots', '          # Repeat the same viewport order and accessibility pass, not a different capture pipeline.\n          python tests/ux/browser_audit.py --chromium "$CHROMIUM" --output "$E/after/repeat" --widths "$DEMO_CAPTURE_WIDTHS" --axe "$AXE" --screenshots --strict')
+          p.write_text(s)
+          p=root/'tests/ux/test_capture_workflow.py'
+          p.write_text('''"""Keep candidate-repeat evidence on the same rendering path as the first capture."""
+          from pathlib import Path
+          import shlex
+          import unittest
+
+          ROOT = Path(__file__).resolve().parents[2]
+
+
+          def validate_capture_commands(source):
+              commands = [
+                  shlex.split(line.strip())
+                  for line in source.splitlines()
+                  if line.strip().startswith('python tests/ux/browser_audit.py ')
+              ]
+              if len(commands) != 3:
+                  raise ValueError('Expected baseline, candidate and independent repeat captures.')
+              for index, command in enumerate(commands):
+                  for flag, value in [('--chromium', '$CHROMIUM'),
+                                      ('--widths', '$DEMO_CAPTURE_WIDTHS'),
+                                      ('--axe', '$AXE')]:
+                      if flag not in command or command[command.index(flag) + 1] != value:
+                          raise ValueError('All captures must use the same browser, viewport order and axe pass.')
+                  if '--screenshots' not in command or (index > 0 and '--strict' not in command):
+                      raise ValueError('Candidate and repeat must retain screenshots and strict checks.')
+              if "DEMO_CAPTURE_WIDTHS: '320,390,768,1440'" not in source:
+                  raise ValueError('All original viewports, including the 320px pass, are required.')
+
+
+          class CaptureWorkflowTests(unittest.TestCase):
+              @classmethod
+              def setUpClass(cls):
+                  cls.source = (ROOT / '.github/workflows/enterprise-ux.yml').read_text()
+
+              def test_baseline_candidate_and_repeat_use_equivalent_capture_conditions(self):
+                  validate_capture_commands(self.source)
+
+              def test_repeat_without_accessibility_pass_is_rejected(self):
+                  before, repeat = self.source.split('--output "$E/after/repeat"', 1)
+                  changed = before + '--output "$E/after/repeat"' + repeat.replace(' --axe "$AXE"', '', 1)
+                  with self.assertRaises(ValueError):
+                      validate_capture_commands(changed)
+
+              def test_repeat_with_different_viewport_history_is_rejected(self):
+                  before, repeat = self.source.split('--output "$E/after/repeat"', 1)
+                  changed = before + '--output "$E/after/repeat"' + repeat.replace('"$DEMO_CAPTURE_WIDTHS"', '390,768,1440', 1)
+                  with self.assertRaises(ValueError):
+                      validate_capture_commands(changed)
+
+              def test_repeat_cannot_drop_strict_checks(self):
+                  before, repeat = self.source.split('--output "$E/after/repeat"', 1)
+                  changed = before + '--output "$E/after/repeat"' + repeat.replace(' --strict', '', 1)
+                  with self.assertRaises(ValueError):
+                      validate_capture_commands(changed)
+          ''')
+          PY
+          node_modules/.bin/prettier --write .github/workflows/enterprise-ux.yml .github/workflows/rep-native-verification.yml .github/workflows/acceptance-verification.yml
+          node tooling/production/inventory.mts --write
+          node tooling/qa/sprint09-matrix.mts --write
+      - name: Verify unchanged gates and exact reviewed tree
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests/ux -p test_capture_workflow.py -v
+          npm run verify
+          npm run check:format
+          git restore tests/design-parity/artifacts/latest-results.json
+          git add -A
+          git diff --cached --check
+          test "$(git write-tree)" = '6abb58c6b10c19be0e3e8a6e6d0b525638243bff'
+          test -z "$(git diff --cached --name-only -- docs/production/quality-baseline.json docs/production/debt-baseline.json tests/ux/visual_compare.py .github/workflows/full-ci.yml .github/workflows/rep-native-release.yml)"
+          git config user.name 'Elvorance Integration'
+          git config user.email 'integration@localhost.invalid'
+          git commit -m 'fix(ci): align repeated visual capture and retain native gates on available macOS pool'
+      - name: Publish new candidate branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, subprocess
+          from pathlib import Path
+          assert os.environ['GITHUB_REF'] == 'refs/heads/repair/pr-stack-20261202'
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          env=os.environ.copy();token=env.pop('GH_TOKEN')
+          env['GIT_CONFIG_COUNT']='1';env['GIT_CONFIG_KEY_0']='http.https://github.com/.extraheader'
+          env['GIT_CONFIG_VALUE_0']='AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+token).encode()).decode()
+          subprocess.run(['git','push','origin',sha+':refs/heads/repair/verified-ci-reliability-20261202'],env=env,check=True)
+          result={'sha':sha,'tree':'6abb58c6b10c19be0e3e8a6e6d0b525638243bff','parent':'ea8e4f3bbbeafad5f989135c3c6130312f970575'}
+          (Path(os.environ['RUNNER_TEMP'])/'ci-reliability.json').write_text(json.dumps(result,indent=2)+'\n')
+          print(json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: verified-ci-reliability-${{ github.run_id }}
+          path: ${{ runner.temp }}/ci-reliability.json
+          if-no-files-found: error
+          retention-days: 30
