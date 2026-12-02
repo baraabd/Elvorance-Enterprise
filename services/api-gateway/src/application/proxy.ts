@@ -82,7 +82,9 @@ export async function forward(
       502,
     );
     assert(
-      disposition.length < 400 &&
+      // UTF-8 percent-encoding expands permitted long Arabic filenames.
+      // Keep a finite header cap while covering Delivery's 120-character limit.
+      disposition.length < 1536 &&
         disposition.startsWith('attachment; filename="') &&
         !/[\r\n]/.test(disposition),
       'UPSTREAM_RESPONSE',

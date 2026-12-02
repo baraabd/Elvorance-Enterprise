@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "d32f917454b26fdb8a43062cfc1eb69bc61c57732dfc740c888c59554dbb53ae",
+  "sourceDigest": "ecaf14b3114ca8047c951428a10cac958b39816f47cac62bd79c864df5d59f96",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -1469,7 +1469,7 @@
     },
     {
       "path": "services/api-gateway/src/application/proxy.ts",
-      "sha256": "527a178ac294b6b2ea4dd65d7cdfcfcaa1f9359efee69858c6f78770d7059a62"
+      "sha256": "f7728d42ed083285a10b205e0892df6d4b8791ce573db018a4dce5a002f274ca"
     },
     {
       "path": "services/api-gateway/src/application/readiness.ts",
@@ -1945,7 +1945,7 @@
     },
     {
       "path": "tests/backend/gateway-private-file.test.ts",
-      "sha256": "5b4dab52c53a4d6d98731ae16326fd618b6145773eaeda061f9890b0503d3fbc"
+      "sha256": "898eedbf0cf4166d08bafaf124781841e2de6b4af1c3520bf0345ef98fe09c55"
     },
     {
       "path": "tests/backend/gateway-readiness.test.ts",
@@ -9546,6 +9546,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -9565,6 +9566,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -46506,6 +46508,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -46525,6 +46528,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -46599,6 +46603,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -46618,6 +46623,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47149,6 +47155,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47168,6 +47175,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47242,6 +47250,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47261,6 +47270,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47792,6 +47802,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -47811,6 +47822,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -102772,6 +102784,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -102791,6 +102804,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -102863,6 +102877,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -102882,6 +102897,7 @@
           "T:tests/backend/gateway-input-errors.test.ts:9e42e458ca2f:1",
           "T:tests/backend/gateway-private-file.test.ts:1ff9d7d89178:1",
           "T:tests/backend/gateway-private-file.test.ts:7cd71e48e08b:1",
+          "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
           "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
           "T:tests/backend/gateway-readiness.test.ts:0f2751cf0d36:1",
           "T:tests/backend/gateway-readiness.test.ts:d0fb770bdc79:1",
@@ -102923,8 +102939,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 106,
-        "endLine": 106,
+        "line": 108,
+        "endLine": 108,
         "fingerprint": "70882af5d958e3d66a28c3360e12b82e14095740e9f30375e91719c0de569fce"
       },
       "owningService": "api-gateway",
@@ -102986,8 +103002,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 140,
-        "endLine": 142,
+        "line": 142,
+        "endLine": 144,
         "fingerprint": "356b57a386016c37da05c23bb03711324fe66d036d2e2cbfd5adf3f70527237d"
       },
       "owningService": "api-gateway",
@@ -103049,8 +103065,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 141,
-        "endLine": 141,
+        "line": 143,
+        "endLine": 143,
         "fingerprint": "d66df9541530c5f5cf8420dd06d9fd29de1c0f4a524a8cd94dee7a7c6449ff78"
       },
       "owningService": "api-gateway",
@@ -103175,8 +103191,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 105,
-        "endLine": 105,
+        "line": 107,
+        "endLine": 107,
         "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
       },
       "owningService": "api-gateway",
@@ -103301,8 +103317,8 @@
       "mode": "backend",
       "source": {
         "path": "services/api-gateway/src/application/proxy.ts",
-        "line": 104,
-        "endLine": 107,
+        "line": 106,
+        "endLine": 109,
         "fingerprint": "4c6af6175f08dfa0be1e1b86ce2ba3c8c332e011e3bb88531d9c5d9eced11ac7"
       },
       "owningService": "api-gateway",
@@ -179866,6 +179882,14 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/gateway-private-file.test.ts:a8c972b82f08:1",
+      "path": "tests/backend/gateway-private-file.test.ts",
+      "line": 124,
+      "title": "gateway accepts a bounded, percent-encoded long Arabic PDF filename",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/gateway-private-file.test.ts:e07ea8b5c821:1",
       "path": "tests/backend/gateway-private-file.test.ts",
       "line": 79,
@@ -183542,7 +183566,7 @@
     "features": 2261,
     "sourceFiles": 657,
     "runtimeRegistrations": 471,
-    "testCatalogEntries": 629,
+    "testCatalogEntries": 630,
     "unmappedWorkflows": 239,
     "unresolvedFeatures": 1276,
     "kind:account-lifecycle": 76,

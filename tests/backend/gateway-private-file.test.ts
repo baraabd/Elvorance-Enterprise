@@ -120,3 +120,33 @@ test('gateway body limit is raised only for the exact bounded private-file uploa
   });
   assert.equal(oversized.statusCode, 413);
 });
+
+test('gateway accepts a bounded, percent-encoded long Arabic PDF filename', async (t) => {
+  const arabicFilename = 'م'.repeat(100) + '.pdf';
+  const fallback = '_'.repeat(100) + '.pdf';
+  const encodedDisposition = `attachment; filename="${fallback}"; filename*=UTF-8''${encodeURIComponent(arabicFilename)}`;
+  assert.ok(encodedDisposition.length > 400, 'Legacy gateway bound must be exercised');
+  assert.ok(encodedDisposition.length < 1536);
+  const app = createApp({
+    auth,
+    upstreams,
+    fetcher: async () =>
+      new Response(pdf, {
+        headers: {
+          'content-type': 'application/pdf',
+          'content-length': String(pdf.length),
+          'x-content-sha256': digest,
+          'content-disposition': encodedDisposition,
+        },
+      }),
+  });
+  t.after(() => app.close());
+  const result = await app.inject({
+    method: 'GET',
+    url: suffix,
+    headers: { authorization: 'Bearer client' },
+  });
+  assert.equal(result.statusCode, 200, result.body);
+  assert.deepEqual(result.rawPayload, pdf);
+  assert.equal(result.headers['content-disposition'], encodedDisposition);
+});
