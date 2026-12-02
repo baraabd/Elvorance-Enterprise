@@ -6,6 +6,7 @@ import {
   errorText,
   object,
   paths,
+  row,
   segment,
   type Resource,
   type Row,
@@ -288,6 +289,17 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
     }
     const editor = fields(doc, definitions, start);
     form.append(editor.root);
+    const pdfInput = operation.path.endsWith('/file') ? el(doc, 'input') : null;
+    if (pdfInput) {
+      pdfInput.type = 'file';
+      pdfInput.accept = 'application/pdf,.pdf';
+      pdfInput.name = '_pdf';
+      pdfInput.required = true;
+      const label = el(doc, 'label', 'اختر ملف PDF للتسليم (حتى 512 KiB)');
+      label.append(pdfInput);
+      form.append(label);
+    }
+
     const confirm = el(doc, 'label', 'أؤكد مراجعة البيانات وتنفيذ العملية على الخادم.');
     const check = el(doc, 'input');
     check.type = 'checkbox';
@@ -332,8 +344,30 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
         control.disabled = true;
       });
       status.textContent = 'جارٍ حفظ البيانات…';
-      void api
-        .mutate(operation.method, operation.path, body)
+      void (async () => {
+        if (pdfInput) {
+          const file = pdfInput.files?.item(0);
+          if (
+            !file ||
+            file.size < 16 ||
+            file.size > 512 * 1024 ||
+            file.type !== 'application/pdf' ||
+            !file.name.toLowerCase().endsWith('.pdf')
+          )
+            throw new Error('يجب اختيار PDF صالح لا يتجاوز 512 KiB.');
+          const bytes = new Uint8Array(await file.arrayBuffer());
+          let binary = '';
+          for (let offset = 0; offset < bytes.length; offset += 8192)
+            binary += String.fromCharCode(...bytes.subarray(offset, offset + 8192));
+          body = {
+            ...body,
+            filename: file.name,
+            contentType: 'application/pdf',
+            base64: win.btoa(binary),
+          };
+        }
+        return api.mutate(operation.method, operation.path, body);
+      })()
         .then(async () => {
           if (!active()) return;
           saving = false;
@@ -797,7 +831,44 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
               }),
           ),
         );
-      content.append(el(doc, 'p', 'تعديل الملف وإعدادات الأمان غير متاحين في العقد الحالي.'));
+      if (data.tenant != null) {
+        const current = row(data.tenant);
+        content.append(
+          button(
+            doc,
+            'تعديل ملف المؤسسة',
+            () =>
+              void showForm(
+                {
+                  id: 'tenant-edit',
+                  label: 'تعديل ملف المؤسسة',
+                  method: 'PATCH',
+                  path: '/v1/identity/tenant',
+                  versioned: true,
+                  fields: [
+                    { key: 'name', label: 'اسم المؤسسة', min: 2, max: 150, required: true },
+                    {
+                      key: 'locale',
+                      label: 'اللغة',
+                      type: 'select',
+                      choices: ['ar', 'en'],
+                      required: true,
+                    },
+                    { key: 'currency', label: 'العملة', min: 3, max: 3, required: true },
+                  ],
+                },
+                current,
+              ),
+          ),
+        );
+      }
+      content.append(
+        el(
+          doc,
+          'p',
+          'حسابات الدخول والأدوار وإعدادات الأمان الفعلية تُدار لدى موفر الهوية ولا يغيّرها تعديل هذا الملف.',
+        ),
+      );
       return;
     }
     content.replaceChildren(el(doc, 'h2', screenTitles[screen]));

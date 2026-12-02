@@ -1,6 +1,6 @@
 import type { FastifyInstance } from 'fastify';
 import { command, pageOptions, requireRole, type Repository } from '@elvorance/service-kit';
-import { createMembership, createTenant } from '../application/identity.ts';
+import { createMembership, createTenant, updateTenant } from '../application/identity.ts';
 import type { Membership, TenantProfile } from '../domain/model.ts';
 import { ownProfile, updateOwnProfile } from '../application/profile.ts';
 export function registerRoutes(app: FastifyInstance, repository: Repository): void {
@@ -32,6 +32,11 @@ export function registerRoutes(app: FastifyInstance, repository: Repository): vo
   app.post('/v1/tenant', async (request) =>
     command(request, repository, 'identity.createTenant', (tx) =>
       createTenant(tx, request.principal, request.body),
+    ),
+  );
+  app.patch('/v1/tenant', async (request) =>
+    command(request, repository, 'identity.updateTenant', (tx) =>
+      updateTenant(tx, request.principal, request.body),
     ),
   );
   app.get('/v1/memberships', async (request) => {

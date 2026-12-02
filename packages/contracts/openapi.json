@@ -174,6 +174,116 @@
             }
           }
         }
+      },
+      "patch": {
+        "tags": ["identity"],
+        "x-roles": ["admin"],
+        "responses": {
+          "200": {
+            "description": "Successful operation. Resource responses include current version.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input or missing explicit consent",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, expired or invalid access token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role cannot perform the action",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource absent or outside the caller scope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Version, idempotency, ownership, state, expiry or balance conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Required upstream unavailable; command may be retried with the same key"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "operationId": "identity_patch_tenant",
+        "summary": "Update tenant display profile with optimistic versioning",
+        "description": "Only an admin may update the existing tenant display name, locale or currency. No OIDC roles, accounts, credentials or security settings change. Requires an Idempotency-Key and an expectedVersion; stale updates return HTTP 409.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["expectedVersion"],
+                "properties": {
+                  "expectedVersion": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 2,
+                    "maxLength": 150
+                  },
+                  "locale": {
+                    "type": "string",
+                    "minLength": 2,
+                    "maxLength": 10
+                  },
+                  "currency": {
+                    "type": "string",
+                    "minLength": 3,
+                    "maxLength": 3
+                  }
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/v1/identity/memberships": {
@@ -2314,6 +2424,74 @@
           "content": {
             "application/json": { "schema": { "$ref": "#/components/schemas/DeliverableInput" } }
           }
+        }
+      }
+    },
+    "/v1/delivery/projects/{id}/deliverables/{deliverableId}/file": {
+      "get": {
+        "operationId": "delivery_get_deliverable_file",
+        "tags": ["delivery"],
+        "summary": "Download an authorized private PDF file; no presigned object URL is exposed",
+        "x-roles": ["admin", "delivery", "rep", "client"],
+        "responses": {
+          "200": {
+            "description": "PDF bytes with Content-Disposition attachment and X-Content-Sha256",
+            "content": { "application/pdf": { "schema": { "type": "string", "format": "binary" } } }
+          },
+          "401": { "description": "Unauthenticated" },
+          "403": { "description": "Forbidden role" },
+          "404": { "description": "No owned project or current revision file" },
+          "502": { "description": "Stored bytes failed integrity verification" },
+          "503": { "description": "Private object storage is not configured" }
+        }
+      },
+      "post": {
+        "operationId": "delivery_post_deliverable_file",
+        "tags": ["delivery"],
+        "summary": "Persist a private bounded PDF with optimistic concurrency and idempotency",
+        "x-roles": ["admin", "delivery"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["expectedVersion", "revision", "filename", "contentType", "base64"],
+                "properties": {
+                  "expectedVersion": { "type": "integer", "minimum": 1 },
+                  "revision": { "type": "integer", "minimum": 1 },
+                  "filename": { "type": "string", "maxLength": 120 },
+                  "contentType": { "const": "application/pdf" },
+                  "base64": {
+                    "type": "string",
+                    "description": "Canonical base64 PDF, maximum 512 KiB decoded"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Updated project with file metadata and its current version",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          },
+          "400": { "description": "Invalid file or body" },
+          "401": { "description": "Unauthenticated" },
+          "403": { "description": "Role cannot upload" },
+          "404": { "description": "No owned project or deliverable" },
+          "409": { "description": "Stale version or revision, already uploaded" },
+          "413": { "description": "Oversized body" },
+          "503": { "description": "Private object storage is not configured" }
         }
       }
     },
