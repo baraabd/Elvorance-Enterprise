@@ -1,0 +1,59 @@
+name: PR stack conflict diagnostic
+on:
+  push:
+    branches: ['repair/pr-stack-20261202']
+    paths: ['.github/workflows/pr-stack-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Inspect pinned branch merges and retain review source
+        shell: bash
+        run: |
+          set -euo pipefail
+          main=e29242988163f8d4efd2a8d3bc426da72c391765
+          test "$(git rev-parse origin/main)" = "$main"
+          git config user.name 'Elvorance merge diagnostic'
+          git config user.email 'diagnostic@localhost.invalid'
+          mkdir -p "$RUNNER_TEMP/pr-stack-review"
+          git bundle create "$RUNNER_TEMP/pr-stack-review/source.bundle" --all
+          while read -r number sha; do
+            directory="$RUNNER_TEMP/review-$number"
+            git worktree add --detach "$directory" "$sha"
+            (
+              cd "$directory"
+              set +e
+              git merge --no-commit --no-ff "$main" > "$RUNNER_TEMP/pr-stack-review/pr-$number-merge.txt" 2>&1
+              status=$?
+              set -e
+              printf 'PR #%s merge status: %s\n' "$number" "$status"
+              git diff --name-only --diff-filter=U | tee "$RUNNER_TEMP/pr-stack-review/pr-$number-conflicts.txt"
+              git diff --cc > "$RUNNER_TEMP/pr-stack-review/pr-$number-conflicts.diff"
+              git status --short > "$RUNNER_TEMP/pr-stack-review/pr-$number-status.txt"
+              if test "$status" -gt 1; then cat "$RUNNER_TEMP/pr-stack-review/pr-$number-merge.txt"; exit "$status"; fi
+            )
+          done <<'REFS'
+          25 5d5a4807ecb7516a4e4b3b8efa77a08177108adb
+          26 863cce8730fb6330a0db8736f5368092bbdd4f53
+          27 16e73180c9c3d8d5afb599ff273006beb2a16bbe
+          28 5581ea8f1756699c4030b73b33a463f9778d8074
+          29 998f16b40b1f971b264329efdad781d6cada02ff
+          31 f036802f3b7e5eb645183d18583c04980a3ffb6d
+          32 eec71e48c7d264de521b98aa845de568518858a1
+          REFS
+          sha256sum "$RUNNER_TEMP/pr-stack-review/source.bundle"
+      - name: Preserve source and conflict evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pr-stack-review-${{ github.run_id }}
+          path: ${{ runner.temp }}/pr-stack-review/
+          if-no-files-found: error
+          retention-days: 7
