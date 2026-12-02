@@ -89,12 +89,12 @@
     "services/tracking/src/application/sessions.ts": "35bc4c2364ae6892350c02316a66d307a647948939af88d085e329a31e3ee0ca",
     "services/tracking/src/transport/routes.ts": "b521ece511103019bd0c9d2d401d532c8eb0ee119b44e961cb387ae56b977974",
     "packages/ui/src/enterprise-ux.ts": "46b766fe4d3d92ed719d92833d998e12dab2e63ccf3ac32ccdbc422189fc967c",
-    "apps/admin-web/src/server/api.ts": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3",
-    "apps/admin-web/src/server/forms.ts": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f",
-    "apps/admin-web/src/server/operations.ts": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22",
+    "apps/admin-web/src/server/api.ts": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e",
+    "apps/admin-web/src/server/forms.ts": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
+    "apps/admin-web/src/server/operations.ts": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805",
     "apps/admin-web/src/server/quote-editor.ts": "f5049a25f2ff33900a73199bbd579cf8decd4cea2785ef5ba6d2332b1a8d4617",
     "apps/admin-web/src/server/reports.ts": "95d8fb07187da5b70b89cb91460a9019cfe26c9e5b7b1d195c1efc952d8fadf3",
-    "apps/admin-web/src/server/workspace.ts": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+    "apps/admin-web/src/server/workspace.ts": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
     "apps/rep-mobile/src/server/views/schedule-model.ts": "fe7b95b15a6b88a1fd9a4dcfb6fc23814ce7a0865ee14d1d62e637d28084263b",
     "apps/rep-mobile/src/server/views/schedule.ts": "ba17cc9fc85f9dc2b4b5c8c5b577ed1003595e6f025f9e28a73badf20156e4fa",
     "packages/mobile-platform/src/location-permission.ts": "825cfc4a23c9b33d6f50dbb47754c78487b11f9ec29a6be66f6396a6510e6e44",
@@ -111,8 +111,9 @@
     "infra/railway/staging/http.mts": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509",
     "infra/railway/staging/journey.mts": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
     "infra/railway/staging/policy-checks.mts": "0be4b6b16524df68689e3ec73868a3d3a4f5f50c6260837f391e259cfb95e88c",
-    "infra/railway/staging/target.mts": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c",
-    "services/sales/src/transport/service-request-routes.ts": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5"
+    "infra/railway/staging/target.mts": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866",
+    "services/sales/src/transport/service-request-routes.ts": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5",
+    "apps/admin-web/src/server/export.ts": "c8b962d8912c6b1aff95fef86040ecb8751b36298781856f425a68fa8d2d5eb5"
   },
   "bindings": [
     {
@@ -4422,7 +4423,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/forms.ts:1f7e625eadae:1",
       "sourceFingerprint": "dd50e771481d3bc35d8060ccc435d69679390e8966aed9f35aba874c28c15230",
-      "sourceFileSha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f",
+      "sourceFileSha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
       "category": "local-form-state",
       "rationale": "The repeating-field add/remove callback edits only the unsaved form input model; persistence occurs solely after the separate confirmed submit operation. The generic button listener forwards its supplied callback, with no independent HTTP operation or locally fabricated successful save.",
       "resolves": [
@@ -4441,7 +4442,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/forms.ts:1f7e625eadae:2",
       "sourceFingerprint": "6a6a5e5fe4643390c0a16d06dc56932453382feef00ba0d759686e1f1c6c89b6",
-      "sourceFileSha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f",
+      "sourceFileSha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
       "category": "local-form-state",
       "rationale": "The repeating-field add/remove callback edits only the unsaved form input model; persistence occurs solely after the separate confirmed submit operation. The generic button listener forwards its supplied callback, with no independent HTTP operation or locally fabricated successful save.",
       "resolves": [
@@ -4460,7 +4461,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/forms.ts:f9db78ae399e:1",
       "sourceFingerprint": "12e57f80abcbc8598e90fcf10bcb4b05ce57a5b4b4116a2c8fb3b31bf76e3f6a",
-      "sourceFileSha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f",
+      "sourceFileSha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
       "category": "callback-adapter",
       "rationale": "The shared semantic button helper forwards the provided click callback. It has no HTTP policy of its own: navigation, form-local edits and confirmed server writes remain separate callers in workspace and operation registries, not accepted business workflows merely because the button renders.",
       "resolves": [
@@ -4479,7 +4480,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:0079eab32216:1",
       "sourceFingerprint": "bcf859db81970264a695648be039aeb9899c230bb907642665d1281fe6bb5c0a",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "resource-lifecycle",
       "rationale": "This lifetime/unload listener aborts stale HTTP work, removes handlers, clears session-scoped UI data, or asks before leaving an outstanding save. It makes no independent remote write. Shared authenticated-host teardown remains authoritative; reload durability and token revocation are not inferred from this callback.",
       "resolves": [
@@ -4497,7 +4498,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:1",
       "sourceFingerprint": "813ce1461478eb4f660e6ac0914cd5e7a4d46172c1fe08e77ad37b2819496bda",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "callback-adapter",
       "rationale": "The retry error button forwards the explicit retry callback supplied by the failed identity/read operation. The API layer never switches to demo data, and mutation retry is a separate confirmed form path with the retained idempotency intent key.",
       "resolves": [
@@ -4514,7 +4515,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:a176bf413c75:1",
       "sourceFingerprint": "8caef01bd5cbe879d8826cad3c3060e7426f2145af716a644628091d2ebe2bd2",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "presentation",
       "rationale": "The skip link cancels hash navigation and moves keyboard focus to the existing main landmark. It performs no data read, mutation, search, export or account operation; all page business flows remain separately inventoried.",
       "resolves": [
@@ -4528,7 +4529,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:b452f19a2962:1",
       "sourceFingerprint": "ca09e6a452ffe5751247ab2dc5682c1b80ce0eb97653f62649187e2dc9b02072",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "navigation-delegate",
       "rationale": "Hash navigation dispatches only through the explicit adminRouteTargets registry, aborting obsolete reads and retaining a generation guard. All reachable destinations, including the legacy memberships alias, are separately registered below. Navigation is not proof of persisted business acceptance.",
       "resolves": [
@@ -4554,6 +4555,7 @@
         "route:admin:server:representatives",
         "route:admin:server:roles",
         "route:admin:server:routes",
+        "route:admin:server:service-requests",
         "route:admin:server:settings",
         "route:admin:server:tasks",
         "route:admin:server:tickets",
@@ -4566,7 +4568,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:e38512d7350e:1",
       "sourceFingerprint": "510e423f8f1e258c13207e199fee9d2118675b72dc5b79690655d86e4cd67da5",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "resource-lifecycle",
       "rationale": "This lifetime/unload listener aborts stale HTTP work, removes handlers, clears session-scoped UI data, or asks before leaving an outstanding save. It makes no independent remote write. Shared authenticated-host teardown remains authoritative; reload durability and token revocation are not inferred from this callback.",
       "resolves": [
@@ -4584,7 +4586,7 @@
     {
       "featureId": "handler:apps/admin-web/src/server/workspace.ts:f13eaa331251:1",
       "sourceFingerprint": "7a6b3f532c625004626411871b7119bf4c9f212fe764dda5060ec2a7d95cac6c",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "resource-lifecycle",
       "rationale": "This lifetime/unload listener aborts stale HTTP work, removes handlers, clears session-scoped UI data, or asks before leaving an outstanding save. It makes no independent remote write. Shared authenticated-host teardown remains authoritative; reload durability and token revocation are not inferred from this callback.",
       "resolves": [
@@ -4729,7 +4731,7 @@
     {
       "featureId": "route:admin:server:approvals",
       "sourceFingerprint": "4298194025a996e66e1473ecb51f7ea2de06a6c702331adadde65ff9ee4baa4f",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry approvals resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4737,8 +4739,8 @@
       ],
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/quote-discount-approvals",
-        "api-route:sales:backend:POST /v1/quote-discount-approvals/:id/decision",
-        "api-route:sales:backend:GET /v1/quotes/:id"
+        "api-route:sales:backend:GET /v1/quotes/:id",
+        "api-route:sales:backend:POST /v1/quote-discount-approvals/:id/decision"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -4754,7 +4756,7 @@
     {
       "featureId": "route:admin:server:audit",
       "sourceFingerprint": "86e721b52aecf87f186e31e134658bb28bbb9d26d00b0ebd66cc0dd6d044f5cd",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "navigation-delegate",
       "rationale": "The actual audit route deliberately displays an unavailable-contract notice. It is not a implemented permission-management or audit API. Resolve the navigation target only; product acceptance remains BLOCKED and no presentation-only business exception is granted.",
       "resolves": [
@@ -4773,7 +4775,7 @@
     {
       "featureId": "route:admin:server:catalog",
       "sourceFingerprint": "c97875f0d13998bdb501920a3b26648342597ec3fac20b633efefd2db2e3d54b",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry catalog resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4799,7 +4801,7 @@
     {
       "featureId": "route:admin:server:contracts",
       "sourceFingerprint": "e7f11a391e14934e36bb44c381e2f78520012148a597deb5770e719d0b084cc8",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry contracts resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4823,7 +4825,7 @@
     {
       "featureId": "route:admin:server:conversations",
       "sourceFingerprint": "b28861a83839819b96c783aace77f3b258106a4e7a4d4fa907514ea4e5b1de1b",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry conversations resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4831,8 +4833,8 @@
       ],
       "backendRouteIds": [
         "api-route:communications:backend:GET /v1/conversations",
-        "api-route:communications:backend:POST /v1/conversations",
         "api-route:communications:backend:GET /v1/conversations/:id/messages",
+        "api-route:communications:backend:POST /v1/conversations",
         "api-route:communications:backend:POST /v1/conversations/:id/messages",
         "api-route:communications:backend:POST /v1/conversations/:id/read"
       ],
@@ -4849,7 +4851,7 @@
     {
       "featureId": "route:admin:server:customers",
       "sourceFingerprint": "b25a3933baf6dbe9e7d1c69e62fbd626709956f196fb009a5fdd5f89abde1133",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry customers resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4858,8 +4860,8 @@
       "backendRouteIds": [
         "api-route:crm:backend:GET /v1/customers",
         "api-route:crm:backend:GET /v1/customers/:id",
-        "api-route:crm:backend:POST /v1/customers",
-        "api-route:crm:backend:PATCH /v1/customers/:id"
+        "api-route:crm:backend:PATCH /v1/customers/:id",
+        "api-route:crm:backend:POST /v1/customers"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -4874,22 +4876,22 @@
     {
       "featureId": "route:admin:server:dashboard",
       "sourceFingerprint": "ba01d8920dabc3d6bee6c79ea040c180f0295a32a58ea668c77d3ebc76d8f409",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry dashboard resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Full bounded cursor traversal is non-atomic and refuses overflow; invoices are not recognized revenue.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
       "backendRouteIds": [
+        "api-route:billing:backend:GET /v1/invoices",
         "api-route:crm:backend:GET /v1/customers",
-        "api-route:sales:backend:GET /v1/visits",
-        "api-route:sales:backend:GET /v1/tasks",
-        "api-route:sales:backend:GET /v1/opportunities",
-        "api-route:sales:backend:GET /v1/quotes",
-        "api-route:sales:backend:GET /v1/quote-discount-approvals",
-        "api-route:sales:backend:GET /v1/contracts",
         "api-route:delivery:backend:GET /v1/projects",
-        "api-route:billing:backend:GET /v1/invoices"
+        "api-route:sales:backend:GET /v1/contracts",
+        "api-route:sales:backend:GET /v1/opportunities",
+        "api-route:sales:backend:GET /v1/quote-discount-approvals",
+        "api-route:sales:backend:GET /v1/quotes",
+        "api-route:sales:backend:GET /v1/tasks",
+        "api-route:sales:backend:GET /v1/visits"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -4910,7 +4912,7 @@
     {
       "featureId": "route:admin:server:invoices",
       "sourceFingerprint": "7dac654ea3c804ed5db7ed14fedd5da2699aa0f30c94bfe7e0642d6119939b8b",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry invoices resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4935,7 +4937,7 @@
     {
       "featureId": "route:admin:server:memberships",
       "sourceFingerprint": "02a9b5eafc8912db72703817d7a651771caa6c33c1ed94844913a789d643dfb6",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry memberships resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Membership roles are descriptive only; OIDC provisioning/permission editing is unsupported.",
       "resolves": [
@@ -4958,7 +4960,7 @@
     {
       "featureId": "route:admin:server:notifications",
       "sourceFingerprint": "f37c9c461dbdf634696f42f643ec32828ecfa59c0b3e48712637fa3642f74ab3",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry notifications resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4981,7 +4983,7 @@
     {
       "featureId": "route:admin:server:opportunities",
       "sourceFingerprint": "3a19254d82a9cd359948233d877deb96e0d25c4ce5e5f8feccf0b186f0dba540",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry opportunities resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -4990,8 +4992,8 @@
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/opportunities",
         "api-route:sales:backend:GET /v1/opportunities/:id",
-        "api-route:sales:backend:POST /v1/opportunities",
-        "api-route:sales:backend:PATCH /v1/opportunities/:id"
+        "api-route:sales:backend:PATCH /v1/opportunities/:id",
+        "api-route:sales:backend:POST /v1/opportunities"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5006,22 +5008,22 @@
     {
       "featureId": "route:admin:server:projects",
       "sourceFingerprint": "968df2b33a46affab02910d258c22bfdab88f2798386599e7e8988722f38b031",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
-      "rationale": "The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
+      "rationale": "The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reconciled main evidence: The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
       "backendRouteIds": [
         "api-route:delivery:backend:GET /v1/projects",
         "api-route:delivery:backend:GET /v1/projects/:id",
-        "api-route:delivery:backend:POST /v1/projects/:id/milestones",
-        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+        "api-route:delivery:backend:PATCH /v1/projects/:id",
+        "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId",
+        "api-route:delivery:backend:POST /v1/projects/:id/complete",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise",
-        "api-route:delivery:backend:POST /v1/projects/:id/complete",
-        "api-route:delivery:backend:PATCH /v1/projects/:id",
-        "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId"
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones",
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5036,7 +5038,7 @@
     {
       "featureId": "route:admin:server:quotes",
       "sourceFingerprint": "1b370c4a73f47e38523963eed06795b004683e6cb56961e69c7ff0019e148ed3",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry quotes resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5045,11 +5047,11 @@
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/quotes",
         "api-route:sales:backend:GET /v1/quotes/:id",
-        "api-route:sales:backend:POST /v1/quotes",
         "api-route:sales:backend:PATCH /v1/quotes/:id",
-        "api-route:sales:backend:POST /v1/quotes/:id/send",
+        "api-route:sales:backend:POST /v1/quotes",
+        "api-route:sales:backend:POST /v1/quotes/:id/discount-approval",
         "api-route:sales:backend:POST /v1/quotes/:id/revise",
-        "api-route:sales:backend:POST /v1/quotes/:id/discount-approval"
+        "api-route:sales:backend:POST /v1/quotes/:id/send"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5066,16 +5068,16 @@
     {
       "featureId": "route:admin:server:regions",
       "sourceFingerprint": "89b1b96c88b00cd8c0a1f067d9a14c2fe59dbf730b3050077c96b89e0f77c757",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
-      "rationale": "The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
+      "rationale": "The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reconciled main evidence: The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
       "backendRouteIds": [
         "api-route:crm:backend:GET /v1/regions",
-        "api-route:crm:backend:POST /v1/regions",
-        "api-route:crm:backend:PATCH /v1/regions/:id"
+        "api-route:crm:backend:PATCH /v1/regions/:id",
+        "api-route:crm:backend:POST /v1/regions"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5090,22 +5092,22 @@
     {
       "featureId": "route:admin:server:reports",
       "sourceFingerprint": "2b9720751098076d75fd5792bd67502b8a416dd92bb2475a4da4d40ab529d88e",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry reports resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Full bounded cursor traversal is non-atomic and refuses overflow; invoices are not recognized revenue.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
       "backendRouteIds": [
+        "api-route:billing:backend:GET /v1/invoices",
         "api-route:crm:backend:GET /v1/customers",
-        "api-route:sales:backend:GET /v1/visits",
-        "api-route:sales:backend:GET /v1/tasks",
-        "api-route:sales:backend:GET /v1/opportunities",
-        "api-route:sales:backend:GET /v1/quotes",
-        "api-route:sales:backend:GET /v1/quote-discount-approvals",
-        "api-route:sales:backend:GET /v1/contracts",
         "api-route:delivery:backend:GET /v1/projects",
-        "api-route:billing:backend:GET /v1/invoices"
+        "api-route:sales:backend:GET /v1/contracts",
+        "api-route:sales:backend:GET /v1/opportunities",
+        "api-route:sales:backend:GET /v1/quote-discount-approvals",
+        "api-route:sales:backend:GET /v1/quotes",
+        "api-route:sales:backend:GET /v1/tasks",
+        "api-route:sales:backend:GET /v1/visits"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5126,7 +5128,7 @@
     {
       "featureId": "route:admin:server:representatives",
       "sourceFingerprint": "053991b9c28bf071e8cc05d74e9eb6df9a2b8200f730e9af92095df6aeb4b71c",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry representatives resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Membership roles are descriptive only; OIDC provisioning/permission editing is unsupported.",
       "resolves": [
@@ -5146,7 +5148,7 @@
     {
       "featureId": "route:admin:server:roles",
       "sourceFingerprint": "c7a63f8c2dd55f32269b254241bd85cd96dfb47c11436a8b5262534031fe6b2e",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "navigation-delegate",
       "rationale": "The actual roles route deliberately displays an unavailable-contract notice. It is not a implemented permission-management or audit API. Resolve the navigation target only; product acceptance remains BLOCKED and no presentation-only business exception is granted.",
       "resolves": [
@@ -5165,7 +5167,7 @@
     {
       "featureId": "route:admin:server:routes",
       "sourceFingerprint": "1f47e18ca9f7c6e774c4f2a4930daed2f4a8bfe6f809bba2ef162275187a3e3a",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry routes resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5174,8 +5176,8 @@
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/routes",
         "api-route:sales:backend:GET /v1/routes/:id",
-        "api-route:sales:backend:POST /v1/routes",
-        "api-route:sales:backend:PATCH /v1/routes/:id"
+        "api-route:sales:backend:PATCH /v1/routes/:id",
+        "api-route:sales:backend:POST /v1/routes"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5190,7 +5192,7 @@
     {
       "featureId": "route:admin:server:settings",
       "sourceFingerprint": "4c0dc561211924d1aaf1c8e8241daa5e60309ad5191f962015ff9c779aa26dbe",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry settings resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5213,7 +5215,7 @@
     {
       "featureId": "route:admin:server:tasks",
       "sourceFingerprint": "814521613053bc4dd643e254348a4b5c02e8e349fa2dbdc350ec814163eec92a",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry tasks resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5222,8 +5224,8 @@
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/tasks",
         "api-route:sales:backend:GET /v1/tasks/:id",
-        "api-route:sales:backend:POST /v1/tasks",
-        "api-route:sales:backend:PATCH /v1/tasks/:id"
+        "api-route:sales:backend:PATCH /v1/tasks/:id",
+        "api-route:sales:backend:POST /v1/tasks"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -5238,7 +5240,7 @@
     {
       "featureId": "route:admin:server:tickets",
       "sourceFingerprint": "4d011e8f6b591a93714b74e584caad39cbaa0d0d98f6351195276af5cd3c7070",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry tickets resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5263,7 +5265,7 @@
     {
       "featureId": "route:admin:server:users",
       "sourceFingerprint": "c277ba318078cc9855f46ddbc4030e14794ec5e422df9ceff4bcdc385c90f4d4",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry users resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Membership roles are descriptive only; OIDC provisioning/permission editing is unsupported.",
       "resolves": [
@@ -5286,7 +5288,7 @@
     {
       "featureId": "route:admin:server:visits",
       "sourceFingerprint": "86ad1dacc5c19dafcf703746901bb996b22ee7b8fd2c9f66242c00a2625e4394",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry visits resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
       "resolves": [
@@ -5295,11 +5297,11 @@
       "backendRouteIds": [
         "api-route:sales:backend:GET /v1/visits",
         "api-route:sales:backend:GET /v1/visits/:id",
-        "api-route:sales:backend:POST /v1/visits",
         "api-route:sales:backend:PATCH /v1/visits/:id",
-        "api-route:sales:backend:POST /v1/visits/:id/start",
+        "api-route:sales:backend:POST /v1/visits",
+        "api-route:sales:backend:POST /v1/visits/:id/cancel",
         "api-route:sales:backend:POST /v1/visits/:id/complete",
-        "api-route:sales:backend:POST /v1/visits/:id/cancel"
+        "api-route:sales:backend:POST /v1/visits/:id/start"
       ],
       "delegateFeatureIds": [],
       "evidencePaths": [
@@ -6367,9 +6369,91 @@
     {
       "featureId": "route:admin:server:serviceRequests",
       "sourceFingerprint": "500212f6dd3ee0c34e59fabed8e051ff7f1f53138abc55171ee879ad1e846666",
-      "sourceFileSha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
       "category": "view-read",
       "rationale": "The explicit adminRouteTargets entry serviceRequests resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [
+        "api-route:sales:backend:GET /v1/service-requests",
+        "api-route:sales:backend:GET /v1/service-requests/:id",
+        "api-route:sales:backend:POST /v1/service-requests/:id/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "apps/admin-web/src/server/api.ts",
+        "apps/admin-web/src/server/forms.ts",
+        "apps/admin-web/src/server/operations.ts",
+        "apps/admin-web/src/server/workspace.ts",
+        "services/sales/src/transport/service-request-routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:18",
+      "sourceFingerprint": "e37aab382bef6bbba8164af036fa7d8c8f4e8c60166998aa1afff155f3923694",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
+      "category": "finite-dispatch",
+      "rationale": "This is a business export, NOT a presentation-only exemption. It serializes the bounded current operational report, preserving capture time and separate currencies through the finite allowlisted CSV schema and creates a local browser Blob download. It performs no new HTTP request or server write. Data authorization remains in the separately bound source read routes; formula-safe quoting, scope disclosure and output-field exclusion require their own tests. It is not a historical/atomic accounting report or a server-side export API.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": ["route:admin:server:reports"],
+      "evidencePaths": [
+        "apps/admin-web/src/server/api.ts",
+        "apps/admin-web/src/server/workspace.ts",
+        "apps/admin-web/src/server/export.ts",
+        "apps/admin-web/src/server/reports.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:6",
+      "sourceFingerprint": "308095d08a2c6fe90e663e871a592eee474de4afcdcab1aba3d60159fc112669",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
+      "category": "finite-dispatch",
+      "rationale": "This is a business export, NOT a presentation-only exemption. It serializes matched rows already read by the authenticated resource screen, with explicit current-page or bounded-all-pages scope through the finite allowlisted CSV schema and creates a local browser Blob download. It performs no new HTTP request or server write. Data authorization remains in the separately bound source read routes; formula-safe quoting, scope disclosure and output-field exclusion require their own tests. It is not a historical/atomic accounting report or a server-side export API.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [
+        "route:admin:server:approvals",
+        "route:admin:server:contracts",
+        "route:admin:server:conversations",
+        "route:admin:server:customers",
+        "route:admin:server:dashboard",
+        "route:admin:server:invoices",
+        "route:admin:server:memberships",
+        "route:admin:server:notifications",
+        "route:admin:server:opportunities",
+        "route:admin:server:projects",
+        "route:admin:server:quotes",
+        "route:admin:server:regions",
+        "route:admin:server:reports",
+        "route:admin:server:representatives",
+        "route:admin:server:routes",
+        "route:admin:server:tasks",
+        "route:admin:server:tickets",
+        "route:admin:server:users",
+        "route:admin:server:visits"
+      ],
+      "evidencePaths": [
+        "apps/admin-web/src/server/api.ts",
+        "apps/admin-web/src/server/workspace.ts",
+        "apps/admin-web/src/server/export.ts",
+        "apps/admin-web/src/server/reports.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "route:admin:server:service-requests",
+      "sourceFingerprint": "cbe0a1d701341b9d8d9d57eb867bbdb5d797f43d75831d44998d61b55ad14826",
+      "sourceFileSha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d",
+      "category": "view-read",
+      "rationale": "The service-request screen reads Sales-owned requests and reviews only submitted/in_review records using expectedVersion. It does not expose client-only creation or cancellation. Accepted resolution creates an opportunity atomically under Sales authorization and current CRM assignment checks. This source binding does not claim exhaustive browser or hosted acceptance.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
