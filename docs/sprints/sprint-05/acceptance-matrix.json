@@ -55,7 +55,7 @@
       "localEvidence": "E2E: create/edit/reload/CRM reopen; 409 retains inputs; uncertain committed write retries once; >100 records/filter/reload; foreign tenant 404.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
-      "gaps": "No delete/archive endpoint; related identifiers are entered manually rather than rich selectors.",
+      "gaps": "No delete/archive endpoint; region is chosen from the regions list; the representative identifier (repId) stays manual because no contract proves it equals a membership subject.",
       "criteria": [
         "Load authenticated owning-service data without demo fallback.",
         "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
@@ -68,12 +68,12 @@
     {
       "route": "#/admin/regions",
       "category": "partial",
-      "implemented": "List, create, inspect and versioned metadata edit (name/code/active), without assignment transfer.",
+      "implemented": "List, create, inspect and edit name/code/active (versioned PATCH) from the real list API. List, create, inspect and versioned metadata edit (name/code/active), without assignment transfer.",
       "api": "GET/POST /v1/crm/regions; PATCH /v1/crm/regions/{id}",
-      "localEvidence": "Extended DOM + real HTTP/memory journey: create/edit/reload, stale/unknown-field/client/foreign-tenant denial. Exact-candidate Chromium/PostgreSQL remains separate.",
+      "localEvidence": "Unit + real HTTP (in-memory): PATCH persists, stale version and unknown fields (polygon) rejected. Browser E2E: list smoke only. Extended DOM + real HTTP/memory journey: create/edit/reload, stale/unknown-field/client/foreign-tenant denial. Exact-candidate Chromium/PostgreSQL remains separate.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
-      "gaps": "No region delete, polygon assignment or map editor; not full territory workflow acceptance.",
+      "gaps": "Region delete, polygon assignment and map editor are not implemented by this contract/UI.",
       "criteria": [
         "Load authenticated owning-service data without demo fallback.",
         "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
@@ -145,7 +145,7 @@
       "localEvidence": "E2E: schedule/start/complete/reload.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
-      "gaps": "Cancellation and every outcome are not individually browser-tested; no automatic geolocation proof is manufactured.",
+      "gaps": "Cancellation and every outcome are not individually browser-tested; no automatic geolocation proof is manufactured. Customer chosen from the authorized customer list (all-page, 10,000 cap).",
       "criteria": [
         "Load authenticated owning-service data without demo fallback.",
         "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
@@ -181,7 +181,7 @@
       "localEvidence": "E2E: list smoke; server tests remain separate.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
-      "gaps": "No exhaustive browser stage/ownership/contract linkage workflow acceptance.",
+      "gaps": "No exhaustive browser stage/ownership/contract linkage workflow acceptance. Customer and approved contract are chosen from authorized lists.",
       "criteria": [
         "Load authenticated owning-service data without demo fallback.",
         "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
@@ -235,7 +235,25 @@
       "localEvidence": "E2E: real catalog -> 10000 gross / 2000 discount -> approval -> send; client acceptance performed as a separate test actor.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
-      "gaps": "All revisions, rejected decisions and quote-editor validation combinations still need browser coverage.",
+      "gaps": "All revisions, rejected decisions and quote-editor validation combinations still need browser coverage. Source visit is chosen from started/completed visits in the visits list.",
+      "criteria": [
+        "Load authenticated owning-service data without demo fallback.",
+        "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
+        "Show loading, empty, error and explicit retry states.",
+        "Validate and confirm supported writes; persist through reload; reject a stale version without overwriting.",
+        "Distinguish current-page search from bounded all-page search; preserve filters/sort in the URL.",
+        "Verify keyboard/labels/focus, Arabic RTL and 390/768/1440 pixel layouts in Chromium."
+      ]
+    },
+    {
+      "route": "#/admin/serviceRequests",
+      "category": "partial",
+      "implemented": "List, detail and review (in_review / accepted / declined with note and version) of client-submitted service requests. Admin cannot create or cancel; those are client-only.",
+      "api": "GET /v1/sales/service-requests; GET /{id}; POST /{id}/review",
+      "localEvidence": "Real HTTP (in-memory): client submits against published catalog; Admin lists, reads, reviews; accepted creates an opportunity; stale version rejected; resolved request offers no further action. No browser E2E.",
+      "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
+      "chromiumPostgres": "PENDING_CI",
+      "gaps": "No browser journey; declined/in_review paths and concurrent reviewers untested; no notification delivery proof.",
       "criteria": [
         "Load authenticated owning-service data without demo fallback.",
         "Verify allowed role and tenant in the backend; direct forbidden access must fail.",
@@ -284,9 +302,9 @@
     {
       "route": "#/admin/projects",
       "category": "partial",
-      "implemented": "Milestones, actual deliverables, requested revisions and completion with service guards. Versioned project title and unfinished milestone title/date editing.",
-      "api": "GET /v1/delivery/projects; GET /{id}; POST /{id}/milestones; POST /{id}/milestones/{milestoneId}; POST /{id}/deliverables; POST /{id}/deliverables/{deliverableId}/revise; POST /{id}/complete",
-      "localEvidence": "E2E: each milestone stage -> deliverable -> separate client approval -> complete/reload. Extended DOM/HTTP/memory metadata edit/reload and stale/client-write denials.",
+      "implemented": "Milestones, actual deliverables, requested revisions and completion with service guards. Project title and pending/in-progress milestone title/due-date metadata PATCH; deliverable milestone chosen from the project's own milestones. Milestones, actual deliverables, requested revisions and completion with service guards. Versioned project title and unfinished milestone title/date editing.",
+      "api": "GET /v1/delivery/projects; GET /{id}; POST /{id}/milestones; POST /{id}/milestones/{milestoneId}; POST /{id}/deliverables; POST /{id}/deliverables/{deliverableId}/revise; POST /{id}/complete; PATCH /{id}; PATCH /{id}/milestones/{milestoneId}",
+      "localEvidence": "E2E: each milestone stage -> deliverable -> separate client approval -> complete/reload. Metadata PATCH: real HTTP (in-memory) persistence, stale project version rejected without overwrite, out-of-contract field rejected, foreign tenant 404, done milestone immutable; unit offer rules. No browser test. E2E: each milestone stage -> deliverable -> separate client approval -> complete/reload. Extended DOM/HTTP/memory metadata edit/reload and stale/client-write denials.",
       "acceptance": "NOT_ACCEPTED_AS_COMPLETE",
       "chromiumPostgres": "PENDING_CI",
       "gaps": "Rejected/revised-deliverable browser path and all concurrency cases pending.",

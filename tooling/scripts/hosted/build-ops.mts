@@ -11,3 +11,6 @@ await build({
     js: 'import {createRequire} from "node:module"; const require=createRequire(import.meta.url);',
   },
 });
+
+// Keep the isolated retained-backup executable covered by the hosted-tooling build gate.
+await import('./build-backup.mts');

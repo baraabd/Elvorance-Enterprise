@@ -75,3 +75,14 @@ test('release gaps: editable milestone metadata uses milestone values, not the p
   });
   assert.deepEqual(nestedProjectOperations({ ...project, status: 'completed' }), []);
 });
+
+test('integration: both published service-request routes preserve the same versioned review contract', () => {
+  const row = entity('request-1', { status: 'submitted' });
+  assert.equal(Reflect.get(paths, 'service-requests'), Reflect.get(paths, 'serviceRequests'));
+  assert.equal(parseRoute('#/admin/serviceRequests/request-1').screen, 'serviceRequests');
+  assert.equal(parseRoute('#/admin/service-requests/request-1').screen, 'service-requests');
+  assert.deepEqual(
+    recordOperations('service-requests', row),
+    recordOperations('serviceRequests', row),
+  );
+});

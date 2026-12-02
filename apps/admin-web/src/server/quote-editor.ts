@@ -1,6 +1,6 @@
 import type { CatalogSnapshot } from '@elvorance/contracts';
 import { object, paths, segment, type Row } from './api.ts';
-import type { Operation } from './operations.ts';
+import { lookup, type Operation } from './operations.ts';
 /** Prices are selected from the active tenant catalog, not a bundled example catalog. */
 export function quoteOperation(catalog: CatalogSnapshot, existing?: Row): Operation {
   if (!catalog.configured || !catalog.items.length)
@@ -11,11 +11,12 @@ export function quoteOperation(catalog: CatalogSnapshot, existing?: Row): Operat
     method: existing ? 'PATCH' : 'POST',
     path: paths.quotes + (existing ? `/${segment(existing.id)}` : ''),
     versioned: Boolean(existing),
+    ...(existing ? {} : { lookups: [lookup.startedVisit()] }),
     notice:
       'تُقرأ أسعار الخدمات من الكتالوج. جميع المبالغ بأصغر وحدة نقدية (مثل الهللة). يجب أن تطابق الدفعات صافي الإجمالي وأن تكون الأولى 20% على الأقل. قبول العرض والعقد من صلاحيات العميل، لا الإدارة.',
     fields: [
       ...(!existing
-        ? [{ key: 'visitId', label: 'معرّف زيارة بدأت بالفعل', required: true, max: 100 }]
+        ? [{ key: 'visitId', label: 'زيارة بدأت بالفعل', required: true, max: 100 }]
         : []),
       {
         key: 'items',

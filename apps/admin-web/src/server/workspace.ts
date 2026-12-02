@@ -12,6 +12,7 @@ import {
 } from './api.ts';
 import { button, el, fields, label } from './forms.ts';
 import {
+  applyLookups,
   createOperation,
   nestedProjectOperations,
   recordOperations,
@@ -50,6 +51,7 @@ export const adminRouteTargets = {
   'service-requests': 'service-requests',
   routes: 'routes',
   quotes: 'quotes',
+  serviceRequests: 'serviceRequests',
   approvals: 'approvals',
   contracts: 'contracts',
   projects: 'projects',
@@ -67,6 +69,7 @@ const detailEndpoints = new Set<Resource>([
   'service-requests',
   'routes',
   'quotes',
+  'serviceRequests',
   'contracts',
   'projects',
   'invoices',
@@ -83,6 +86,18 @@ const displayNames: Record<string, string> = {
   repId: 'المندوب',
   clientId: 'العميل',
   customerName: 'اسم العميل',
+  serviceId: 'معرّف الخدمة',
+  serviceTitle: 'الخدمة',
+  brief: 'وصف الطلب',
+  budgetMinor: 'الميزانية بأصغر وحدة',
+  deadline: 'الموعد المطلوب',
+  reviewNote: 'ملاحظة المراجعة',
+  reviewedBy: 'راجعه',
+  reviewedAt: 'تاريخ المراجعة',
+  opportunityId: 'الفرصة الناتجة',
+  catalogVersion: 'إصدار الكتالوج',
+  active: 'فعالة',
+  code: 'الرمز',
   phone: 'الهاتف',
   email: 'البريد',
   version: 'الإصدار',
@@ -106,14 +121,6 @@ const displayNames: Record<string, string> = {
   roles: 'الأدوار الوصفية',
   doNotContact: 'عدم التواصل',
   progress: 'التقدم',
-  serviceId: 'معرّف الخدمة',
-  serviceTitle: 'الخدمة المطلوبة',
-  brief: 'تفاصيل الطلب',
-  deadline: 'الموعد المطلوب',
-  reviewNote: 'ملاحظة المراجعة',
-  reviewedBy: 'المراجع',
-  reviewedAt: 'تاريخ المراجعة',
-  opportunityId: 'الفرصة الناتجة',
 };
 export function parseRoute(hash: string): {
   screen: Screen;
@@ -263,7 +270,23 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
     form.dataset.adminForm = operation.id;
     form.append(el(doc, 'h2', operation.label));
     if (operation.notice) form.append(el(doc, 'p', operation.notice));
-    const editor = fields(doc, operation.fields, initial ?? record ?? {});
+    const start = initial ?? operation.defaults ?? record ?? {};
+    const opened = generation;
+    let definitions = operation.fields;
+    if (operation.lookups?.length) {
+      const sources: Partial<Record<Resource, Row[]>> = {};
+      try {
+        for (const spec of operation.lookups)
+          sources[spec.resource] ??= await api.all(spec.resource, request.signal);
+      } catch (error) {
+        if (active() && opened === generation)
+          showError(error, () => void showForm(operation, record, initial));
+        return;
+      }
+      if (!active() || opened !== generation) return;
+      definitions = applyLookups(definitions, operation.lookups, sources, start);
+    }
+    const editor = fields(doc, definitions, start);
     form.append(editor.root);
     const confirm = el(doc, 'label', 'أؤكد مراجعة البيانات وتنفيذ العملية على الخادم.');
     const check = el(doc, 'input');
@@ -797,8 +820,14 @@ export async function mountAdminWorkspace(options: LiveWorkspaceOptions): Promis
     const route = parseRoute(win.location.hash);
     nav.replaceChildren();
     for (const [screen, title] of Object.entries(screenTitles)) {
+      // Keep the published hyphenated route as an alias, not a second menu entry.
+      if (screen === 'service-requests') continue;
       const item = button(doc, title, () => go(screen as Screen));
-      if (screen === route.screen) item.setAttribute('aria-current', 'page');
+      if (
+        screen === route.screen ||
+        (screen === 'serviceRequests' && route.screen === 'service-requests')
+      )
+        item.setAttribute('aria-current', 'page');
       nav.append(item);
     }
     content.setAttribute('aria-busy', 'true');

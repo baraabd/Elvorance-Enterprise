@@ -20,6 +20,8 @@ export interface Field {
   max?: number;
   step?: string;
   choices?: readonly string[];
+  /** Display text for select values; falls back to the built-in translations. */
+  labels?: Record<string, string>;
   fields?: Field[];
   default?: unknown;
 }
@@ -152,7 +154,7 @@ export function fields(doc: Document, definitions: Field[], initial: Record<stri
     }
     if (field.type === 'select')
       for (const choice of field.choices ?? []) {
-        const option = el(doc, 'option', label(choice));
+        const option = el(doc, 'option', field.labels?.[choice] ?? label(choice));
         option.value = choice;
         control.append(option);
       }

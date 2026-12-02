@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "f0f69913a739de9182945bcc63efd0072600cb9e1b6f61fb4f21999fdae6820d",
+  "sourceDigest": "8c7244b1efa163697f4c2866eaffa2841e1f2d4b920f35b2411f1ea087f2e1b7",
   "workspaces": [
     {
       "name": "@elvorance/admin-web",
@@ -551,6 +551,36 @@
     { "source": "infra/identity/user-profile.mts", "specifier": "./types.mts" },
     { "source": "infra/identity/verify.mts", "specifier": "./admin-client.mts" },
     { "source": "infra/identity/verify.mts", "specifier": "./types.mts" },
+    {
+      "source": "infra/railway/preproduction/backup-entry.mts",
+      "specifier": "./retained-backup.mts"
+    },
+    { "source": "infra/railway/preproduction/backup-storage.mts", "specifier": "node:crypto" },
+    {
+      "source": "infra/railway/preproduction/backup-storage.mts",
+      "specifier": "../staging/target.mts"
+    },
+    {
+      "source": "infra/railway/preproduction/retained-backup.mts",
+      "specifier": "node:fs/promises"
+    },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:fs" },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:os" },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:path" },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "node:crypto" },
+    { "source": "infra/railway/preproduction/retained-backup.mts", "specifier": "pg" },
+    {
+      "source": "infra/railway/preproduction/retained-backup.mts",
+      "specifier": "../staging/recovery.mts"
+    },
+    {
+      "source": "infra/railway/preproduction/retained-backup.mts",
+      "specifier": "../staging/target.mts"
+    },
+    {
+      "source": "infra/railway/preproduction/retained-backup.mts",
+      "specifier": "./backup-storage.mts"
+    },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "node:crypto" },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./identity-fixture.mts" },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./journey.mts" },
@@ -2398,6 +2428,23 @@
     { "source": "tests/backend/rep-workflows.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/rep-workflows.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/rep-workflows.test.ts", "specifier": "./rep-fixture.ts" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:fs/promises" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:path" },
+    { "source": "tests/backend/retained-backup.test.ts", "specifier": "node:os" },
+    {
+      "source": "tests/backend/retained-backup.test.ts",
+      "specifier": "../../infra/railway/preproduction/backup-storage.mts"
+    },
+    {
+      "source": "tests/backend/retained-backup.test.ts",
+      "specifier": "../../infra/railway/preproduction/retained-backup.mts"
+    },
+    {
+      "source": "tests/backend/retained-backup.test.ts",
+      "specifier": "../../infra/railway/staging/target.mts"
+    },
     { "source": "tests/backend/run-postgres.mts", "specifier": "node:fs/promises" },
     { "source": "tests/backend/run-postgres.mts", "specifier": "node:os" },
     { "source": "tests/backend/run-postgres.mts", "specifier": "node:path" },
@@ -3300,6 +3347,7 @@
     { "source": "tooling/scripts/dev.mts", "specifier": "node:fs" },
     { "source": "tooling/scripts/dev.mts", "specifier": "node:path" },
     { "source": "tooling/scripts/dev.mts", "specifier": "./workspace.mts" },
+    { "source": "tooling/scripts/hosted/build-backup.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/hosted/build-ops.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/hosted/build-web.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/hosted/build-web.mts", "specifier": "node:fs/promises" },
@@ -3869,6 +3917,9 @@
     "infra/identity/verify.mts",
     "infra/railway/domain-service.json",
     "infra/railway/gateway.json",
+    "infra/railway/preproduction/backup-entry.mts",
+    "infra/railway/preproduction/backup-storage.mts",
+    "infra/railway/preproduction/retained-backup.mts",
     "infra/railway/staging/acceptance.mts",
     "infra/railway/staging/backup-crypto.mts",
     "infra/railway/staging/backup-store.mts",

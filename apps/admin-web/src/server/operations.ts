@@ -9,6 +9,80 @@ export interface Operation {
   versioned?: boolean;
   notice?: string;
   prepare?: (input: Record<string, unknown>) => Record<string, unknown>;
+  /** Fields whose identifiers are chosen from authorized service lists instead of typed by hand. */
+  lookups?: Lookup[];
+  /** Initial values when the form edits a nested record rather than the page record. */
+  defaults?: Record<string, unknown>;
+}
+export interface Lookup {
+  key: string;
+  resource: Resource;
+  label: (row: Row) => string;
+  filter?: (row: Row) => boolean;
+  /** Adds an empty choice. */
+  optional?: boolean;
+}
+const named = (row: Row): string =>
+  `${String(row.name ?? row.title ?? row.displayName ?? row.subject ?? row.id)} (${row.id})`;
+const lookup = {
+  customer: (key = 'clientId', optional = false): Lookup => ({
+    key,
+    resource: 'customers',
+    label: (row) => `${String(row.name ?? row.id)} (${row.id})`,
+    optional,
+  }),
+  region: (): Lookup => ({
+    key: 'regionId',
+    resource: 'regions',
+    label: named,
+    filter: (row) => row.active !== false,
+    optional: true,
+  }),
+  contract: (): Lookup => ({
+    key: 'contractId',
+    resource: 'contracts',
+    label: (row) => `${String(row.id)} — ${String(row.status ?? '')}`,
+    filter: (row) => row.status === 'approved',
+    optional: true,
+  }),
+  startedVisit: (): Lookup => ({
+    key: 'visitId',
+    resource: 'visits',
+    label: (row) => `${String(row.purpose ?? row.id)} (${row.id})`,
+    filter: (row) => row.status === 'active' || row.status === 'completed',
+  }),
+};
+export { lookup };
+/** Turns declared lookups into select fields. A current value outside the list stays selectable. */
+export function applyLookups(
+  fields: Field[],
+  lookups: Lookup[] | undefined,
+  rows: Partial<Record<Resource, Row[]>>,
+  initial: Record<string, unknown> = {},
+): Field[] {
+  return fields.map((field) => {
+    const spec = lookups?.find((item) => item.key === field.key);
+    if (!spec) return field;
+    const source = (rows[spec.resource] ?? []).filter((row) => !spec.filter || spec.filter(row));
+    const choices: string[] = spec.optional ? [''] : [];
+    const labels: Record<string, string> = { '': 'بدون' };
+    for (const row of source) {
+      choices.push(row.id);
+      labels[row.id] = spec.label(row);
+    }
+    const current = initial[field.key];
+    if (typeof current === 'string' && current && !choices.includes(current)) {
+      choices.push(current);
+      labels[current] = `${current} (غير ظاهر في القائمة الحالية)`;
+    }
+    return {
+      ...field,
+      type: 'select' as const,
+      choices,
+      labels,
+      label: field.label.replace('معرّف ', ''),
+    };
+  });
 }
 const text = (key: string, label: string, min = 0, max = 3000): Field => ({
   key,
@@ -43,7 +117,7 @@ const notes = (): Field => ({ ...text('notes', 'ملاحظات'), type: 'textare
 const customerFields: Field[] = [
   text('name', 'اسم العميل', 2, 200),
   text('repId', 'معرّف المندوب المعتمد في الهوية', 1, 100),
-  text('regionId', 'معرّف المنطقة', 0, 100),
+  text('regionId', 'المنطقة', 0, 100),
   { ...text('phone', 'الهاتف', 0, 40), type: 'tel' },
   { ...text('email', 'البريد الإلكتروني', 0, 200), type: 'email' },
   text('contactName', 'اسم جهة الاتصال', 0, 150),
@@ -66,7 +140,7 @@ const opportunityFields: Field[] = [
   number('valueMinor', 'القيمة بأصغر وحدة نقدية'),
   text('currency', 'العملة (ثلاثة أحرف)', 3, 3),
   date('expectedCloseOn', 'الإغلاق المتوقع', false),
-  text('contractId', 'معرّف العقد المعتمد عند الفوز', 0, 100),
+  text('contractId', 'العقد المعتمد عند الفوز', 0, 100),
   notes(),
 ];
 const visitFields: Field[] = [
@@ -88,6 +162,10 @@ const routeFields: Field[] = [
     required: true,
   },
 ];
+const regionFields: Field[] = [
+  text('name', 'اسم المنطقة', 2, 150),
+  text('code', 'رمز المنطقة', 1, 30),
+];
 const roles = ['admin', 'rep', 'client', 'finance', 'delivery', 'support'];
 export const titles: Record<Resource, string> = {
   customers: 'العملاء',
@@ -100,6 +178,7 @@ export const titles: Record<Resource, string> = {
   'service-requests': 'طلبات الخدمة',
   routes: 'مسارات الزيارات',
   quotes: 'عروض الأسعار',
+  serviceRequests: 'طلبات الخدمات',
   approvals: 'الموافقات التجارية',
   contracts: 'العقود',
   projects: 'المشاريع',
@@ -111,30 +190,38 @@ export const titles: Record<Resource, string> = {
 export function createOperation(resource: Resource): Operation | null {
   const input: Partial<Record<Resource, Field[]>> = {
     customers: customerFields,
-    regions: [text('name', 'اسم المنطقة', 2, 150), text('code', 'رمز المنطقة', 1, 30)],
+    regions: regionFields,
     users: [
       text('subject', 'معرّف المستخدم لدى موفر الهوية', 1, 150),
       text('displayName', 'اسم العرض', 2, 150),
       choice('role', 'دور وصفي في سجل العضوية', roles),
     ],
-    visits: [text('clientId', 'معرّف العميل', 1, 100), ...visitFields],
+    visits: [text('clientId', 'العميل', 1, 100), ...visitFields],
     tasks: [
-      text('clientId', 'معرّف العميل (اختياري)', 0, 100),
+      text('clientId', 'العميل (اختياري)', 0, 100),
       text('repId', 'معرّف المندوب عند عدم اختيار عميل', 0, 100),
       ...taskFields,
     ],
-    opportunities: [text('clientId', 'معرّف العميل', 1, 100), ...opportunityFields],
+    opportunities: [text('clientId', 'العميل', 1, 100), ...opportunityFields],
     routes: routeFields,
-    conversations: [text('clientId', 'معرّف العميل', 1, 100)],
+    conversations: [text('clientId', 'العميل', 1, 100)],
   };
   const fields = input[resource];
   if (!fields) return null;
+  const lookups: Partial<Record<Resource, Lookup[]>> = {
+    customers: [lookup.region()],
+    visits: [lookup.customer()],
+    tasks: [lookup.customer('clientId', true)],
+    opportunities: [lookup.customer(), lookup.contract()],
+    conversations: [lookup.customer()],
+  };
   return {
     id: 'create',
     label: `إضافة — ${titles[resource]}`,
     method: 'POST',
     path: paths[resource],
     fields,
+    ...(lookups[resource] ? { lookups: lookups[resource] } : {}),
     ...(resource === 'users'
       ? {
           notice:
@@ -148,15 +235,32 @@ export function createOperation(resource: Resource): Operation | null {
       : {}),
   };
 }
+const milestoneList = (row: Row): Record<string, unknown>[] =>
+  (Array.isArray(row.milestones) ? row.milestones : []).filter(
+    (item): item is Record<string, unknown> => !!item && typeof item === 'object',
+  );
+/** Milestones come from the project record the service returned, never typed identifiers. */
+function milestoneChoice(row: Row): Field {
+  const items = milestoneList(row);
+  return {
+    key: 'milestoneId',
+    label: 'المرحلة',
+    type: 'select',
+    required: true,
+    choices: items.map((item) => String(item.id)),
+    labels: Object.fromEntries(items.map((item) => [String(item.id), String(item.title)])),
+  };
+}
 export function recordOperations(resource: Resource, row: Row): Operation[] {
   const base = `${paths[resource]}/${segment(row.id)}`;
-  const update = (fields: Field[]): Operation => ({
+  const update = (fields: Field[], lookups?: Lookup[]): Operation => ({
     id: 'edit',
     label: 'تعديل',
     method: 'PATCH',
     path: base,
     fields,
     versioned: true,
+    ...(lookups ? { lookups } : {}),
   });
   const command = (id: string, label: string, fields: Field[] = []): Operation => ({
     id,
@@ -169,32 +273,20 @@ export function recordOperations(resource: Resource, row: Row): Operation[] {
   switch (resource) {
     case 'customers':
       return [
-        update([
-          ...customerFields,
-          { key: 'doNotContact', label: 'عدم التواصل مع العميل', type: 'checkbox' },
-        ]),
+        update(
+          [
+            ...customerFields,
+            { key: 'doNotContact', label: 'عدم التواصل مع العميل', type: 'checkbox' },
+          ],
+          [lookup.region()],
+        ),
       ];
     case 'regions':
-      return [
-        update([
-          text('name', 'اسم المنطقة', 2, 150),
-          text('code', 'رمز المنطقة', 1, 30),
-          { key: 'active', label: 'منطقة فعالة', type: 'checkbox' },
-        ]),
-      ];
-    case 'service-requests':
-      return ['submitted', 'in_review'].includes(String(row.status))
-        ? [
-            command('review', 'مراجعة طلب الخدمة', [
-              choice('decision', 'القرار', ['in_review', 'accepted', 'declined']),
-              { ...text('note', 'سبب القرار', 5, 3000), type: 'textarea' },
-            ]),
-          ]
-        : [];
+      return [update([...regionFields, { key: 'active', label: 'منطقة فعالة', type: 'checkbox' }])];
     case 'tasks':
       return [update([...taskFields, choice('status', 'الحالة', ['open', 'done', 'cancelled'])])];
     case 'opportunities':
-      return [update(opportunityFields)];
+      return [update(opportunityFields, [lookup.contract()])];
     case 'routes':
       return ['completed', 'cancelled'].includes(String(row.status))
         ? []
@@ -254,6 +346,16 @@ export function recordOperations(resource: Resource, row: Row): Operation[] {
         : row.status !== 'accepted'
           ? [command('revise', 'إنشاء مراجعة للعرض')]
           : [];
+    case 'service-requests':
+    case 'serviceRequests':
+      return row.status === 'submitted' || row.status === 'in_review'
+        ? [
+            command('review', 'مراجعة طلب الخدمة', [
+              choice('decision', 'القرار', ['in_review', 'accepted', 'declined']),
+              { ...text('note', 'سبب القرار', 5, 3000), type: 'textarea' },
+            ]),
+          ]
+        : [];
     case 'approvals':
       return row.status === 'pending'
         ? [
@@ -273,7 +375,7 @@ export function recordOperations(resource: Resource, row: Row): Operation[] {
               date('dueOn', 'موعد المرحلة', false),
             ]),
             command('deliverables', 'إضافة مُخرج', [
-              text('milestoneId', 'معرّف المرحلة', 1, 100),
+              milestoneChoice(row),
               text('title', 'عنوان المخرج', 3, 300),
               { ...text('content', 'المحتوى الفعلي', 30, 20000), type: 'textarea' },
               text('url', 'رابط HTTPS (اختياري)', 0, 2000),

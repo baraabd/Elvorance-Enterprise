@@ -1,5 +1,5 @@
 import { pgArguments, pgFailureCategory } from './pg-command.mts';
-import { Pool } from 'pg';
+import { Pool, type Client } from 'pg';
 import { PgRepository } from '../../../packages/service-kit/src/pg-repository.ts';
 import type { EventEnvelope, Principal } from '@elvorance/contracts';
 import { randomBytes, createHash } from 'node:crypto';
@@ -72,7 +72,7 @@ export async function command(program: string, args: string[], url: URL) {
     );
   });
 }
-export async function snapshot(db: Pool) {
+export async function snapshot(db: Pool | Client) {
   const names = (
     await db.query<{ tablename: string }>(
       "SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename",

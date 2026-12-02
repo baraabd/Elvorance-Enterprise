@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "f0f69913a739de9182945bcc63efd0072600cb9e1b6f61fb4f21999fdae6820d",
+  "sourceDigest": "8c7244b1efa163697f4c2866eaffa2841e1f2d4b920f35b2411f1ea087f2e1b7",
   "scope": "Every discovered source feature, including all three applications and services. Execution belongs to exact-SHA CI artifacts, not inferred links.",
   "individualFeatureAcceptance": "NOT_ESTABLISHED",
   "features": [
@@ -11908,8 +11908,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 59,
-        "endLine": 61,
+        "line": 60,
+        "endLine": 62,
         "fingerprint": "be71f348adad61e18fe78b4e03ba09901321e53f602d01531bf21d24b99bb4c3"
       },
       "endpoints": [
@@ -11924,7 +11924,7 @@
         "status": "UNRESOLVED_OR_NOT_APPLICABLE",
         "controls": [],
         "roles": [],
-        "evidence": ["apps/admin-web/src/server/api.ts:59-61"]
+        "evidence": ["apps/admin-web/src/server/api.ts:60-62"]
       },
       "persistence": {
         "status": "UNRESOLVED_OR_NO_WRITE",
@@ -11945,7 +11945,11 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
@@ -11987,8 +11991,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 682,
-        "endLine": 682,
+        "line": 705,
+        "endLine": 705,
         "fingerprint": "5bf7cd9d6f0af118debc6eaa5670b530732ce54c6398b94d8a128360ffa276b8"
       },
       "endpoints": [
@@ -12017,10 +12021,15 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12053,8 +12062,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 748,
-        "endLine": 748,
+        "line": 771,
+        "endLine": 771,
         "fingerprint": "f8cf79ed15168787185b4f96d4b45d01bc3cc3ba5f5181763b158aafaf550176"
       },
       "endpoints": [
@@ -12083,7 +12092,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -12117,8 +12129,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 748,
-        "endLine": 748,
+        "line": 771,
+        "endLine": 771,
         "fingerprint": "f46e060e76d5f0df14850fcbf718cc694199b783f39781761c8efdc039278b08"
       },
       "endpoints": [
@@ -12147,7 +12159,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -12181,8 +12196,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 583,
-        "endLine": 593,
+        "line": 606,
+        "endLine": 616,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "endpoints": [
@@ -12205,11 +12220,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -12228,11 +12243,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -12266,8 +12286,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 584,
-        "endLine": 585,
+        "line": 607,
+        "endLine": 608,
         "fingerprint": "06ab6149d00680f77dceb2a8ffa5574aa7143c9a619e1cc77bb377ede7c20154"
       },
       "endpoints": [
@@ -12295,10 +12315,14 @@
         ],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12331,8 +12355,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 812,
-        "endLine": 812,
+        "line": 841,
+        "endLine": 841,
         "fingerprint": "8a9499cb67119e451f78fa539a990c2e3b07ec1bc28d13a3fccce90f53009774"
       },
       "endpoints": [
@@ -12360,10 +12384,14 @@
         ],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12396,8 +12424,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 682,
-        "endLine": 682,
+        "line": 705,
+        "endLine": 705,
         "fingerprint": "20c1b26a730aa4558f81d4924e42cf11f12cd41bf4e76e5029fedb9e0998c7b6"
       },
       "endpoints": [
@@ -12426,10 +12454,15 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12462,8 +12495,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 584,
-        "endLine": 589,
+        "line": 607,
+        "endLine": 612,
         "fingerprint": "e06afb82e3cd14a82dc236f53c5bb7885f782845e38bdb168b666d0b6a9c5fc1"
       },
       "endpoints": [
@@ -12486,11 +12519,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -12509,11 +12542,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -12547,8 +12585,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 584,
-        "endLine": 592,
+        "line": 607,
+        "endLine": 615,
         "fingerprint": "6203ce2602ac4890d5efde82be1b149fd2a5ce6220556203e83774c86cb2baf6"
       },
       "endpoints": [
@@ -12571,11 +12609,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -12594,11 +12632,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -12632,8 +12675,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 683,
-        "endLine": 683,
+        "line": 706,
+        "endLine": 706,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "endpoints": [
@@ -12661,10 +12704,14 @@
         ],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12697,8 +12744,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 812,
-        "endLine": 812,
+        "line": 841,
+        "endLine": 841,
         "fingerprint": "8460a4d7fdee36307d62176acb94e2c9e99346bdd89d63f3c7b376d1372ec00a"
       },
       "endpoints": [
@@ -12726,10 +12773,14 @@
         ],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -12762,8 +12813,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 582,
-        "endLine": 594,
+        "line": 605,
+        "endLine": 617,
         "fingerprint": "f56f0755cfed74f3362ba2ff8110bf542df7b49c54f12047459ac4f3d6467c95"
       },
       "endpoints": [
@@ -12786,11 +12837,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -12809,11 +12860,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -14024,6 +14080,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -14099,6 +14157,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -14232,6 +14292,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -14362,6 +14424,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -14432,6 +14496,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -14502,6 +14568,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -14632,6 +14700,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -14828,6 +14898,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -15016,6 +15088,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -15507,6 +15581,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -15693,6 +15768,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -16298,6 +16374,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -17167,6 +17244,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -19554,6 +19632,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -19629,6 +19709,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -19704,6 +19786,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -19779,6 +19863,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -20034,6 +20120,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -20104,6 +20192,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -20478,6 +20568,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -20607,6 +20698,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -20677,6 +20770,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -20747,6 +20842,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -21131,6 +21228,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -21633,6 +21732,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -21708,6 +21809,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -21783,6 +21886,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -21858,6 +21963,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -22042,7 +22149,7 @@
         "contract": [],
         "integration": [],
         "e2e": [],
-        "related": [],
+        "related": ["T:tests/admin/admin.test.ts:c22ac66c3dbd:1"],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -22062,11 +22169,9 @@
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
       ],
-      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
-      "remainingGaps": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "remainingGaps": []
     },
     {
       "id": "api-call:infra/railway/staging/policy-checks.mts:1ab7a925b7fe:2",
@@ -22099,7 +22204,7 @@
         "contract": [],
         "integration": [],
         "e2e": [],
-        "related": [],
+        "related": ["T:tests/admin/admin.test.ts:c22ac66c3dbd:1"],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -22119,11 +22224,9 @@
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
       ],
-      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
       "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
-      "remainingGaps": [
-        "No source-reference test mapping discovered; required tests remain planned, not executed."
-      ]
+      "remainingGaps": []
     },
     {
       "id": "api-call:infra/railway/staging/policy-checks.mts:59bef9fab5d1:1",
@@ -22165,6 +22268,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -22543,6 +22648,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -23157,6 +23264,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -23234,6 +23343,8 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
@@ -23515,6 +23626,7 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -23659,6 +23771,8 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -24096,6 +24210,8 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
@@ -24250,6 +24366,8 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
@@ -24954,6 +25072,7 @@
           "T:packages/api-client/test/live-data.test.ts:f1e30808fd87:1",
           "T:packages/api-client/test/live-data.test.ts:f9bc731774c2:1",
           "T:packages/api-client/test/live-data.test.ts:ffacf95f9b45:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/postgres.test.ts:0567cd29ccfc:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -31014,6 +31133,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
@@ -31085,6 +31205,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/questionnaire-configuration.test.ts:e9f6d524ede6:1"
@@ -31163,6 +31285,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -31489,7 +31613,10 @@
         "contract": [],
         "integration": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
         "e2e": [],
-        "related": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
+        "related": [
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/backend/lifecycle.test.ts:38630c8da84b:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -31683,6 +31810,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
@@ -31759,6 +31887,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/questionnaire-configuration.test.ts:e9f6d524ede6:1"
@@ -31837,6 +31967,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -32168,7 +32300,10 @@
         "contract": [],
         "integration": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
         "e2e": [],
-        "related": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
+        "related": [
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/backend/lifecycle.test.ts:38630c8da84b:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -32421,6 +32556,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/lifecycle.test.ts:38630c8da84b:1",
@@ -32497,7 +32634,10 @@
         "contract": [],
         "integration": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
         "e2e": [],
-        "related": ["T:tests/backend/lifecycle.test.ts:38630c8da84b:1"],
+        "related": [
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/backend/lifecycle.test.ts:38630c8da84b:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -32569,6 +32709,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/questionnaire-configuration.test.ts:e9f6d524ede6:1"
@@ -34079,6 +34221,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/rep-workflows.test.ts:e907c4ab9a65:1",
@@ -34443,6 +34587,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/rep-workflows.test.ts:e907c4ab9a65:1",
@@ -42648,6 +42794,67 @@
       ]
     },
     {
+      "id": "configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+      "apps": [],
+      "service": null,
+      "kind": "configuration",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 117,
+        "endLine": 117,
+        "fingerprint": "8adf4a9744d918398cb410f36907cae738de289d2405afbd5b416b1aa5a5b1e4"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:configuration:infra/railway/preproduction/retained-backup.mts:8adf4a9744d9:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "configuration:infra/railway/staging/backup.mts:3f8cfc9fa460:1",
       "apps": [],
       "service": null,
@@ -45396,8 +45603,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 655,
-        "endLine": 655,
+        "line": 678,
+        "endLine": 678,
         "fingerprint": "e279d3fffaa8ab30b1bbd4615b777dd2d220b6702a1affbcc1d16d84174436c9"
       },
       "endpoints": [],
@@ -45419,7 +45626,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -45452,8 +45662,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 422,
-        "endLine": 426,
+        "line": 445,
+        "endLine": 449,
         "fingerprint": "ca35211ef6e89a65077720417c4e9e566b1515159a79c656048c99fb273e234e"
       },
       "endpoints": [],
@@ -45475,7 +45685,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -45508,8 +45721,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 655,
-        "endLine": 655,
+        "line": 678,
+        "endLine": 678,
         "fingerprint": "20944f0c41b6e0aae97287692d6a5a0ba3525bce15540f2d4022423b85023cb8"
       },
       "endpoints": [],
@@ -45531,7 +45744,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -45564,8 +45780,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 425,
-        "endLine": 425,
+        "line": 448,
+        "endLine": 448,
         "fingerprint": "f6aaed8ca74e43b2ec9130e7c6dbcdda8d17c0bd0871d67d9ca0083eb7b2a8f0"
       },
       "endpoints": [],
@@ -45587,7 +45803,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -47875,8 +48094,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 203,
-        "endLine": 203,
+        "line": 204,
+        "endLine": 204,
         "fingerprint": "f6fd922583151b494262655250ab66a9f04f424152847d4f935854c553f29855"
       },
       "endpoints": [],
@@ -47898,7 +48117,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -47933,8 +48154,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 156,
-        "endLine": 156,
+        "line": 157,
+        "endLine": 157,
         "fingerprint": "7628f072d31d67be8dfbf2d29688a5a6c75534c95706905456aeffc36c788678"
       },
       "endpoints": [],
@@ -47956,7 +48177,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -47991,8 +48214,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 144,
-        "endLine": 144,
+        "line": 145,
+        "endLine": 145,
         "fingerprint": "e71f7fd0772c5996026ef04e3c7524ba1dd3d144a6a8e9dd8ae7048f46785edf"
       },
       "endpoints": [],
@@ -48014,7 +48237,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48049,8 +48274,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 103,
-        "endLine": 103,
+        "line": 104,
+        "endLine": 104,
         "fingerprint": "0ec3f442130cf6b5ee256a7680a0830e2c0e2c2d5d4712ac8305def9cfad39c9"
       },
       "endpoints": [],
@@ -48072,7 +48297,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48107,8 +48334,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 179,
-        "endLine": 179,
+        "line": 180,
+        "endLine": 180,
         "fingerprint": "2b88a8806aea4c34bbdd3ed14f3595ae8657b47692170a1d2357680cff551b0f"
       },
       "endpoints": [],
@@ -48130,7 +48357,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48165,8 +48394,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 31,
-        "endLine": 31,
+        "line": 32,
+        "endLine": 32,
         "fingerprint": "bb981baa374e7cf9fd872fdeefac7480fc80b9a60802872810f00aba0bc5233e"
       },
       "endpoints": [],
@@ -48188,7 +48417,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48223,8 +48454,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 204,
-        "endLine": 205,
+        "line": 205,
+        "endLine": 206,
         "fingerprint": "207b0be5d60dbfefa225eb8f85c8dd215e62a85288eb3b9fc9727ed16bff4459"
       },
       "endpoints": [],
@@ -48246,7 +48477,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48281,8 +48514,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 163,
-        "endLine": 163,
+        "line": 164,
+        "endLine": 164,
         "fingerprint": "fcb9d2be2c8f1543f7bb053a03cc03d6a5945b6f6af28ab330f6a20c94bf58a2"
       },
       "endpoints": [],
@@ -48304,7 +48537,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48339,8 +48574,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 159,
-        "endLine": 159,
+        "line": 160,
+        "endLine": 160,
         "fingerprint": "504ea193657c79ed7dd4af828b89ede186422fdf3500695909e69a6e985a7b08"
       },
       "endpoints": [],
@@ -48362,7 +48597,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48397,8 +48634,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 48,
-        "endLine": 48,
+        "line": 49,
+        "endLine": 49,
         "fingerprint": "d738cd030b2663b8b0a43752cd9591a7a2ba70a692c3fa31e611868f3cdcba37"
       },
       "endpoints": [],
@@ -48420,7 +48657,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48455,8 +48694,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 68,
-        "endLine": 68,
+        "line": 69,
+        "endLine": 69,
         "fingerprint": "41c274efe2058f8524b075ecf89fd2e8a8267ae6babc0f0bcf1311309569ab98"
       },
       "endpoints": [],
@@ -48478,7 +48717,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48513,8 +48754,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 116,
-        "endLine": 116,
+        "line": 117,
+        "endLine": 117,
         "fingerprint": "da42ef3f942a29c18b775b576b6005974d366f77d65b4acce6acdc8d30750aa5"
       },
       "endpoints": [],
@@ -48536,7 +48777,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48571,8 +48814,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 172,
-        "endLine": 172,
+        "line": 173,
+        "endLine": 173,
         "fingerprint": "d65f669d31f45a5483f1fb03766b2c5bbce311c89c1f9b26a9a4f87a0877c1ca"
       },
       "endpoints": [],
@@ -48594,7 +48837,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48629,8 +48874,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 73,
-        "endLine": 74,
+        "line": 74,
+        "endLine": 75,
         "fingerprint": "a0ce428be88b4c41c5bb46b871874e8d58737355c55cf8ddaf0d64b3040c5de1"
       },
       "endpoints": [],
@@ -48638,7 +48883,7 @@
         "status": "UNRESOLVED_OR_NOT_APPLICABLE",
         "controls": [],
         "roles": [],
-        "evidence": ["apps/admin-web/src/server/api.ts:73-74"]
+        "evidence": ["apps/admin-web/src/server/api.ts:74-75"]
       },
       "persistence": {
         "status": "UNRESOLVED_OR_NO_WRITE",
@@ -48652,7 +48897,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48687,8 +48934,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 36,
-        "endLine": 36,
+        "line": 37,
+        "endLine": 37,
         "fingerprint": "6fc69574f024f8bf8a21717a5aa21f6ec42fe75b167bda6947af0ebce0ef872d"
       },
       "endpoints": [],
@@ -48710,7 +48957,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48745,8 +48994,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 201,
-        "endLine": 202,
+        "line": 202,
+        "endLine": 203,
         "fingerprint": "a07faa65ea895354d9e6b9ea6e50c1e7e210c09394e07e1c611ead808cee973b"
       },
       "endpoints": [],
@@ -48768,7 +49017,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48803,8 +49054,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 143,
-        "endLine": 144,
+        "line": 144,
+        "endLine": 145,
         "fingerprint": "3c53d30bdc9acf3ee691f56780e38356f82ae51262db5df300baf8a278f5968b"
       },
       "endpoints": [],
@@ -48826,7 +49077,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48861,8 +49114,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 74,
-        "endLine": 74,
+        "line": 75,
+        "endLine": 75,
         "fingerprint": "432e0f186e59c90d722b07203699195434d99f6ea86a7bb1c460536d5c7af29a"
       },
       "endpoints": [],
@@ -48884,7 +49137,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48919,8 +49174,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 147,
-        "endLine": 147,
+        "line": 148,
+        "endLine": 148,
         "fingerprint": "e4f365b8cad18df8b9bcca68e031de4cff96e5d916b66b6401a3d26ef740dca5"
       },
       "endpoints": [],
@@ -48942,7 +49197,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -48977,8 +49234,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 121,
-        "endLine": 121,
+        "line": 122,
+        "endLine": 122,
         "fingerprint": "423fbaa6cc59606fe7b7ccac2e8774ce349d2a63e8ca3bd825fd800f3d78ccee"
       },
       "endpoints": [],
@@ -49000,7 +49257,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -49383,8 +49642,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 118,
-        "endLine": 118,
+        "line": 120,
+        "endLine": 120,
         "fingerprint": "3cc35eb82cd2762ddf897b9ddc51225e1a6e5880cf96bbb0c115ed9c201051c0"
       },
       "endpoints": [],
@@ -49436,8 +49695,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 183,
-        "endLine": 183,
+        "line": 185,
+        "endLine": 185,
         "fingerprint": "3cc35eb82cd2762ddf897b9ddc51225e1a6e5880cf96bbb0c115ed9c201051c0"
       },
       "endpoints": [],
@@ -49489,8 +49748,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 212,
-        "endLine": 214,
+        "line": 214,
+        "endLine": 216,
         "fingerprint": "52d47aee2471e40acad9705096e7199893228dee526a5cee7949f904de66dc1a"
       },
       "endpoints": [],
@@ -49542,8 +49801,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 193,
-        "endLine": 193,
+        "line": 195,
+        "endLine": 195,
         "fingerprint": "5f2a66be460383d38feb85a5b26f79b29ae4d06f5d1f67196165aa8e9841df5b"
       },
       "endpoints": [],
@@ -49595,8 +49854,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 198,
-        "endLine": 198,
+        "line": 200,
+        "endLine": 200,
         "fingerprint": "5f2a66be460383d38feb85a5b26f79b29ae4d06f5d1f67196165aa8e9841df5b"
       },
       "endpoints": [],
@@ -49648,8 +49907,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 213,
-        "endLine": 213,
+        "line": 215,
+        "endLine": 215,
         "fingerprint": "9713b4fdd2e0f241b097d083d143754e1ef68d8383d665df0cf2a026d32cd34f"
       },
       "endpoints": [],
@@ -49701,8 +49960,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 217,
-        "endLine": 217,
+        "line": 219,
+        "endLine": 219,
         "fingerprint": "ba950bc51a87a33467786c7dde236c24343171e38e3b683fa192a75f84b80ccc"
       },
       "endpoints": [],
@@ -49754,8 +50013,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/quote-editor.ts",
-        "line": 91,
-        "endLine": 91,
+        "line": 92,
+        "endLine": 92,
         "fingerprint": "22a235b93fd5ffc6920e217b32bb602a3bd200cdcf4a3c275e760eae4944c8e1"
       },
       "endpoints": [],
@@ -49860,8 +50119,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/quote-editor.ts",
-        "line": 112,
-        "endLine": 112,
+        "line": 113,
+        "endLine": 113,
         "fingerprint": "a156ec381be0096147344cbebf0938165f238a9b188a364e8f470acd731c045a"
       },
       "endpoints": [],
@@ -50134,8 +50393,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 293,
-        "endLine": 293,
+        "line": 316,
+        "endLine": 316,
         "fingerprint": "c5580bbf62103a0fc80f7e20db65cef7b9beb8d4be6f74339646e1ef8d73e9b2"
       },
       "endpoints": [],
@@ -50157,7 +50416,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50190,8 +50452,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 860,
-        "endLine": 869,
+        "line": 889,
+        "endLine": 898,
         "fingerprint": "66784cc37e21a3a5e51eb57e9dea35fbb73b853f76b094f0897820df5826cce3"
       },
       "endpoints": [
@@ -50214,11 +50476,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -50237,11 +50499,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -50275,8 +50542,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 296,
-        "endLine": 299,
+        "line": 319,
+        "endLine": 322,
         "fingerprint": "2122e81415ec51772dc288a0197cf7eae1b0a97ddadb3fc358ba714245a304d4"
       },
       "endpoints": [],
@@ -50298,7 +50565,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50331,8 +50601,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 814,
-        "endLine": 814,
+        "line": 843,
+        "endLine": 843,
         "fingerprint": "00cea166a2388c7a61a84b5a9b6c7997b668c7ab6d84051d6bad804c6935e855"
       },
       "endpoints": [],
@@ -50354,7 +50624,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50387,8 +50660,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 430,
-        "endLine": 432,
+        "line": 453,
+        "endLine": 455,
         "fingerprint": "55a892f84ceff666a2f4dcc828e1793229f6e05ab3de46007c9b4c2725c5c07f"
       },
       "endpoints": [],
@@ -50410,7 +50683,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50443,8 +50719,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 658,
-        "endLine": 660,
+        "line": 681,
+        "endLine": 683,
         "fingerprint": "55a892f84ceff666a2f4dcc828e1793229f6e05ab3de46007c9b4c2725c5c07f"
       },
       "endpoints": [],
@@ -50466,7 +50742,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50499,8 +50778,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 820,
-        "endLine": 821,
+        "line": 849,
+        "endLine": 850,
         "fingerprint": "e6b09a75736b1316fbfa514a7498c7fac90c6f29ce1b7174740439f6833a292b"
       },
       "endpoints": [
@@ -50523,11 +50802,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -50546,11 +50825,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -50584,8 +50868,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 528,
-        "endLine": 537,
+        "line": 551,
+        "endLine": 560,
         "fingerprint": "b3b38e85bb443528ba4a59f4d81a744c935308dba020725788150c11a08ecfed"
       },
       "endpoints": [],
@@ -50607,7 +50891,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50640,8 +50927,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 566,
-        "endLine": 566,
+        "line": 589,
+        "endLine": 589,
         "fingerprint": "98eb11e7fa10546b58042a10ef1ff3a8154472e0e09530782d5f7e995f193925"
       },
       "endpoints": [],
@@ -50663,7 +50950,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50696,8 +50986,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 819,
-        "endLine": 822,
+        "line": 848,
+        "endLine": 851,
         "fingerprint": "368ada6a752c8ab3d1e9fb9d6f4a456cf3df38c1ac2d1ae81f305ba9d8cd8b62"
       },
       "endpoints": [
@@ -50720,11 +51010,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -50743,11 +51033,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -50781,8 +51076,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 553,
-        "endLine": 553,
+        "line": 576,
+        "endLine": 576,
         "fingerprint": "58dd84af00bed6f29ac0005703cea93b9c9be58142a9dea005cc45599c32b8f5"
       },
       "endpoints": [],
@@ -50804,7 +51099,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50830,6 +51128,96 @@
       "remainingGaps": []
     },
     {
+      "id": "failure-state:apps/admin-web/src/server/workspace.ts:abe792f334c9:1",
+      "apps": ["admin"],
+      "service": "crm",
+      "kind": "failure-state",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/workspace.ts",
+        "line": 281,
+        "endLine": 285,
+        "fingerprint": "b46b584a9448c7215ac8621d178560bd42dbc9abdd9c1f6208dd03ced9602923"
+      },
+      "endpoints": [
+        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
+        {
+          "method": "GET",
+          "path": "/v1/crm/configuration",
+          "service": "crm",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": [
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
+        ]
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": ["T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"],
+        "e2e": [
+          "T:tests/admin/e2e.ts:27fc2aae5f10:1",
+          "T:tests/admin/e2e.ts:7c5f9557ba97:1",
+          "T:tests/admin/e2e.ts:a2a97a674cd0:1"
+        ],
+        "related": [
+          "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/e2e.ts:27fc2aae5f10:1",
+          "T:tests/admin/e2e.ts:7c5f9557ba97:1",
+          "T:tests/admin/e2e.ts:a2a97a674cd0:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
+          "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:apps/admin-web/src/server/workspace.ts:abe792f334c9:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:apps/admin-web/src/server/workspace.ts:abe792f334c9:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:apps/admin-web/src/server/workspace.ts:abe792f334c9:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "failure-state:apps/admin-web/src/server/workspace.ts:ad74f959d816:1",
       "apps": ["admin"],
       "service": null,
@@ -50837,8 +51225,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 176,
-        "endLine": 176,
+        "line": 183,
+        "endLine": 183,
         "fingerprint": "bf43e87b5a86428b99103df7576366fdaa81a82342ba254787d78433eb71b2a4"
       },
       "endpoints": [],
@@ -50860,7 +51248,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -50893,8 +51284,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 181,
-        "endLine": 181,
+        "line": 188,
+        "endLine": 188,
         "fingerprint": "2508936c843580088fa9c8eea47a28b3501223e039efe1562f432c788c1f1e51"
       },
       "endpoints": [],
@@ -50916,7 +51307,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -62180,6 +62574,329 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:infra/identity/verify.mts:e0da627d05bd:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-entry.mts",
+        "line": 4,
+        "endLine": 19,
+        "fingerprint": "784b2b08c1103d381ad99f4f5ba4ca76ba55a59852c81ecd9e641cda32b4ae98"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-entry.mts:59a1338c67a0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_REVIEW_BLOCKED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": [
+        "No source-reference test mapping discovered; required tests remain planned, not executed."
+      ]
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 62,
+        "endLine": 62,
+        "fingerprint": "5e9d9459e1ef1467d02af7d4e46909695cbcbfa79beed2303b307a0d9f845a05"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:552b2ef8e7d1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 61,
+        "endLine": 63,
+        "fingerprint": "b61e40dae23c70858b80aa5a5b4450cc2035c9c0b3041b3e888292d7a81bb2d9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:6903bc36ccf1:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 196,
+        "endLine": 196,
+        "fingerprint": "c9761b82690af4bba30a7396103e800dd90e2672dea4b3fdfef3fbce991e47f9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/backup-storage.mts:c6bf27e5e41c:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+      "apps": [],
+      "service": null,
+      "kind": "failure-state",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 343,
+        "endLine": 345,
+        "fingerprint": "007c460150a93a7acb563e478e09a0a81989c74d2ddacd24ed8e770bac2c856d"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:infra/railway/preproduction/retained-backup.mts:e24d91840c1c:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -82268,6 +82985,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -87557,8 +88276,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 105,
-        "endLine": 108,
+        "line": 107,
+        "endLine": 110,
         "fingerprint": "dd50e771481d3bc35d8060ccc435d69679390e8966aed9f35aba874c28c15230"
       },
       "endpoints": [],
@@ -87610,8 +88329,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 113,
-        "endLine": 113,
+        "line": 115,
+        "endLine": 115,
         "fingerprint": "6a6a5e5fe4643390c0a16d06dc56932453382feef00ba0d759686e1f1c6c89b6"
       },
       "endpoints": [],
@@ -87663,8 +88382,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 38,
-        "endLine": 38,
+        "line": 40,
+        "endLine": 40,
         "fingerprint": "12e57f80abcbc8598e90fcf10bcb4b05ce57a5b4b4116a2c8fb3b31bf76e3f6a"
       },
       "endpoints": [],
@@ -87716,8 +88435,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 854,
-        "endLine": 854,
+        "line": 883,
+        "endLine": 883,
         "fingerprint": "bcf859db81970264a695648be039aeb9899c230bb907642665d1281fe6bb5c0a"
       },
       "endpoints": [],
@@ -87739,7 +88458,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -87772,8 +88494,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 236,
-        "endLine": 236,
+        "line": 243,
+        "endLine": 243,
         "fingerprint": "813ce1461478eb4f660e6ac0914cd5e7a4d46172c1fe08e77ad37b2819496bda"
       },
       "endpoints": [],
@@ -87795,7 +88517,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -87828,8 +88553,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 573,
-        "endLine": 573,
+        "line": 596,
+        "endLine": 596,
         "fingerprint": "e69d0223e65b53fa6fe7d2bdf1d7f14e1a55e695ac0218b832baa315096de970"
       },
       "endpoints": [
@@ -87852,11 +88577,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -87875,11 +88600,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -87913,8 +88643,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 574,
-        "endLine": 574,
+        "line": 597,
+        "endLine": 597,
         "fingerprint": "20714a3e4524c42fafadca45a41c64544afb6638531b00382198b1aaf709c6f2"
       },
       "endpoints": [
@@ -87937,11 +88667,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -87960,11 +88690,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -87998,8 +88733,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 580,
-        "endLine": 580,
+        "line": 603,
+        "endLine": 603,
         "fingerprint": "cea4fa3b647da3aa6c297aecdefb058eabdf3c0e500d047b87324e6732fe90b0"
       },
       "endpoints": [
@@ -88022,11 +88757,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88045,11 +88780,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88083,8 +88823,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 583,
-        "endLine": 593,
+        "line": 606,
+        "endLine": 616,
         "fingerprint": "971c5b08b405506750e2d73b9859b1502d5d4325a1a75e66a555c4d5604c437b"
       },
       "endpoints": [
@@ -88107,11 +88847,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88130,11 +88870,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88168,8 +88913,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 605,
-        "endLine": 621,
+        "line": 628,
+        "endLine": 644,
         "fingerprint": "d8a3af12f1275b5e034ba76836b1a772c9c6e7ad099868261b2f37d242320fcb"
       },
       "endpoints": [
@@ -88192,11 +88937,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88215,11 +88960,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88253,8 +89003,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 636,
-        "endLine": 636,
+        "line": 659,
+        "endLine": 659,
         "fingerprint": "320612c4490cef38df933dcc9905b7eaf1d2297e414ff603bdcce4f21f48ea3a"
       },
       "endpoints": [
@@ -88277,11 +89027,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88300,11 +89050,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88338,8 +89093,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 640,
-        "endLine": 646,
+        "line": 663,
+        "endLine": 669,
         "fingerprint": "bb7d6c5ef0d60896b5b58e6c8b88035a157687942eeb9721b6fece72e252ee4e"
       },
       "endpoints": [
@@ -88362,11 +89117,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88385,11 +89140,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88423,8 +89183,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 652,
-        "endLine": 652,
+        "line": 675,
+        "endLine": 675,
         "fingerprint": "688207e94f9c74b6dfe8b00e747f3bb67d1297620142d534c34681c73d523c64"
       },
       "endpoints": [
@@ -88447,11 +89207,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88470,11 +89230,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88508,8 +89273,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 653,
-        "endLine": 661,
+        "line": 676,
+        "endLine": 684,
         "fingerprint": "e37aab382bef6bbba8164af036fa7d8c8f4e8c60166998aa1afff155f3923694"
       },
       "endpoints": [],
@@ -88531,7 +89296,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -88564,8 +89332,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 735,
-        "endLine": 743,
+        "line": 758,
+        "endLine": 766,
         "fingerprint": "8a1550a9ea7e11bfe90111131677b9bd96f8d6b0224e832879a6e028bfb18c15"
       },
       "endpoints": [
@@ -88588,11 +89356,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88611,11 +89379,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88649,8 +89422,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 282,
-        "endLine": 282,
+        "line": 305,
+        "endLine": 305,
         "fingerprint": "8e8407c1c8a8efeeff6e45c1dc5c02ae551e2b8396090cc3d7d92e17c2bdefd5"
       },
       "endpoints": [
@@ -88673,11 +89446,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88696,11 +89469,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88734,8 +89512,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 753,
-        "endLine": 775,
+        "line": 776,
+        "endLine": 798,
         "fingerprint": "7a2efd277debfc08aecd5214b463a998e4f59a71776929a73eae3b1911516f48"
       },
       "endpoints": [
@@ -88758,11 +89536,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88781,11 +89559,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88819,8 +89602,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 800,
-        "endLine": 800,
+        "line": 825,
+        "endLine": 825,
         "fingerprint": "48e34b2d4a62d87908b9fea969200dd50bde0ad33116e43c68dfee4ce73e578c"
       },
       "endpoints": [
@@ -88843,11 +89626,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88866,11 +89649,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88904,8 +89692,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 360,
-        "endLine": 360,
+        "line": 383,
+        "endLine": 383,
         "fingerprint": "2b9a3ac6b6c6e17a75f35ce768478bace5e2417c678462560f051734a7befa28"
       },
       "endpoints": [
@@ -88928,11 +89716,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -88951,11 +89739,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -88989,8 +89782,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 362,
-        "endLine": 362,
+        "line": 385,
+        "endLine": 385,
         "fingerprint": "5e0a98c8de88bd7a0438858505dc0f971e11bdaa4dd4d524c1415c0ebd597f84"
       },
       "endpoints": [
@@ -89013,11 +89806,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89036,11 +89829,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89074,8 +89872,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 364,
-        "endLine": 367,
+        "line": 387,
+        "endLine": 390,
         "fingerprint": "0dd0d330d10b65f86f70e065c6bc709212dd1772d26f0c8fc6b839a9e3d04fc4"
       },
       "endpoints": [
@@ -89098,11 +89896,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89121,11 +89919,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89159,8 +89962,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 420,
-        "endLine": 433,
+        "line": 443,
+        "endLine": 456,
         "fingerprint": "308095d08a2c6fe90e663e871a592eee474de4afcdcab1aba3d60159fc112669"
       },
       "endpoints": [],
@@ -89182,7 +89985,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -89215,8 +90021,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 475,
-        "endLine": 475,
+        "line": 498,
+        "endLine": 498,
         "fingerprint": "f6e60c1f46ad237d855f19bd361b11db0f30360e960c87b0364e0cbf060f625c"
       },
       "endpoints": [
@@ -89239,11 +90045,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89262,11 +90068,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89300,8 +90111,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 488,
-        "endLine": 495,
+        "line": 511,
+        "endLine": 518,
         "fingerprint": "1c23e6f8087a537809bf97a033b2d8e22316c0f96ba9ff7f93fbeb35ee871d5f"
       },
       "endpoints": [
@@ -89324,11 +90135,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89347,11 +90158,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89385,8 +90201,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 497,
-        "endLine": 513,
+        "line": 520,
+        "endLine": 536,
         "fingerprint": "5efc3d75afd3d8f5a8a3cb255c969acb3d391ede3c31ee92bf132fd8b88a9f61"
       },
       "endpoints": [
@@ -89409,11 +90225,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89432,11 +90248,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89470,8 +90291,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 285,
-        "endLine": 334,
+        "line": 308,
+        "endLine": 357,
         "fingerprint": "31814f64a3720a79443da831534c5bdf924cf0e82a5a219ad1d65fab3b3a9ee2"
       },
       "endpoints": [
@@ -89494,11 +90315,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89517,11 +90338,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89555,8 +90381,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 210,
-        "endLine": 213,
+        "line": 217,
+        "endLine": 220,
         "fingerprint": "8caef01bd5cbe879d8826cad3c3060e7426f2145af716a644628091d2ebe2bd2"
       },
       "endpoints": [],
@@ -89578,7 +90404,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -89611,8 +90440,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 855,
-        "endLine": 855,
+        "line": 884,
+        "endLine": 884,
         "fingerprint": "ca09e6a452ffe5751247ab2dc5682c1b80ce0eb97653f62649187e2dc9b02072"
       },
       "endpoints": [],
@@ -89634,7 +90463,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -89667,8 +90499,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 406,
-        "endLine": 412,
+        "line": 429,
+        "endLine": 435,
         "fingerprint": "31fa4a66d52eabc4bd44325197b5816a2b17a98a66001a4b889d9a431c73d064"
       },
       "endpoints": [
@@ -89691,11 +90523,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "persistence": {
@@ -89714,11 +90546,16 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1",
           "T:tests/backend/sprint03-regressions.test.ts:a42a1cb9f911:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -89752,8 +90589,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 180,
-        "endLine": 180,
+        "line": 187,
+        "endLine": 187,
         "fingerprint": "510e423f8f1e258c13207e199fee9d2118675b72dc5b79690655d86e4cd67da5"
       },
       "endpoints": [],
@@ -89775,7 +90612,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -89808,8 +90648,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 856,
-        "endLine": 856,
+        "line": 885,
+        "endLine": 885,
         "fingerprint": "7a6b3f532c625004626411871b7119bf4c9f212fe764dda5060ec2a7d95cac6c"
       },
       "endpoints": [],
@@ -89831,7 +90671,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -92155,6 +92998,8 @@
         "e2e": [],
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
           "T:tests/backend/http-response-semantics.test.ts:954fa8ab7a01:1",
           "T:tests/backend/pr-repair-security.test.ts:766aea1e3463:1",
@@ -92235,6 +93080,8 @@
         "e2e": ["T:tests/admin/e2e.ts:27fc2aae5f10:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
@@ -93119,6 +93966,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -93263,6 +94111,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -93469,6 +94318,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -107322,6 +108172,8 @@
         ],
         "e2e": ["T:tests/admin/e2e.ts:4c9463062329:1", "T:tests/admin/e2e.ts:a2a97a674cd0:1"],
         "related": [
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:c1ca662a0ddc:1",
           "T:tests/admin/e2e.ts:4c9463062329:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/admin/release-gaps.test.ts:85e491b3b680:1",
@@ -107879,8 +108731,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 53,
-        "endLine": 53,
+        "line": 55,
+        "endLine": 55,
         "fingerprint": "4298194025a996e66e1473ecb51f7ea2de06a6c702331adadde65ff9ee4baa4f"
       },
       "endpoints": [
@@ -107921,7 +108773,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107954,8 +108809,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 42,
-        "endLine": 42,
+        "line": 43,
+        "endLine": 43,
         "fingerprint": "86e721b52aecf87f186e31e134658bb28bbb9d26d00b0ebd66cc0dd6d044f5cd"
       },
       "endpoints": [],
@@ -107977,7 +108832,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108010,8 +108868,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 38,
-        "endLine": 38,
+        "line": 39,
+        "endLine": 39,
         "fingerprint": "c97875f0d13998bdb501920a3b26648342597ec3fac20b633efefd2db2e3d54b"
       },
       "endpoints": [
@@ -108052,7 +108910,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108085,8 +108946,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 54,
-        "endLine": 54,
+        "line": 56,
+        "endLine": 56,
         "fingerprint": "e7f11a391e14934e36bb44c381e2f78520012148a597deb5770e719d0b084cc8"
       },
       "endpoints": [
@@ -108127,7 +108988,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108160,8 +109024,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 58,
-        "endLine": 58,
+        "line": 60,
+        "endLine": 60,
         "fingerprint": "b28861a83839819b96c783aace77f3b258106a4e7a4d4fa907514ea4e5b1de1b"
       },
       "endpoints": [
@@ -108214,7 +109078,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108247,8 +109114,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 43,
-        "endLine": 43,
+        "line": 44,
+        "endLine": 44,
         "fingerprint": "b25a3933baf6dbe9e7d1c69e62fbd626709956f196fb009a5fdd5f89abde1133"
       },
       "endpoints": [
@@ -108295,7 +109162,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108328,8 +109198,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 37,
-        "endLine": 37,
+        "line": 38,
+        "endLine": 38,
         "fingerprint": "ba01d8920dabc3d6bee6c79ea040c180f0295a32a58ea668c77d3ebc76d8f409"
       },
       "endpoints": [
@@ -108406,7 +109276,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108439,8 +109312,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 56,
-        "endLine": 56,
+        "line": 58,
+        "endLine": 58,
         "fingerprint": "7dac654ea3c804ed5db7ed14fedd5da2699aa0f30c94bfe7e0642d6119939b8b"
       },
       "endpoints": [
@@ -108487,7 +109360,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108520,8 +109396,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 60,
-        "endLine": 60,
+        "line": 62,
+        "endLine": 62,
         "fingerprint": "02a9b5eafc8912db72703817d7a651771caa6c33c1ed94844913a789d643dfb6"
       },
       "endpoints": [
@@ -108556,7 +109432,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108589,8 +109468,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 59,
-        "endLine": 59,
+        "line": 61,
+        "endLine": 61,
         "fingerprint": "f37c9c461dbdf634696f42f643ec32828ecfa59c0b3e48712637fa3642f74ab3"
       },
       "endpoints": [
@@ -108625,7 +109504,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108658,8 +109540,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 49,
-        "endLine": 49,
+        "line": 50,
+        "endLine": 50,
         "fingerprint": "3a19254d82a9cd359948233d877deb96e0d25c4ce5e5f8feccf0b186f0dba540"
       },
       "endpoints": [
@@ -108706,7 +109588,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108739,8 +109624,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 55,
-        "endLine": 55,
+        "line": 57,
+        "endLine": 57,
         "fingerprint": "968df2b33a46affab02910d258c22bfdab88f2798386599e7e8988722f38b031"
       },
       "endpoints": [
@@ -108817,7 +109702,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108850,8 +109738,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 52,
-        "endLine": 52,
+        "line": 53,
+        "endLine": 53,
         "fingerprint": "1b370c4a73f47e38523963eed06795b004683e6cb56961e69c7ff0019e148ed3"
       },
       "endpoints": [
@@ -108916,7 +109804,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108949,8 +109840,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 46,
-        "endLine": 46,
+        "line": 47,
+        "endLine": 47,
         "fingerprint": "89b1b96c88b00cd8c0a1f067d9a14c2fe59dbf730b3050077c96b89e0f77c757"
       },
       "endpoints": [
@@ -108991,7 +109882,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109024,8 +109918,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 39,
-        "endLine": 39,
+        "line": 40,
+        "endLine": 40,
         "fingerprint": "2b9720751098076d75fd5792bd67502b8a416dd92bb2475a4da4d40ab529d88e"
       },
       "endpoints": [
@@ -109102,7 +109996,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109135,8 +110032,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 45,
-        "endLine": 45,
+        "line": 46,
+        "endLine": 46,
         "fingerprint": "053991b9c28bf071e8cc05d74e9eb6df9a2b8200f730e9af92095df6aeb4b71c"
       },
       "endpoints": [
@@ -109165,7 +110062,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109198,8 +110098,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 41,
-        "endLine": 41,
+        "line": 42,
+        "endLine": 42,
         "fingerprint": "c7a63f8c2dd55f32269b254241bd85cd96dfb47c11436a8b5262534031fe6b2e"
       },
       "endpoints": [],
@@ -109221,7 +110121,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109254,8 +110157,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 51,
-        "endLine": 51,
+        "line": 52,
+        "endLine": 52,
         "fingerprint": "1f47e18ca9f7c6e774c4f2a4930daed2f4a8bfe6f809bba2ef162275187a3e3a"
       },
       "endpoints": [
@@ -109302,7 +110205,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109335,8 +110241,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 50,
-        "endLine": 50,
+        "line": 51,
+        "endLine": 51,
         "fingerprint": "cbe0a1d701341b9d8d9d57eb867bbdb5d797f43d75831d44998d61b55ad14826"
       },
       "endpoints": [
@@ -109377,7 +110283,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109403,6 +110312,84 @@
       "remainingGaps": []
     },
     {
+      "id": "route:admin:server:serviceRequests",
+      "apps": ["admin"],
+      "service": null,
+      "kind": "route",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/workspace.ts",
+        "line": 54,
+        "endLine": 54,
+        "fingerprint": "500212f6dd3ee0c34e59fabed8e051ff7f1f53138abc55171ee879ad1e846666"
+      },
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/sales/service-requests",
+          "service": "sales",
+          "resolution": "source-bound"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/sales/service-requests/:id",
+          "service": "sales",
+          "resolution": "source-bound"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/sales/service-requests/:id/review",
+          "service": "sales",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:36098ac8798a:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:route:admin:server:serviceRequests",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:route:admin:server:serviceRequests",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:route:admin:server:serviceRequests",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "SOURCE_TRACE_BOUND_IMPLEMENTATION_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "route:admin:server:settings",
       "apps": ["admin"],
       "service": null,
@@ -109410,8 +110397,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 40,
-        "endLine": 40,
+        "line": 41,
+        "endLine": 41,
         "fingerprint": "4c0dc561211924d1aaf1c8e8241daa5e60309ad5191f962015ff9c779aa26dbe"
       },
       "endpoints": [
@@ -109446,7 +110433,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109479,8 +110469,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 48,
-        "endLine": 48,
+        "line": 49,
+        "endLine": 49,
         "fingerprint": "814521613053bc4dd643e254348a4b5c02e8e349fa2dbdc350ec814163eec92a"
       },
       "endpoints": [
@@ -109527,7 +110517,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109560,8 +110553,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 57,
-        "endLine": 57,
+        "line": 59,
+        "endLine": 59,
         "fingerprint": "4d011e8f6b591a93714b74e584caad39cbaa0d0d98f6351195276af5cd3c7070"
       },
       "endpoints": [
@@ -109608,7 +110601,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109641,8 +110637,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 44,
-        "endLine": 44,
+        "line": 45,
+        "endLine": 45,
         "fingerprint": "c277ba318078cc9855f46ddbc4030e14794ec5e422df9ceff4bcdc385c90f4d4"
       },
       "endpoints": [
@@ -109677,7 +110673,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -109710,8 +110709,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 47,
-        "endLine": 47,
+        "line": 48,
+        "endLine": 48,
         "fingerprint": "86ad1dacc5c19dafcf703746901bb996b22ee7b8fd2c9f66242c00a2625e4394"
       },
       "endpoints": [
@@ -109776,7 +110775,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -112966,6 +113968,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -113101,6 +114105,7 @@
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
         ],
         "related": [
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1"
@@ -113268,6 +114273,10 @@
         "related": [
           "T:packages/api-client/test/client.test.ts:13916a15d464:1",
           "T:packages/api-client/test/client.test.ts:ef9b4a454056:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
           "T:tests/backend/gateway-input-errors.test.ts:90fd58ba0f81:1",
@@ -113752,6 +114761,7 @@
         ],
         "related": [
           "T:packages/api-client/test/client.test.ts:7e8b0fad56cc:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/e2e.ts:27fc2aae5f10:1",
           "T:tests/admin/e2e.ts:7c5f9557ba97:1",
           "T:tests/admin/e2e.ts:a2a97a674cd0:1",
@@ -114138,6 +115148,8 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
           "T:tests/architecture/infra-helpers.test.mts:8cd6fcf463b6:1",
           "T:tests/backend/pr-repair-security.test.ts:790f286965e9:1",
           "T:tests/backend/sprint03-regressions.test.ts:758165ccfb6c:1",
@@ -119507,8 +120519,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/api.ts",
-        "line": 114,
-        "endLine": 114,
+        "line": 115,
+        "endLine": 115,
         "fingerprint": "f0a8023d644fe4b72216a4eacbee0b697ea1965bcc3c796e391219f01cc1ca32"
       },
       "endpoints": [],
@@ -119517,8 +120529,8 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:85-108"
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:86-109"
         ]
       },
       "persistence": {
@@ -119533,7 +120545,9 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:317f4bd27d26:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
           "T:tests/admin/admin.test.ts:507c52290579:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
           "T:tests/admin/admin.test.ts:dc64d25757b9:1",
           "T:tests/admin/admin.test.ts:ea364c836a87:1"
         ],
@@ -119568,8 +120582,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/forms.ts",
-        "line": 204,
-        "endLine": 207,
+        "line": 206,
+        "endLine": 209,
         "fingerprint": "b7c58f7c612d76ca9de370fadc6178ea6a8c7e4ba9c3ad63eb61cd35436a09ca"
       },
       "endpoints": [],
@@ -119614,6 +120628,198 @@
       "remainingGaps": []
     },
     {
+      "id": "search-filter:apps/admin-web/src/server/operations.ts:819dd6d75d4c:1",
+      "apps": ["admin"],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/operations.ts",
+        "line": 66,
+        "endLine": 66,
+        "fingerprint": "3bfd0b592d1c8a6a4f1666f79e1d00ba69c15afe1fcaf1e2a2eeebce576e5c9b"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:1969cc63af03:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:bc647c96d316:1",
+          "T:tests/admin/admin.test.ts:bd20e9b3d896:1",
+          "T:tests/admin/admin.test.ts:c1ca662a0ddc:1",
+          "T:tests/admin/release-gaps.test.ts:58dfbe081e68:1",
+          "T:tests/admin/release-gaps.test.ts:85e491b3b680:1",
+          "T:tests/admin/release-gaps.test.ts:b7ed03374b40:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:apps/admin-web/src/server/operations.ts:819dd6d75d4c:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:apps/admin-web/src/server/operations.ts:819dd6d75d4c:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:apps/admin-web/src/server/operations.ts:819dd6d75d4c:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:apps/admin-web/src/server/operations.ts:ba78c7234f3b:1",
+      "apps": ["admin"],
+      "service": "delivery",
+      "kind": "search-filter",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/operations.ts",
+        "line": 239,
+        "endLine": 241,
+        "fingerprint": "07a5b9abcd0cfe715b3c453dc8740edc8f60d48f528a98a7d45266f390c0015f"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:1969cc63af03:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:bc647c96d316:1",
+          "T:tests/admin/admin.test.ts:bd20e9b3d896:1",
+          "T:tests/admin/admin.test.ts:c1ca662a0ddc:1",
+          "T:tests/admin/release-gaps.test.ts:58dfbe081e68:1",
+          "T:tests/admin/release-gaps.test.ts:85e491b3b680:1",
+          "T:tests/admin/release-gaps.test.ts:b7ed03374b40:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:apps/admin-web/src/server/operations.ts:ba78c7234f3b:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:apps/admin-web/src/server/operations.ts:ba78c7234f3b:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:apps/admin-web/src/server/operations.ts:ba78c7234f3b:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:apps/admin-web/src/server/operations.ts:f7451d6b6e4a:1",
+      "apps": ["admin"],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "server",
+      "source": {
+        "path": "apps/admin-web/src/server/operations.ts",
+        "line": 66,
+        "endLine": 66,
+        "fingerprint": "129e5e108a6c03d3dc58b86305ba1e154fe606d7ec85d309ffcd4fa02ede29f9"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [],
+        "e2e": [],
+        "related": [
+          "T:tests/admin/admin.test.ts:1969cc63af03:1",
+          "T:tests/admin/admin.test.ts:31e0f8029725:1",
+          "T:tests/admin/admin.test.ts:8107776fe490:1",
+          "T:tests/admin/admin.test.ts:bc647c96d316:1",
+          "T:tests/admin/admin.test.ts:bd20e9b3d896:1",
+          "T:tests/admin/admin.test.ts:c1ca662a0ddc:1",
+          "T:tests/admin/release-gaps.test.ts:58dfbe081e68:1",
+          "T:tests/admin/release-gaps.test.ts:85e491b3b680:1",
+          "T:tests/admin/release-gaps.test.ts:b7ed03374b40:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:apps/admin-web/src/server/operations.ts:f7451d6b6e4a:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:apps/admin-web/src/server/operations.ts:f7451d6b6e4a:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:apps/admin-web/src/server/operations.ts:f7451d6b6e4a:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
       "id": "search-filter:apps/admin-web/src/server/workspace.ts:260124b53274:1",
       "apps": ["admin"],
       "service": null,
@@ -119621,8 +120827,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 354,
-        "endLine": 354,
+        "line": 377,
+        "endLine": 377,
         "fingerprint": "05e44729542556fca279ddc958c01080aac5409b171ae2f17043d0d196641353"
       },
       "endpoints": [],
@@ -119644,7 +120850,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -119677,8 +120886,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 388,
-        "endLine": 388,
+        "line": 411,
+        "endLine": 411,
         "fingerprint": "7901da8feb7562459e98f7a82a552dab53555011382d9980796957444981daeb"
       },
       "endpoints": [],
@@ -119700,7 +120909,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -119733,8 +120945,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 147,
-        "endLine": 157,
+        "line": 154,
+        "endLine": 164,
         "fingerprint": "33b6cb654c223f356cd379bc7ec57388495a73cef5e49f082ea833bae44659c1"
       },
       "endpoints": [],
@@ -119756,7 +120968,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -119789,8 +121004,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 349,
-        "endLine": 349,
+        "line": 372,
+        "endLine": 372,
         "fingerprint": "bcbd74801800e9a59924dd23241d9f57f976e44223efd3bb263606d6a1cc0f0b"
       },
       "endpoints": [],
@@ -119812,7 +121027,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -119845,8 +121063,8 @@
       "mode": "server",
       "source": {
         "path": "apps/admin-web/src/server/workspace.ts",
-        "line": 147,
-        "endLine": 170,
+        "line": 154,
+        "endLine": 177,
         "fingerprint": "eed087eddda7bc90c9e731a5af00e71317487c82009059b563da7613c73e4a80"
       },
       "endpoints": [],
@@ -119868,7 +121086,10 @@
         "e2e": [],
         "related": [
           "T:tests/admin/admin.test.ts:36098ac8798a:1",
-          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1"
+          "T:tests/admin/admin.test.ts:592366810442:1",
+          "T:tests/admin/admin.test.ts:c22ac66c3dbd:1",
+          "T:tests/admin/release-gaps.test.ts:794d78b3a066:1",
+          "T:tests/admin/release-gaps.test.ts:f64f4490df77:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -126668,6 +127889,136 @@
         },
         {
           "id": "PLANNED:e2e:search-filter:infra/identity/verify.mts:74843bb63855:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+      "apps": [],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/backup-storage.mts",
+        "line": 108,
+        "endLine": 108,
+        "fingerprint": "b835772844a8485ac538734add01934b6da724552205ea0e84779cc69df92429"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:41afe3d4fb7b:1",
+          "T:tests/backend/retained-backup.test.ts:65b4112b9893:1",
+          "T:tests/backend/retained-backup.test.ts:84d2694571c4:1",
+          "T:tests/backend/retained-backup.test.ts:851f8284f1a1:1",
+          "T:tests/backend/retained-backup.test.ts:9eedd90cef19:1",
+          "T:tests/backend/retained-backup.test.ts:c7229ecf1087:1",
+          "T:tests/backend/retained-backup.test.ts:dab5047ca55f:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:infra/railway/preproduction/backup-storage.mts:d2541e6cc642:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "observedImplementation": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "executionStatus": "NOT_INDIVIDUALLY_VERIFIED",
+      "remainingGaps": []
+    },
+    {
+      "id": "search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+      "apps": [],
+      "service": null,
+      "kind": "search-filter",
+      "mode": "backend",
+      "source": {
+        "path": "infra/railway/preproduction/retained-backup.mts",
+        "line": 158,
+        "endLine": 158,
+        "fingerprint": "8431a726c7afb840c039518e6cc17e8b056eca75046a7bf7b1497fcf407f0914"
+      },
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistence": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "candidateTests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "e2e": [],
+        "related": [
+          "T:tests/backend/retained-backup.test.ts:4501e5415f0a:1",
+          "T:tests/backend/retained-backup.test.ts:622960ace225:1",
+          "T:tests/backend/retained-backup.test.ts:b3070043c0d1:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:search-filter:infra/railway/preproduction/retained-backup.mts:b69eeee5e4a0:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }

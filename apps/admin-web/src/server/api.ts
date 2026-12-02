@@ -14,6 +14,7 @@ export const paths = {
   'service-requests': '/v1/sales/service-requests',
   routes: '/v1/sales/routes',
   quotes: '/v1/sales/quotes',
+  serviceRequests: '/v1/sales/service-requests',
   approvals: '/v1/sales/quote-discount-approvals',
   contracts: '/v1/sales/contracts',
   projects: '/v1/delivery/projects',
