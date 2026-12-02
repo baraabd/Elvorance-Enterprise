@@ -175,6 +175,7 @@ export const titles: Record<Resource, string> = {
   visits: 'الزيارات',
   tasks: 'المهام',
   opportunities: 'الفرص',
+  'service-requests': 'طلبات الخدمة',
   routes: 'مسارات الزيارات',
   quotes: 'عروض الأسعار',
   serviceRequests: 'طلبات الخدمات',
@@ -345,6 +346,7 @@ export function recordOperations(resource: Resource, row: Row): Operation[] {
         : row.status !== 'accepted'
           ? [command('revise', 'إنشاء مراجعة للعرض')]
           : [];
+    case 'service-requests':
     case 'serviceRequests':
       return row.status === 'submitted' || row.status === 'in_review'
         ? [
@@ -432,8 +434,11 @@ export function nestedProjectOperations(row: Row): Operation[] {
       method: 'PATCH',
       path: `${base}/milestones/${segment(String(value.id))}`,
       versioned: true,
-      fields: [text('title', 'عنوان المرحلة', 3, 300), date('dueOn', 'موعد المرحلة', false)],
-      defaults: { title: value.title, dueOn: value.dueOn ?? null },
+      fields: [
+        { ...text('milestoneTitle', 'عنوان المرحلة', 3, 300), default: value.title },
+        { ...date('milestoneDueOn', 'موعد المرحلة', false), default: value.dueOn },
+      ],
+      prepare: (input) => ({ title: input.milestoneTitle, dueOn: input.milestoneDueOn }),
     });
     result.push({
       id: `milestone-${String(value.id)}`,
