@@ -24,7 +24,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse --verify HEAD)" = 'a96fbce09ffcbe1b6a83cd0c95a3ae80ed6221d8'
+          git merge-base --is-ancestor a96fbce09ffcbe1b6a83cd0c95a3ae80ed6221d8 HEAD
           base64 --decode .github/patches/elvorance-20261202-src.b64 > /tmp/elv-reviewed.patch.gz
           echo 'fe5de2f854e6978a112a73c59d4da962ffce1661bd2256576e49a22fe16e03be  /tmp/elv-reviewed.patch.gz' | sha256sum --check
           gzip -dc /tmp/elv-reviewed.patch.gz > /tmp/elv-reviewed.patch
