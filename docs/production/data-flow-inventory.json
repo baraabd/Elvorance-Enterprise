@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "656c66105392c47f65f02bc357eeb7ab52a93b8d0d77774c0e3e482eff15dbcf",
+  "sourceDigest": "dace10c4666b062fa15555c7539f7db25af8104ee4bc628065af951af9ed839f",
   "trustBoundaries": [
     {
       "id": "TB1",
@@ -397,7 +397,7 @@
         "status": "UNRESOLVED_OR_NOT_APPLICABLE",
         "controls": [],
         "roles": [],
-        "evidence": ["apps/admin-web/src/server/api.ts:59-61"]
+        "evidence": ["apps/admin-web/src/server/api.ts:60-62"]
       },
       "tables": [],
       "events": [],
@@ -501,11 +501,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -600,11 +600,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -637,11 +637,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -712,11 +712,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -7840,7 +7840,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -7964,7 +7964,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8126,7 +8126,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8239,7 +8239,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8352,7 +8352,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8469,7 +8469,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8586,7 +8586,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8703,7 +8703,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8820,7 +8820,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -8937,7 +8937,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9054,7 +9054,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9195,7 +9195,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9317,7 +9317,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9437,7 +9437,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9557,7 +9557,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9696,7 +9696,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9813,7 +9813,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -9930,7 +9930,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10071,7 +10071,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10241,7 +10241,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10350,7 +10350,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10463,7 +10463,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10576,7 +10576,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10685,7 +10685,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10794,7 +10794,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -10911,7 +10911,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11059,7 +11059,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11168,7 +11168,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11285,7 +11285,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11402,7 +11402,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11519,7 +11519,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11636,7 +11636,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11753,7 +11753,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11870,7 +11870,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -11987,7 +11987,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12104,7 +12104,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12223,7 +12223,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12364,7 +12364,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12550,7 +12550,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12671,7 +12671,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12792,7 +12792,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -12913,7 +12913,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13032,7 +13032,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13151,7 +13151,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13270,7 +13270,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13389,7 +13389,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13508,7 +13508,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13627,7 +13627,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13746,7 +13746,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -13983,7 +13983,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14153,7 +14153,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14270,7 +14270,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14387,7 +14387,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14504,7 +14504,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14669,7 +14669,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14783,7 +14783,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -14921,7 +14921,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -15041,7 +15041,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -15160,7 +15160,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -15279,7 +15279,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -15398,7 +15398,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -15517,7 +15517,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -21288,7 +21288,7 @@
       "tables": ["service_requests"],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-route:sales:backend:GET /v1/service-requests/:id",
@@ -21866,7 +21866,7 @@
       "tables": ["service_requests"],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-route:sales:backend:HEAD /v1/service-requests/:id",
@@ -22698,7 +22698,7 @@
       "tables": ["service_requests"],
       "events": ["sales.service_request_created.v1"],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-route:sales:backend:POST /v1/service-requests/:id/cancel",
@@ -23479,11 +23479,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -23516,11 +23516,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -23553,11 +23553,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -23590,11 +23590,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -23811,7 +23811,7 @@
           },
           {
             "path": "infra/railway/staging/target.mts",
-            "sha256": "62cc954942a63ac3df128c911d6c218190124ab51ec4f155d5f33a697a96335c"
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
           },
           {
             "path": "packages/service-kit/src/auth.ts",
@@ -28003,11 +28003,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28040,11 +28040,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28077,11 +28077,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28114,11 +28114,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28151,11 +28151,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28188,11 +28188,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28225,11 +28225,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28262,48 +28262,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
-        ]
-      },
-      "tables": [],
-      "events": [],
-      "sourceTrace": null,
-      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
-    },
-    {
-      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:18",
-      "source": "apps/admin-web/src/server/workspace.ts",
-      "mode": "server",
-      "owner": null,
-      "endpoints": [
-        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
-        {
-          "method": "GET",
-          "path": "/v1/crm/configuration",
-          "service": "crm",
-          "resolution": "literal"
-        },
-        {
-          "method": "GET",
-          "path": "/v1/identity/tenant",
-          "service": "identity",
-          "resolution": "literal"
-        }
-      ],
-      "authorization": {
-        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
-        "controls": [],
-        "roles": [],
-        "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28336,11 +28299,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28373,11 +28336,85 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
+        ]
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:20",
+      "source": "apps/admin-web/src/server/workspace.ts",
+      "mode": "server",
+      "owner": null,
+      "endpoints": [
+        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
+        {
+          "method": "GET",
+          "path": "/v1/crm/configuration",
+          "service": "crm",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": [
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
+        ]
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:21",
+      "source": "apps/admin-web/src/server/workspace.ts",
+      "mode": "server",
+      "owner": null,
+      "endpoints": [
+        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
+        {
+          "method": "GET",
+          "path": "/v1/crm/configuration",
+          "service": "crm",
+          "resolution": "literal"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/identity/tenant",
+          "service": "identity",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": [
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28410,11 +28447,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28447,11 +28484,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28484,48 +28521,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
-        ]
-      },
-      "tables": [],
-      "events": [],
-      "sourceTrace": null,
-      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
-    },
-    {
-      "featureId": "handler:apps/admin-web/src/server/workspace.ts:1f7e625eadae:6",
-      "source": "apps/admin-web/src/server/workspace.ts",
-      "mode": "server",
-      "owner": null,
-      "endpoints": [
-        { "method": "GET", "path": "/v1/crm/catalog", "service": "crm", "resolution": "literal" },
-        {
-          "method": "GET",
-          "path": "/v1/crm/configuration",
-          "service": "crm",
-          "resolution": "literal"
-        },
-        {
-          "method": "GET",
-          "path": "/v1/identity/tenant",
-          "service": "identity",
-          "resolution": "literal"
-        }
-      ],
-      "authorization": {
-        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
-        "controls": [],
-        "roles": [],
-        "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28558,11 +28558,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28595,11 +28595,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28632,11 +28632,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28669,11 +28669,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -28706,11 +28706,11 @@
         "controls": [],
         "roles": [],
         "evidence": [
-          "apps/admin-web/src/server/api.ts:132-166",
-          "apps/admin-web/src/server/api.ts:167-174",
-          "apps/admin-web/src/server/api.ts:175-191",
-          "apps/admin-web/src/server/api.ts:72-76",
-          "apps/admin-web/src/server/api.ts:77-84"
+          "apps/admin-web/src/server/api.ts:133-167",
+          "apps/admin-web/src/server/api.ts:168-175",
+          "apps/admin-web/src/server/api.ts:176-192",
+          "apps/admin-web/src/server/api.ts:73-77",
+          "apps/admin-web/src/server/api.ts:78-85"
         ]
       },
       "tables": [],
@@ -32459,19 +32459,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -32518,37 +32518,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/quote-discount-approvals/:id/decision",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/discount-routes.ts",
-              "line": 42,
-              "endLine": 46,
-              "fingerprint": "bd1d173f7acbd9946ee78300261891bed9bb94bc44067a2049321a7af575fe67"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireRole"],
-              "roles": ["admin"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/discounts.ts:122-161",
-                "services/sales/src/transport/discount-routes.ts:42-46"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["discount_approvals", "quotes"],
-              "events": ["sales.discount_approval_decided.v1"],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/discounts.ts:122-161"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:GET /v1/quotes/:id",
             "owningService": "sales",
             "source": {
@@ -32576,6 +32545,37 @@
               "evidence": [
                 "services/sales/src/application/quotes.ts:31-35",
                 "services/sales/src/transport/routes.ts:171-189"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/quote-discount-approvals/:id/decision",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/discount-routes.ts",
+              "line": 42,
+              "endLine": 46,
+              "fingerprint": "bd1d173f7acbd9946ee78300261891bed9bb94bc44067a2049321a7af575fe67"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireRole"],
+              "roles": ["admin"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/discounts.ts:122-161",
+                "services/sales/src/transport/discount-routes.ts:42-46"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["discount_approvals", "quotes"],
+              "events": ["sales.discount_approval_decided.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/discounts.ts:122-161"
               ]
             }
           }
@@ -32626,15 +32626,15 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/quote-editor.ts",
@@ -32642,7 +32642,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/crm/src/transport/discovery-routes.ts",
@@ -32781,19 +32781,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/routes.ts",
@@ -32946,19 +32946,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/communications/src/transport/conversation-routes.ts",
@@ -33003,40 +33003,6 @@
             }
           },
           {
-            "routeId": "api-route:communications:backend:POST /v1/conversations",
-            "owningService": "communications",
-            "source": {
-              "path": "services/communications/src/transport/conversation-routes.ts",
-              "line": 29,
-              "endLine": 45,
-              "fingerprint": "d168c4d7c7d9bc62ffabc0319da78d403ff4cd6cb196eae94b46c2374e3b3de6"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireRole"],
-              "roles": ["admin", "client", "rep", "support"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/communications/src/application/conversations.ts:120-156",
-                "services/communications/src/application/conversations.ts:25-39",
-                "services/communications/src/application/conversations.ts:41-78",
-                "services/communications/src/transport/conversation-routes.ts:29-45"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["conversations"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/communications/src/application/conversations.ts:120-156"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:communications:backend:GET /v1/conversations/:id/messages",
             "owningService": "communications",
             "source": {
@@ -33068,6 +33034,40 @@
                 "services/communications/src/application/conversations.ts:202-240",
                 "services/communications/src/application/conversations.ts:79-89",
                 "services/communications/src/transport/conversation-routes.ts:46-57"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:communications:backend:POST /v1/conversations",
+            "owningService": "communications",
+            "source": {
+              "path": "services/communications/src/transport/conversation-routes.ts",
+              "line": 29,
+              "endLine": 45,
+              "fingerprint": "d168c4d7c7d9bc62ffabc0319da78d403ff4cd6cb196eae94b46c2374e3b3de6"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireRole"],
+              "roles": ["admin", "client", "rep", "support"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/communications/src/application/conversations.ts:120-156",
+                "services/communications/src/application/conversations.ts:25-39",
+                "services/communications/src/application/conversations.ts:41-78",
+                "services/communications/src/transport/conversation-routes.ts:29-45"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["conversations"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/communications/src/application/conversations.ts:120-156"
               ]
             }
           },
@@ -33196,19 +33196,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -33278,42 +33278,6 @@
             }
           },
           {
-            "routeId": "api-route:crm:backend:POST /v1/customers",
-            "owningService": "crm",
-            "source": {
-              "path": "services/crm/src/transport/routes.ts",
-              "line": 54,
-              "endLine": 64,
-              "fingerprint": "917585b676bdfce3a97a34d5e1b8ed773d77437d0fc945fc08bb0478389b10d8"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireOwner", "requireRole"],
-              "roles": ["admin", "client", "delivery", "finance", "rep", "support"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/crm/src/application/customers.ts:17-30",
-                "services/crm/src/application/customers.ts:31-41",
-                "services/crm/src/application/customers.ts:42-68",
-                "services/crm/src/transport/routes.ts:54-64"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["customers", "regions"],
-              "events": ["crm.customer_created.v1"],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/crm/src/application/customers.ts:17-30",
-                "services/crm/src/application/customers.ts:42-68"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:crm:backend:PATCH /v1/customers/:id",
             "owningService": "crm",
             "source": {
@@ -33347,6 +33311,42 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/crm/src/application/customers.ts:17-30",
                 "services/crm/src/application/customers.ts:69-117"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:crm:backend:POST /v1/customers",
+            "owningService": "crm",
+            "source": {
+              "path": "services/crm/src/transport/routes.ts",
+              "line": 54,
+              "endLine": 64,
+              "fingerprint": "917585b676bdfce3a97a34d5e1b8ed773d77437d0fc945fc08bb0478389b10d8"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep", "support"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/crm/src/application/customers.ts:17-30",
+                "services/crm/src/application/customers.ts:31-41",
+                "services/crm/src/application/customers.ts:42-68",
+                "services/crm/src/transport/routes.ts:54-64"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["customers", "regions"],
+              "events": ["crm.customer_created.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/crm/src/application/customers.ts:17-30",
+                "services/crm/src/application/customers.ts:42-68"
               ]
             }
           }
@@ -33433,15 +33433,15 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/reports.ts",
@@ -33449,7 +33449,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -33480,6 +33480,32 @@
         "dynamicEndpointBindings": [],
         "backendPolicies": [
           {
+            "routeId": "api-route:billing:backend:GET /v1/invoices",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 14,
+              "endLine": 21,
+              "fingerprint": "043fd1ee35ce82c7ce1f80b1819b2f1088434b180394e585d839be8461d81029"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["actorScopes"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/pagination.ts:32-44",
+                "services/billing/src/transport/routes.ts:14-21"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["invoices"],
+              "events": [],
+              "evidence": ["services/billing/src/transport/routes.ts:14-21"]
+            }
+          },
+          {
             "routeId": "api-route:crm:backend:GET /v1/customers",
             "owningService": "crm",
             "source": {
@@ -33507,67 +33533,55 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/visits",
-            "owningService": "sales",
+            "routeId": "api-route:delivery:backend:GET /v1/projects",
+            "owningService": "delivery",
             "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 45,
-              "endLine": 57,
-              "fingerprint": "8ecd3c1cb60695bbd51db3ac4c4362f9cd6c0089f5797dc56bcb7000476dae2d"
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 21,
+              "endLine": 28,
+              "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes", "requireRole"],
-              "roles": ["admin", "client", "delivery", "finance", "rep"],
+              "controls": ["actorScopes"],
+              "roles": [],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/routes.ts:45-57"
+                "services/delivery/src/transport/routes.ts:21-28"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["table"],
+              "tables": ["projects"],
               "events": [],
-              "evidence": [
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/routes.ts:45-57"
-              ]
+              "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/tasks",
+            "routeId": "api-route:sales:backend:GET /v1/contracts",
             "owningService": "sales",
             "source": {
-              "path": "services/sales/src/transport/rep-work-routes.ts",
-              "line": 29,
-              "endLine": 40,
-              "fingerprint": "af502f707a471880140832882ba98d2c6d4f99bd6c6f2d5017f28314e84486bd"
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 281,
+              "endLine": 291,
+              "fingerprint": "5197daeadb1b1553163487ffbae65d7bbaf32d945dfdd409e5d52eabfdb9e4c6"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes", "requireRole"],
-              "roles": ["admin", "client", "delivery", "finance", "rep"],
+              "controls": ["actorScopes"],
+              "roles": [],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/rep-work-routes.ts:29-40"
+                "services/sales/src/transport/routes.ts:281-291"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["table"],
+              "tables": ["contracts"],
               "events": [],
-              "evidence": [
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/rep-work-routes.ts:29-40"
-              ]
+              "evidence": ["services/sales/src/transport/routes.ts:281-291"]
             }
           },
           {
@@ -33603,33 +33617,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/quotes",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 154,
-              "endLine": 170,
-              "fingerprint": "5e75a03175320b1b02f405f2b4b2eadc6e379be357f474063da131e208edf1a9"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/transport/routes.ts:154-170"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["quotes"],
-              "events": [],
-              "evidence": ["services/sales/src/transport/routes.ts:154-170"]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:GET /v1/quote-discount-approvals",
             "owningService": "sales",
             "source": {
@@ -33662,13 +33649,13 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/contracts",
+            "routeId": "api-route:sales:backend:GET /v1/quotes",
             "owningService": "sales",
             "source": {
               "path": "services/sales/src/transport/routes.ts",
-              "line": 281,
-              "endLine": 291,
-              "fingerprint": "5197daeadb1b1553163487ffbae65d7bbaf32d945dfdd409e5d52eabfdb9e4c6"
+              "line": 154,
+              "endLine": 170,
+              "fingerprint": "5e75a03175320b1b02f405f2b4b2eadc6e379be357f474063da131e208edf1a9"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -33677,66 +33664,79 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/transport/routes.ts:281-291"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/transport/routes.ts:154-170"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["contracts"],
+              "tables": ["quotes"],
               "events": [],
-              "evidence": ["services/sales/src/transport/routes.ts:281-291"]
+              "evidence": ["services/sales/src/transport/routes.ts:154-170"]
             }
           },
           {
-            "routeId": "api-route:delivery:backend:GET /v1/projects",
-            "owningService": "delivery",
+            "routeId": "api-route:sales:backend:GET /v1/tasks",
+            "owningService": "sales",
             "source": {
-              "path": "services/delivery/src/transport/routes.ts",
-              "line": 21,
-              "endLine": 28,
-              "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
+              "path": "services/sales/src/transport/rep-work-routes.ts",
+              "line": 29,
+              "endLine": 40,
+              "fingerprint": "af502f707a471880140832882ba98d2c6d4f99bd6c6f2d5017f28314e84486bd"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
+              "controls": ["actorScopes", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:21-28"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/rep-work-routes.ts:29-40"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["projects"],
+              "tables": ["table"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
+              "evidence": [
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/rep-work-routes.ts:29-40"
+              ]
             }
           },
           {
-            "routeId": "api-route:billing:backend:GET /v1/invoices",
-            "owningService": "billing",
+            "routeId": "api-route:sales:backend:GET /v1/visits",
+            "owningService": "sales",
             "source": {
-              "path": "services/billing/src/transport/routes.ts",
-              "line": 14,
-              "endLine": 21,
-              "fingerprint": "043fd1ee35ce82c7ce1f80b1819b2f1088434b180394e585d839be8461d81029"
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 45,
+              "endLine": 57,
+              "fingerprint": "8ecd3c1cb60695bbd51db3ac4c4362f9cd6c0089f5797dc56bcb7000476dae2d"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
+              "controls": ["actorScopes", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/billing/src/transport/routes.ts:14-21"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/routes.ts:45-57"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["invoices"],
+              "tables": ["table"],
               "events": [],
-              "evidence": ["services/billing/src/transport/routes.ts:14-21"]
+              "evidence": [
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/routes.ts:45-57"
+              ]
             }
           }
         ],
@@ -33792,19 +33792,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -33978,19 +33978,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
@@ -34098,19 +34098,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -34231,19 +34231,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -34321,43 +34321,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/opportunities",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/rep-work-routes.ts",
-              "line": 53,
-              "endLine": 69,
-              "fingerprint": "c6685d0d5a0f1d2fc3d8ea75d2bd505adaa0c14a72c5f2e76494b40bc9a10ef2"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
-              "roles": ["admin", "client", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:15-18",
-                "services/sales/src/application/assignment.ts:19-51",
-                "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/opportunities.ts:81-103",
-                "services/sales/src/transport/rep-work-routes.ts:53-69"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["contracts", "opportunities"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/opportunities.ts:16-80",
-                "services/sales/src/application/opportunities.ts:81-103"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:PATCH /v1/opportunities/:id",
             "owningService": "sales",
             "source": {
@@ -34393,6 +34356,43 @@
                 "services/sales/src/application/assignment.ts:70-81",
                 "services/sales/src/application/opportunities.ts:104-147",
                 "services/sales/src/application/opportunities.ts:16-80"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/opportunities",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/rep-work-routes.ts",
+              "line": 53,
+              "endLine": 69,
+              "fingerprint": "c6685d0d5a0f1d2fc3d8ea75d2bd505adaa0c14a72c5f2e76494b40bc9a10ef2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:15-18",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/assignment.ts:52-69",
+                "services/sales/src/application/opportunities.ts:81-103",
+                "services/sales/src/transport/rep-work-routes.ts:53-69"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contracts", "opportunities"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/opportunities.ts:16-80",
+                "services/sales/src/application/opportunities.ts:81-103"
               ]
             }
           }
@@ -34475,23 +34475,23 @@
       "sourceTrace": {
         "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
         "category": "view-read",
-        "rationale": "The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
+        "rationale": "The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reconciled main evidence: The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned.",
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/delivery/src/transport/routes.ts",
@@ -34559,13 +34559,13 @@
             }
           },
           {
-            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones",
+            "routeId": "api-route:delivery:backend:PATCH /v1/projects/:id",
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 50,
-              "endLine": 54,
-              "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
+              "line": 34,
+              "endLine": 38,
+              "fingerprint": "04083e7006e93c1271ee804a8d543664c8c957d3d12eb013b133d8c326f56c3d"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -34577,9 +34577,9 @@
                 "packages/service-kit/src/auth.ts:149-161",
                 "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/project-metadata.ts:13-69",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:23-55",
-                "services/delivery/src/transport/routes.ts:50-54"
+                "services/delivery/src/transport/routes.ts:34-38"
               ]
             },
             "persistenceEvent": {
@@ -34588,19 +34588,54 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:23-55"
+                "services/delivery/src/application/project-metadata.ts:13-69",
+                "services/delivery/src/application/projects.ts:18-22"
               ]
             }
           },
           {
-            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "routeId": "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId",
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 55,
-              "endLine": 65,
-              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+              "line": 39,
+              "endLine": 49,
+              "fingerprint": "0f518c642d9ddbf1c7ed1595896665059c67cbb5eb677c6d6677cc974c1c5c54"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/project-metadata.ts:13-69",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:39-49"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/project-metadata.ts:13-69",
+                "services/delivery/src/application/projects.ts:18-22"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -34613,18 +34648,18 @@
                 "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:56-106",
-                "services/delivery/src/transport/routes.ts:55-65"
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
               "tables": ["projects"],
-              "events": [],
+              "events": ["delivery.project_completed.v1"],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:56-106"
+                "services/delivery/src/application/projects.ts:264-299"
               ]
             }
           },
@@ -34699,13 +34734,13 @@
             }
           },
           {
-            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones",
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 93,
-              "endLine": 97,
-              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+              "line": 50,
+              "endLine": 54,
+              "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -34718,43 +34753,8 @@
                 "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:264-299",
-                "services/delivery/src/transport/routes.ts:93-97"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["projects"],
-              "events": ["delivery.project_completed.v1"],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/application/projects.ts:264-299"
-              ]
-            }
-          },
-          {
-            "routeId": "api-route:delivery:backend:PATCH /v1/projects/:id",
-            "owningService": "delivery",
-            "source": {
-              "path": "services/delivery/src/transport/routes.ts",
-              "line": 34,
-              "endLine": 38,
-              "fingerprint": "04083e7006e93c1271ee804a8d543664c8c957d3d12eb013b133d8c326f56c3d"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireOwner", "requireRole"],
-              "roles": ["admin", "client", "delivery", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/project-metadata.ts:13-69",
-                "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:34-38"
+                "services/delivery/src/application/projects.ts:23-55",
+                "services/delivery/src/transport/routes.ts:50-54"
               ]
             },
             "persistenceEvent": {
@@ -34763,19 +34763,19 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/project-metadata.ts:13-69",
-                "services/delivery/src/application/projects.ts:18-22"
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:23-55"
               ]
             }
           },
           {
-            "routeId": "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId",
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
             "owningService": "delivery",
             "source": {
               "path": "services/delivery/src/transport/routes.ts",
-              "line": 39,
-              "endLine": 49,
-              "fingerprint": "0f518c642d9ddbf1c7ed1595896665059c67cbb5eb677c6d6677cc974c1c5c54"
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -34787,9 +34787,9 @@
                 "packages/service-kit/src/auth.ts:149-161",
                 "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/project-metadata.ts:13-69",
                 "services/delivery/src/application/projects.ts:18-22",
-                "services/delivery/src/transport/routes.ts:39-49"
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
               ]
             },
             "persistenceEvent": {
@@ -34798,8 +34798,8 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/delivery/src/application/project-metadata.ts:13-69",
-                "services/delivery/src/application/projects.ts:18-22"
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
               ]
             }
           }
@@ -34874,15 +34874,15 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/quote-editor.ts",
@@ -34890,7 +34890,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/discount-routes.ts",
@@ -34963,42 +34963,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/quotes",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 190,
-              "endLine": 205,
-              "fingerprint": "29c947de5c8e3a85129f67d834005db9d06757ec4779fab2692581a8ffa23cff"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeQuoteAssignment", "requireOwner", "requireRole"],
-              "roles": ["admin", "client", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/quotes.ts:45-66",
-                "services/sales/src/application/quotes.ts:67-100",
-                "services/sales/src/application/visits.ts:21-25",
-                "services/sales/src/transport/routes.ts:190-205"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["quotes", "visits"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/quotes.ts:67-100",
-                "services/sales/src/application/visits.ts:21-25"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:PATCH /v1/quotes/:id",
             "owningService": "sales",
             "source": {
@@ -35035,38 +34999,76 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/quotes/:id/send",
+            "routeId": "api-route:sales:backend:POST /v1/quotes",
             "owningService": "sales",
             "source": {
               "path": "services/sales/src/transport/routes.ts",
-              "line": 252,
-              "endLine": 274,
-              "fingerprint": "b0235fd1f1cd775a4c31c0cfa079c8ba59decbde3c404a91f313d2db4e027933"
+              "line": 190,
+              "endLine": 205,
+              "fingerprint": "29c947de5c8e3a85129f67d834005db9d06757ec4779fab2692581a8ffa23cff"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeQuoteAssignment", "requireRole"],
+              "controls": ["authorizeQuoteAssignment", "requireOwner", "requireRole"],
               "roles": ["admin", "client", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/quotes.ts:177-218",
-                "services/sales/src/application/quotes.ts:22-30",
-                "services/sales/src/application/quotes.ts:31-35",
                 "services/sales/src/application/quotes.ts:45-66",
-                "services/sales/src/transport/routes.ts:252-274"
+                "services/sales/src/application/quotes.ts:67-100",
+                "services/sales/src/application/visits.ts:21-25",
+                "services/sales/src/transport/routes.ts:190-205"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["discount_approvals", "quotes"],
-              "events": ["sales.quote_sent.v1"],
+              "tables": ["quotes", "visits"],
+              "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/discounts.ts:40-52",
-                "services/sales/src/application/quotes.ts:177-218",
-                "services/sales/src/application/quotes.ts:31-35"
+                "services/sales/src/application/quotes.ts:67-100",
+                "services/sales/src/application/visits.ts:21-25"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/quotes/:id/discount-approval",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/discount-routes.ts",
+              "line": 24,
+              "endLine": 41,
+              "fingerprint": "f209b1c2d0ca10804b54b70625463077c7ade06f4ba456ba7cbc356acb6e22fb"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:15-18",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/assignment.ts:52-69",
+                "services/sales/src/application/assignment.ts:70-81",
+                "services/sales/src/application/discounts.ts:66-121",
+                "services/sales/src/transport/discount-routes.ts:24-41"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["discount_approvals", "table"],
+              "events": ["sales.discount_approval_requested.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:70-81",
+                "services/sales/src/application/discounts.ts:66-121"
               ]
             }
           },
@@ -35106,40 +35108,38 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/quotes/:id/discount-approval",
+            "routeId": "api-route:sales:backend:POST /v1/quotes/:id/send",
             "owningService": "sales",
             "source": {
-              "path": "services/sales/src/transport/discount-routes.ts",
-              "line": 24,
-              "endLine": 41,
-              "fingerprint": "f209b1c2d0ca10804b54b70625463077c7ade06f4ba456ba7cbc356acb6e22fb"
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 252,
+              "endLine": 274,
+              "fingerprint": "b0235fd1f1cd775a4c31c0cfa079c8ba59decbde3c404a91f313d2db4e027933"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
+              "controls": ["authorizeQuoteAssignment", "requireRole"],
               "roles": ["admin", "client", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:15-18",
-                "services/sales/src/application/assignment.ts:19-51",
-                "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/assignment.ts:70-81",
-                "services/sales/src/application/discounts.ts:66-121",
-                "services/sales/src/transport/discount-routes.ts:24-41"
+                "services/sales/src/application/quotes.ts:177-218",
+                "services/sales/src/application/quotes.ts:22-30",
+                "services/sales/src/application/quotes.ts:31-35",
+                "services/sales/src/application/quotes.ts:45-66",
+                "services/sales/src/transport/routes.ts:252-274"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["discount_approvals", "table"],
-              "events": ["sales.discount_approval_requested.v1"],
+              "tables": ["discount_approvals", "quotes"],
+              "events": ["sales.quote_sent.v1"],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:70-81",
-                "services/sales/src/application/discounts.ts:66-121"
+                "services/sales/src/application/discounts.ts:40-52",
+                "services/sales/src/application/quotes.ts:177-218",
+                "services/sales/src/application/quotes.ts:31-35"
               ]
             }
           }
@@ -35186,23 +35186,23 @@
       "sourceTrace": {
         "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
         "category": "view-read",
-        "rationale": "The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements.",
+        "rationale": "The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reconciled main evidence: The explicit adminRouteTargets entry regions resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned.",
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/crm/src/transport/routes.ts",
@@ -35235,37 +35235,6 @@
             }
           },
           {
-            "routeId": "api-route:crm:backend:POST /v1/regions",
-            "owningService": "crm",
-            "source": {
-              "path": "services/crm/src/transport/routes.ts",
-              "line": 90,
-              "endLine": 94,
-              "fingerprint": "f9266caf3573d4fd9f7fdebd53d0cf91f5b998c0e97117ec6a92630baae09290"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireRole"],
-              "roles": ["admin"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/crm/src/application/customers.ts:143-155",
-                "services/crm/src/transport/routes.ts:90-94"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["regions"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/crm/src/application/customers.ts:143-155"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:crm:backend:PATCH /v1/regions/:id",
             "owningService": "crm",
             "source": {
@@ -35293,6 +35262,37 @@
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
                 "services/crm/src/application/regions.ts:13-42"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:crm:backend:POST /v1/regions",
+            "owningService": "crm",
+            "source": {
+              "path": "services/crm/src/transport/routes.ts",
+              "line": 90,
+              "endLine": 94,
+              "fingerprint": "f9266caf3573d4fd9f7fdebd53d0cf91f5b998c0e97117ec6a92630baae09290"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireRole"],
+              "roles": ["admin"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/crm/src/application/customers.ts:143-155",
+                "services/crm/src/transport/routes.ts:90-94"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["regions"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/crm/src/application/customers.ts:143-155"
               ]
             }
           }
@@ -35379,15 +35379,15 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/reports.ts",
@@ -35395,7 +35395,7 @@
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/billing/src/transport/routes.ts",
@@ -35426,6 +35426,32 @@
         "dynamicEndpointBindings": [],
         "backendPolicies": [
           {
+            "routeId": "api-route:billing:backend:GET /v1/invoices",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 14,
+              "endLine": 21,
+              "fingerprint": "043fd1ee35ce82c7ce1f80b1819b2f1088434b180394e585d839be8461d81029"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["actorScopes"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/pagination.ts:32-44",
+                "services/billing/src/transport/routes.ts:14-21"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["invoices"],
+              "events": [],
+              "evidence": ["services/billing/src/transport/routes.ts:14-21"]
+            }
+          },
+          {
             "routeId": "api-route:crm:backend:GET /v1/customers",
             "owningService": "crm",
             "source": {
@@ -35453,67 +35479,55 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/visits",
-            "owningService": "sales",
+            "routeId": "api-route:delivery:backend:GET /v1/projects",
+            "owningService": "delivery",
             "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 45,
-              "endLine": 57,
-              "fingerprint": "8ecd3c1cb60695bbd51db3ac4c4362f9cd6c0089f5797dc56bcb7000476dae2d"
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 21,
+              "endLine": 28,
+              "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes", "requireRole"],
-              "roles": ["admin", "client", "delivery", "finance", "rep"],
+              "controls": ["actorScopes"],
+              "roles": [],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/routes.ts:45-57"
+                "services/delivery/src/transport/routes.ts:21-28"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["table"],
+              "tables": ["projects"],
               "events": [],
-              "evidence": [
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/routes.ts:45-57"
-              ]
+              "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/tasks",
+            "routeId": "api-route:sales:backend:GET /v1/contracts",
             "owningService": "sales",
             "source": {
-              "path": "services/sales/src/transport/rep-work-routes.ts",
-              "line": 29,
-              "endLine": 40,
-              "fingerprint": "af502f707a471880140832882ba98d2c6d4f99bd6c6f2d5017f28314e84486bd"
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 281,
+              "endLine": 291,
+              "fingerprint": "5197daeadb1b1553163487ffbae65d7bbaf32d945dfdd409e5d52eabfdb9e4c6"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes", "requireRole"],
-              "roles": ["admin", "client", "delivery", "finance", "rep"],
+              "controls": ["actorScopes"],
+              "roles": [],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/rep-work-routes.ts:29-40"
+                "services/sales/src/transport/routes.ts:281-291"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["table"],
+              "tables": ["contracts"],
               "events": [],
-              "evidence": [
-                "services/sales/src/application/assignment.ts:82-99",
-                "services/sales/src/transport/rep-work-routes.ts:29-40"
-              ]
+              "evidence": ["services/sales/src/transport/routes.ts:281-291"]
             }
           },
           {
@@ -35549,33 +35563,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/quotes",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 154,
-              "endLine": 170,
-              "fingerprint": "5e75a03175320b1b02f405f2b4b2eadc6e379be357f474063da131e208edf1a9"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/application/assignment.ts:100-137",
-                "services/sales/src/transport/routes.ts:154-170"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["quotes"],
-              "events": [],
-              "evidence": ["services/sales/src/transport/routes.ts:154-170"]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:GET /v1/quote-discount-approvals",
             "owningService": "sales",
             "source": {
@@ -35608,13 +35595,13 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:GET /v1/contracts",
+            "routeId": "api-route:sales:backend:GET /v1/quotes",
             "owningService": "sales",
             "source": {
               "path": "services/sales/src/transport/routes.ts",
-              "line": 281,
-              "endLine": 291,
-              "fingerprint": "5197daeadb1b1553163487ffbae65d7bbaf32d945dfdd409e5d52eabfdb9e4c6"
+              "line": 154,
+              "endLine": 170,
+              "fingerprint": "5e75a03175320b1b02f405f2b4b2eadc6e379be357f474063da131e208edf1a9"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -35623,66 +35610,79 @@
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/sales/src/transport/routes.ts:281-291"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/transport/routes.ts:154-170"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["contracts"],
+              "tables": ["quotes"],
               "events": [],
-              "evidence": ["services/sales/src/transport/routes.ts:281-291"]
+              "evidence": ["services/sales/src/transport/routes.ts:154-170"]
             }
           },
           {
-            "routeId": "api-route:delivery:backend:GET /v1/projects",
-            "owningService": "delivery",
+            "routeId": "api-route:sales:backend:GET /v1/tasks",
+            "owningService": "sales",
             "source": {
-              "path": "services/delivery/src/transport/routes.ts",
-              "line": 21,
-              "endLine": 28,
-              "fingerprint": "88127d3bbdcda74b165dcc66774994cb6d57b076f8ca9c63abdfcf4382844eff"
+              "path": "services/sales/src/transport/rep-work-routes.ts",
+              "line": 29,
+              "endLine": 40,
+              "fingerprint": "af502f707a471880140832882ba98d2c6d4f99bd6c6f2d5017f28314e84486bd"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
+              "controls": ["actorScopes", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/delivery/src/transport/routes.ts:21-28"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/rep-work-routes.ts:29-40"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["projects"],
+              "tables": ["table"],
               "events": [],
-              "evidence": ["services/delivery/src/transport/routes.ts:21-28"]
+              "evidence": [
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/rep-work-routes.ts:29-40"
+              ]
             }
           },
           {
-            "routeId": "api-route:billing:backend:GET /v1/invoices",
-            "owningService": "billing",
+            "routeId": "api-route:sales:backend:GET /v1/visits",
+            "owningService": "sales",
             "source": {
-              "path": "services/billing/src/transport/routes.ts",
-              "line": 14,
-              "endLine": 21,
-              "fingerprint": "043fd1ee35ce82c7ce1f80b1819b2f1088434b180394e585d839be8461d81029"
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 45,
+              "endLine": 57,
+              "fingerprint": "8ecd3c1cb60695bbd51db3ac4c4362f9cd6c0089f5797dc56bcb7000476dae2d"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["actorScopes"],
-              "roles": [],
+              "controls": ["actorScopes", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep"],
               "evidence": [
                 "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
                 "packages/service-kit/src/pagination.ts:32-44",
-                "services/billing/src/transport/routes.ts:14-21"
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/routes.ts:45-57"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["invoices"],
+              "tables": ["table"],
               "events": [],
-              "evidence": ["services/billing/src/transport/routes.ts:14-21"]
+              "evidence": [
+                "services/sales/src/application/assignment.ts:82-99",
+                "services/sales/src/transport/routes.ts:45-57"
+              ]
             }
           }
         ],
@@ -35720,19 +35720,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
@@ -35821,19 +35821,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -35911,45 +35911,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/routes",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/rep-work-routes.ts",
-              "line": 99,
-              "endLine": 116,
-              "fingerprint": "e0710ceaa25c866a4f613bc8941902bffdbe59711f540f45749d13c03442f23f"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["requireOwner", "requireRole"],
-              "roles": ["admin", "client", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:15-18",
-                "services/sales/src/application/assignment.ts:19-51",
-                "services/sales/src/application/routes.ts:125-137",
-                "services/sales/src/application/routes.ts:19-39",
-                "services/sales/src/application/routes.ts:51-124",
-                "services/sales/src/transport/rep-work-routes.ts:99-116"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["visit_routes", "visits"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/routes.ts:125-137",
-                "services/sales/src/application/routes.ts:19-39",
-                "services/sales/src/application/routes.ts:51-124"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:PATCH /v1/routes/:id",
             "owningService": "sales",
             "source": {
@@ -35987,6 +35948,218 @@
                 "services/sales/src/application/routes.ts:19-39",
                 "services/sales/src/application/routes.ts:40-50",
                 "services/sales/src/application/routes.ts:51-124"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/routes",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/rep-work-routes.ts",
+              "line": 99,
+              "endLine": 116,
+              "fingerprint": "e0710ceaa25c866a4f613bc8941902bffdbe59711f540f45749d13c03442f23f"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:15-18",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/routes.ts:125-137",
+                "services/sales/src/application/routes.ts:19-39",
+                "services/sales/src/application/routes.ts:51-124",
+                "services/sales/src/transport/rep-work-routes.ts:99-116"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["visit_routes", "visits"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/routes.ts:125-137",
+                "services/sales/src/application/routes.ts:19-39",
+                "services/sales/src/application/routes.ts:51-124"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "route:admin:server:service-requests",
+      "source": "apps/admin-web/src/server/workspace.ts",
+      "mode": "server",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/sales/service-requests",
+          "service": "sales",
+          "resolution": "source-bound"
+        },
+        {
+          "method": "GET",
+          "path": "/v1/sales/service-requests/:id",
+          "service": "sales",
+          "resolution": "source-bound"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/sales/service-requests/:id/review",
+          "service": "sales",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "view-read",
+        "rationale": "The service-request screen reads Sales-owned requests and reviews only submitted/in_review records using expectedVersion. It does not expose client-only creation or cancellation. Accepted resolution creates an opportunity atomically under Sales authorization and current CRM assignment checks. This source binding does not claim exhaustive browser or hosted acceptance.",
+        "evidence": [
+          {
+            "path": "apps/admin-web/src/server/api.ts",
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
+          },
+          {
+            "path": "apps/admin-web/src/server/forms.ts",
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
+          },
+          {
+            "path": "apps/admin-web/src/server/operations.ts",
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
+          },
+          {
+            "path": "apps/admin-web/src/server/workspace.ts",
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
+          },
+          {
+            "path": "services/sales/src/transport/service-request-routes.ts",
+            "sha256": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5"
+          }
+        ],
+        "originalEndpoints": [],
+        "dynamicEndpointBindings": [],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:sales:backend:GET /v1/service-requests",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/service-request-routes.ts",
+              "line": 16,
+              "endLine": 26,
+              "fingerprint": "f15ec287d716a94ba40e099bde0e1fb4e492bfe79d098489bc6d83e9627482ae"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["actorScopes", "requireRole"],
+              "roles": ["admin", "client", "delivery", "finance", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/pagination.ts:32-44",
+                "services/sales/src/application/assignment.ts:100-137",
+                "services/sales/src/application/service-requests.ts:67-83",
+                "services/sales/src/transport/service-request-routes.ts:16-26"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["service_requests"],
+              "events": [],
+              "evidence": [
+                "services/sales/src/application/service-requests.ts:67-83",
+                "services/sales/src/transport/service-request-routes.ts:16-26"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:GET /v1/service-requests/:id",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/service-request-routes.ts",
+              "line": 27,
+              "endLine": 37,
+              "fingerprint": "e2dd0af18935296f4f8106e5174b975bfb5309ea62f5eee5f5f353af1bbe1da8"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/service-requests.ts:49-66",
+                "services/sales/src/transport/service-request-routes.ts:27-37"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["service_requests"],
+              "events": [],
+              "evidence": [
+                "services/sales/src/application/service-requests.ts:49-66",
+                "services/sales/src/transport/service-request-routes.ts:27-37"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/service-requests/:id/review",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/service-request-routes.ts",
+              "line": 62,
+              "endLine": 86,
+              "fingerprint": "5e3785edc3a3a2883f9aab12121468f0b0892f84a3341e5d3dae9f8040424de9"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/opportunities.ts:81-103",
+                "services/sales/src/application/service-requests.ts:159-220",
+                "services/sales/src/application/service-requests.ts:49-66",
+                "services/sales/src/transport/service-request-routes.ts:62-86"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contracts", "opportunities", "service_requests"],
+              "events": ["sales.service_request_updated.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/opportunities.ts:16-80",
+                "services/sales/src/application/opportunities.ts:81-103",
+                "services/sales/src/application/service-requests.ts:159-220",
+                "services/sales/src/application/service-requests.ts:49-66"
               ]
             }
           }
@@ -36037,19 +36210,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/service-request-routes.ts",
@@ -36204,19 +36377,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
@@ -36332,19 +36505,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/rep-work-routes.ts",
@@ -36422,42 +36595,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/tasks",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/rep-work-routes.ts",
-              "line": 53,
-              "endLine": 69,
-              "fingerprint": "c6685d0d5a0f1d2fc3d8ea75d2bd505adaa0c14a72c5f2e76494b40bc9a10ef2"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
-              "roles": ["admin", "client", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:15-18",
-                "services/sales/src/application/assignment.ts:19-51",
-                "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/tasks.ts:32-56",
-                "services/sales/src/transport/rep-work-routes.ts:53-69"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["tasks"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/tasks.ts:32-56"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:PATCH /v1/tasks/:id",
             "owningService": "sales",
             "source": {
@@ -36492,6 +36629,42 @@
                 "packages/service-kit/src/http.ts:124-150",
                 "services/sales/src/application/assignment.ts:70-81",
                 "services/sales/src/application/tasks.ts:57-103"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/tasks",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/rep-work-routes.ts",
+              "line": 53,
+              "endLine": 69,
+              "fingerprint": "c6685d0d5a0f1d2fc3d8ea75d2bd505adaa0c14a72c5f2e76494b40bc9a10ef2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:15-18",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/assignment.ts:52-69",
+                "services/sales/src/application/tasks.ts:32-56",
+                "services/sales/src/transport/rep-work-routes.ts:53-69"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["tasks"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/tasks.ts:32-56"
               ]
             }
           }
@@ -36548,19 +36721,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/communications/src/transport/routes.ts",
@@ -36736,19 +36909,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/identity/src/transport/routes.ts",
@@ -36886,19 +37059,19 @@
         "evidence": [
           {
             "path": "apps/admin-web/src/server/api.ts",
-            "sha256": "e01c3e8525beb75ffa7818d2c23ceedead9d471167476d67c73d0beb95acf5e3"
+            "sha256": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e"
           },
           {
             "path": "apps/admin-web/src/server/forms.ts",
-            "sha256": "3acc0250fa3c9cb93dec02b4e41355bd922eafc725a6c59a30d2c0647372272f"
+            "sha256": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598"
           },
           {
             "path": "apps/admin-web/src/server/operations.ts",
-            "sha256": "3f9e514eddb85903c33f82bea5e4363e24daf9feb0a2e78a060963d823aafa22"
+            "sha256": "0830defc90325be3ccbbb292b69702fc0cbe17380708f8da45370be0c43b9805"
           },
           {
             "path": "apps/admin-web/src/server/workspace.ts",
-            "sha256": "19cd05ad7253661ba37d203b8ee555c12d54bad23f8392aefbcd61e3e672458a"
+            "sha256": "7770d63767c8c670414e898aa79188da62c330c6abb87f8035bc506a718a9c6d"
           },
           {
             "path": "services/sales/src/transport/routes.ts",
@@ -36976,42 +37149,6 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/visits",
-            "owningService": "sales",
-            "source": {
-              "path": "services/sales/src/transport/routes.ts",
-              "line": 71,
-              "endLine": 81,
-              "fingerprint": "209b5b847aa19347ae1926e931fd83eb85e910969667e16fb78eb724ea574cc2"
-            },
-            "authorization": {
-              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
-              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
-              "roles": ["admin", "client", "rep"],
-              "evidence": [
-                "packages/service-kit/src/auth.ts:139-140",
-                "packages/service-kit/src/auth.ts:141-148",
-                "packages/service-kit/src/auth.ts:149-161",
-                "packages/service-kit/src/auth.ts:162-168",
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:15-18",
-                "services/sales/src/application/assignment.ts:19-51",
-                "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/visits.ts:26-62",
-                "services/sales/src/transport/routes.ts:71-81"
-              ]
-            },
-            "persistenceEvent": {
-              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["visits"],
-              "events": [],
-              "evidence": [
-                "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/visits.ts:26-62"
-              ]
-            }
-          },
-          {
             "routeId": "api-route:sales:backend:PATCH /v1/visits/:id",
             "owningService": "sales",
             "source": {
@@ -37050,13 +37187,13 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/visits/:id/start",
+            "routeId": "api-route:sales:backend:POST /v1/visits",
             "owningService": "sales",
             "source": {
               "path": "services/sales/src/transport/routes.ts",
-              "line": 82,
-              "endLine": 99,
-              "fingerprint": "2e517a37f57131ca1ee7d852f4d80ac6cc422c66e82f3c3e54ba808d08841399"
+              "line": 71,
+              "endLine": 81,
+              "fingerprint": "209b5b847aa19347ae1926e931fd83eb85e910969667e16fb78eb724ea574cc2"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -37071,9 +37208,8 @@
                 "services/sales/src/application/assignment.ts:15-18",
                 "services/sales/src/application/assignment.ts:19-51",
                 "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/visits.ts:21-25",
-                "services/sales/src/application/visits.ts:63-110",
-                "services/sales/src/transport/routes.ts:82-99"
+                "services/sales/src/application/visits.ts:26-62",
+                "services/sales/src/transport/routes.ts:71-81"
               ]
             },
             "persistenceEvent": {
@@ -37082,8 +37218,45 @@
               "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/visits.ts:21-25",
-                "services/sales/src/application/visits.ts:63-110"
+                "services/sales/src/application/visits.ts:26-62"
+              ]
+            }
+          },
+          {
+            "routeId": "api-route:sales:backend:POST /v1/visits/:id/cancel",
+            "owningService": "sales",
+            "source": {
+              "path": "services/sales/src/transport/routes.ts",
+              "line": 136,
+              "endLine": 153,
+              "fingerprint": "0fbdb228d38e1b77a36645a02a0b3757f18d8871b6d3755364ee21a33f934deb"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["authorizeOwned", "requireOwner", "requireRole"],
+              "roles": ["admin", "client", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:15-18",
+                "services/sales/src/application/assignment.ts:19-51",
+                "services/sales/src/application/assignment.ts:52-69",
+                "services/sales/src/application/assignment.ts:70-81",
+                "services/sales/src/application/visit-planning.ts:83-116",
+                "services/sales/src/transport/routes.ts:136-153"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["table"],
+              "events": ["sales.visit_cancelled.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/sales/src/application/assignment.ts:70-81",
+                "services/sales/src/application/visit-planning.ts:83-116"
               ]
             }
           },
@@ -37126,13 +37299,13 @@
             }
           },
           {
-            "routeId": "api-route:sales:backend:POST /v1/visits/:id/cancel",
+            "routeId": "api-route:sales:backend:POST /v1/visits/:id/start",
             "owningService": "sales",
             "source": {
               "path": "services/sales/src/transport/routes.ts",
-              "line": 136,
-              "endLine": 153,
-              "fingerprint": "0fbdb228d38e1b77a36645a02a0b3757f18d8871b6d3755364ee21a33f934deb"
+              "line": 82,
+              "endLine": 99,
+              "fingerprint": "2e517a37f57131ca1ee7d852f4d80ac6cc422c66e82f3c3e54ba808d08841399"
             },
             "authorization": {
               "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
@@ -37147,19 +37320,19 @@
                 "services/sales/src/application/assignment.ts:15-18",
                 "services/sales/src/application/assignment.ts:19-51",
                 "services/sales/src/application/assignment.ts:52-69",
-                "services/sales/src/application/assignment.ts:70-81",
-                "services/sales/src/application/visit-planning.ts:83-116",
-                "services/sales/src/transport/routes.ts:136-153"
+                "services/sales/src/application/visits.ts:21-25",
+                "services/sales/src/application/visits.ts:63-110",
+                "services/sales/src/transport/routes.ts:82-99"
               ]
             },
             "persistenceEvent": {
               "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
-              "tables": ["table"],
-              "events": ["sales.visit_cancelled.v1"],
+              "tables": ["visits"],
+              "events": [],
               "evidence": [
                 "packages/service-kit/src/http.ts:124-150",
-                "services/sales/src/application/assignment.ts:70-81",
-                "services/sales/src/application/visit-planning.ts:83-116"
+                "services/sales/src/application/visits.ts:21-25",
+                "services/sales/src/application/visits.ts:63-110"
               ]
             }
           }
