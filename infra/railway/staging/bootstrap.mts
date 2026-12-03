@@ -2,6 +2,7 @@ import { Pool } from 'pg';
 import { createAdminClient, type AdminClient } from '../../identity/admin-client.mts';
 import { createIdentityDefinition } from '../../identity/realm.mts';
 import { bootstrapIdentity } from '../../identity/provision.mts';
+import { augmentPreviewOrigins, parsePreviewOrigins } from './preview-origins.mts';
 import {
   assertStaging,
   domains,
@@ -41,7 +42,7 @@ export async function identityAdmin(): Promise<AdminClient> {
   return createAdminClient(stagingTarget.identityOrigin, body.access_token);
 }
 export function identityDefinition() {
-  return createIdentityDefinition({
+  const definition = createIdentityDefinition({
     environment: 'staging',
     baseUrl: stagingTarget.identityOrigin,
     webOrigin: stagingTarget.web.rep,
@@ -51,6 +52,7 @@ export function identityDefinition() {
     clientWebOrigin: stagingTarget.web.client,
     clientWebRedirectUri: `${stagingTarget.web.client}/callback`,
   });
+  return augmentPreviewOrigins(definition, parsePreviewOrigins(process.env.STAGING_VERCEL_ORIGINS));
 }
 
 /** Creates only explicitly owned staging resources; never changes existing passwords or drops data. */
