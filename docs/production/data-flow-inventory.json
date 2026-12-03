@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8c7244b1efa163697f4c2866eaffa2841e1f2d4b920f35b2411f1ea087f2e1b7",
+  "sourceDigest": "0ea29add75d2d4cd888d63bd3eb29cc43bd558ba3b4242cf198f87bf23a2b6aa",
   "trustBoundaries": [
     {
       "id": "TB1",
@@ -4295,7 +4295,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/quotes.ts:a5e7f570f5fe:2",
@@ -4367,7 +4367,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/quotes.ts:b5b11169724f:1",
@@ -4664,7 +4664,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/records.ts:062fb810c796:1",
@@ -6355,7 +6355,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/visits.ts:295d0ca84f1a:1",
@@ -7283,7 +7283,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/visits.ts:a5a899b3c3fc:1",
@@ -7398,7 +7398,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:apps/rep-mobile/src/server/views/visits.ts:dafb3781d648:3",
@@ -7773,7 +7773,7 @@
         "status": "UNRESOLVED_OR_NOT_APPLICABLE",
         "controls": [],
         "roles": [],
-        "evidence": ["infra/railway/staging/journey.mts:106-108"]
+        "evidence": ["infra/railway/staging/journey.mts:110-112"]
       },
       "tables": [],
       "events": [],
@@ -7836,7 +7836,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -7926,7 +7926,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:09a6ef11d9fc:2",
@@ -7960,7 +7960,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8050,7 +8050,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:0eafa315185e:1",
@@ -8088,6 +8088,1051 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:1a543a8a6b37:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/delivery/projects/:id",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/delivery/projects/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/delivery/projects/${idPath(project.id)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/delivery/projects/${idPath(project.id)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:GET /v1/projects/:id"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:GET /v1/projects/:id",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 29,
+              "endLine": 33,
+              "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:29-33"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:29-33"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:1a543a8a6b37:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/delivery/projects/:id",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/delivery/projects/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/delivery/projects/${idPath(project.id)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/delivery/projects/${idPath(project.id)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:GET /v1/projects/:id"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:GET /v1/projects/:id",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 29,
+              "endLine": 33,
+              "fingerprint": "bc65c4164d5aad92fd2cee03931e38fa5972657d53fb19b417d54c8431a6b31d"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:29-33"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:29-33"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:3",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:4",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:5",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:6",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:7",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/complete",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/complete",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/complete",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 93,
+              "endLine": 97,
+              "fingerprint": "60b64e9c1e2bd7a6c868dfe10282fab646d279059ccc164333f45ce5842c13d2"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299",
+                "services/delivery/src/transport/routes.ts:93-97"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": ["delivery.project_completed.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:264-299"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
       "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
@@ -8146,7 +9191,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8234,7 +9279,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:383fab09d85f:1",
@@ -8268,7 +9313,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8388,7 +9433,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8508,7 +9553,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8616,6 +9661,357 @@
       "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/billing/invoices/:id/payments",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:POST /v1/invoices/:id/payments",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 36,
+              "endLine": 40,
+              "fingerprint": "390d9d140af56a81e3d7c0f9172793f20fe78beda5908e9503aa90b396d30164"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "finance", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83",
+                "services/billing/src/transport/routes.ts:36-40"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contract_accounts", "invoices", "payments"],
+              "events": ["billing.payment_recorded.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/billing/invoices/:id/payments",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:POST /v1/invoices/:id/payments",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 36,
+              "endLine": 40,
+              "fingerprint": "390d9d140af56a81e3d7c0f9172793f20fe78beda5908e9503aa90b396d30164"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "finance", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83",
+                "services/billing/src/transport/routes.ts:36-40"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contract_accounts", "invoices", "payments"],
+              "events": ["billing.payment_recorded.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:3",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/billing/invoices/:id/payments",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:POST /v1/invoices/:id/payments",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 36,
+              "endLine": 40,
+              "fingerprint": "390d9d140af56a81e3d7c0f9172793f20fe78beda5908e9503aa90b396d30164"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "finance", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83",
+                "services/billing/src/transport/routes.ts:36-40"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contract_accounts", "invoices", "payments"],
+              "events": ["billing.payment_recorded.v1"],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/application/payments.ts:21-83"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "api-call:infra/railway/staging/journey.mts:502555fa728f:1",
       "source": "infra/railway/staging/journey.mts",
       "mode": "backend",
@@ -8637,7 +10033,120 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:553d1a956e93:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/invoices/:id/payments",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/billing/invoices/${idPath(original.id)}/payments",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:GET /v1/invoices/:id/payments"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:GET /v1/invoices/:id/payments",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 27,
+              "endLine": 35,
+              "fingerprint": "fdcbe9c1f4c5c15bc30b963e3a93193ba3d7d37d52c332190c61e97243621417"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:27-35"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["invoices", "payments"],
+              "events": [],
+              "evidence": [
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:27-35"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:59bef9fab5d1:1",
@@ -8728,7 +10237,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8803,7 +10312,568 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:69c670337307:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/invoices/:id",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/billing/invoices/${idPath(original.id)}",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/billing/invoices/${idPath(original.id)}",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:GET /v1/invoices/:id"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:GET /v1/invoices/:id",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 22,
+              "endLine": 26,
+              "fingerprint": "8057d1d24c4657b7ba242d1069b23b0910e2dcc2747c1a089c5eea1af5155a2f"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:22-26"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["invoices"],
+              "events": [],
+              "evidence": [
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:22-26"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:69c670337307:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/invoices/:id",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/application/payments.ts",
+            "sha256": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/billing/invoices/${idPath(original.id)}",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/billing/invoices/${idPath(original.id)}",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:GET /v1/invoices/:id"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:GET /v1/invoices/:id",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 22,
+              "endLine": 26,
+              "fingerprint": "8057d1d24c4657b7ba242d1069b23b0910e2dcc2747c1a089c5eea1af5155a2f"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:22-26"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["invoices"],
+              "events": [],
+              "evidence": [
+                "services/billing/src/application/payments.ts:16-20",
+                "services/billing/src/transport/routes.ts:22-26"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:74a37f8b3d97:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/contracts/:id/account",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/contracts/:id/account. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/domain/model.ts",
+            "sha256": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/billing/contracts/${idPath(contract.id)}/account",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/billing/contracts/${idPath(contract.id)}/account",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:GET /v1/contracts/:id/account"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:GET /v1/contracts/:id/account",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 41,
+              "endLine": 49,
+              "fingerprint": "2c543a664336e211dbe939c16662bda52063bfb60f5e0d29687e227978e6a340"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/billing/src/transport/routes.ts:41-49"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contract_accounts"],
+              "events": [],
+              "evidence": ["services/billing/src/transport/routes.ts:41-49"]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:74a37f8b3d97:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/contracts/:id/account",
+          "service": "billing",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/contracts/:id/account. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/billing/src/domain/model.ts",
+            "sha256": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250"
+          },
+          {
+            "path": "services/billing/src/transport/routes.ts",
+            "sha256": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "GET",
+            "path": "/v1/billing/contracts/${idPath(contract.id)}/account",
+            "service": "billing",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "GET",
+              "path": "/v1/billing/contracts/${idPath(contract.id)}/account",
+              "service": "billing",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:billing:backend:GET /v1/contracts/:id/account"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:billing:backend:GET /v1/contracts/:id/account",
+            "owningService": "billing",
+            "source": {
+              "path": "services/billing/src/transport/routes.ts",
+              "line": 41,
+              "endLine": 49,
+              "fingerprint": "2c543a664336e211dbe939c16662bda52063bfb60f5e0d29687e227978e6a340"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner"],
+              "roles": [],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "services/billing/src/transport/routes.ts:41-49"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["contract_accounts"],
+              "events": [],
+              "evidence": ["services/billing/src/transport/routes.ts:41-49"]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:7e82e4fe353c:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 50,
+              "endLine": 54,
+              "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:23-55",
+                "services/delivery/src/transport/routes.ts:50-54"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:23-55"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:83c96c23e94d:1",
@@ -8837,7 +10907,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -8985,7 +11055,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9060,7 +11130,1062 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones/:milestoneId",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones/:milestoneId",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:3",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones/:milestoneId",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:4",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones/:milestoneId",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:5",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones/:milestoneId",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones/${idPath(milestoneId)}",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 55,
+              "endLine": 65,
+              "fingerprint": "d8a449dd1477bb0a953ac135b42f56c50685f87e7b8b8e505e0f95756e56ba32"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106",
+                "services/delivery/src/transport/routes.ts:55-65"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:56-106"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 66,
+              "endLine": 70,
+              "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:66-70"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 66,
+              "endLine": 70,
+              "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:66-70"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:3",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 66,
+              "endLine": 70,
+              "fingerprint": "c33e3d7c6b4e1cccfe843573e30c3370ce54527a9a1e2fb3fe808294693d03ab"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:66-70"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:132-170",
+                "services/delivery/src/application/projects.ts:18-22"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:afdf85a46517:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/revise",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/revise. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/revise",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/revise",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 71,
+              "endLine": 81,
+              "fingerprint": "f61a6b8f502cf472ac92e87879098ad25724bd73a2806f50fe828d77d36a794e"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:171-219",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/transport/routes.ts:71-81"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:171-219",
+                "services/delivery/src/application/projects.ts:18-22"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:aff5e65ee8ac:1",
@@ -9094,7 +12219,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9177,7 +12302,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:b193c4621bc3:1",
@@ -9235,7 +12360,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9318,6 +12443,30 @@
       "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
+      "featureId": "api-call:infra/railway/staging/journey.mts:be0eefa60358:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/v1/billing/invoices?limit=100",
+          "service": "billing",
+          "resolution": "literal"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "api-call:infra/railway/staging/journey.mts:c741a3163655:1",
       "source": "infra/railway/staging/journey.mts",
       "mode": "backend",
@@ -9339,7 +12488,7 @@
       "tables": [],
       "events": ["contract.approved.v1"],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:c95e96c52ea2:1",
@@ -9363,7 +12512,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:1",
@@ -9382,7 +12531,7 @@
         "status": "UNRESOLVED_OR_NOT_APPLICABLE",
         "controls": [],
         "roles": [],
-        "evidence": ["infra/railway/staging/journey.mts:305-313"]
+        "evidence": ["infra/railway/staging/journey.mts:309-317"]
       },
       "tables": [],
       "events": [],
@@ -9397,7 +12546,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9484,7 +12633,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:2",
@@ -9518,7 +12667,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9605,7 +12754,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:3",
@@ -9639,7 +12788,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9726,7 +12875,840 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:2",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:3",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:4",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:5",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:6",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:7",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/deliverables/:deliverableId/review",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/deliverables/${idPath(deliverable.id)}/review",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": [
+              "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+            ]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 82,
+              "endLine": 92,
+              "fingerprint": "fd3c3db0919ea674404f42730e49ad9f16867d474f30555aea00747302b5ae2b"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263",
+                "services/delivery/src/transport/routes.ts:82-92"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:220-263"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:fba75bda349f:1",
@@ -9760,7 +13742,7 @@
           },
           {
             "path": "infra/railway/staging/journey.mts",
-            "sha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d"
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
           },
           {
             "path": "infra/railway/staging/target.mts",
@@ -9843,7 +13825,7 @@
         "nativeMembers": [],
         "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
       },
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "api-call:infra/railway/staging/policy-checks.mts:016e83eb72d2:1",
@@ -19794,6 +23776,123 @@
       "resolution": "REVIEW_REQUIRED"
     },
     {
+      "featureId": "failure-state:infra/railway/staging/journey.mts:021f90ed3dda:1",
+      "source": "infra/railway/staging/journey.mts",
+      "mode": "backend",
+      "owner": null,
+      "endpoints": [
+        {
+          "method": "POST",
+          "path": "/v1/delivery/projects/:id/milestones",
+          "service": "delivery",
+          "resolution": "source-bound"
+        }
+      ],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": [],
+      "events": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "parameterized-http",
+        "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+        "evidence": [
+          {
+            "path": "infra/railway/staging/http.mts",
+            "sha256": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509"
+          },
+          {
+            "path": "infra/railway/staging/journey.mts",
+            "sha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843"
+          },
+          {
+            "path": "infra/railway/staging/target.mts",
+            "sha256": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866"
+          },
+          {
+            "path": "packages/service-kit/src/auth.ts",
+            "sha256": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5"
+          },
+          {
+            "path": "packages/service-kit/src/http.ts",
+            "sha256": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d"
+          },
+          {
+            "path": "services/delivery/src/application/projects.ts",
+            "sha256": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca"
+          },
+          {
+            "path": "services/delivery/src/transport/routes.ts",
+            "sha256": "fd4c8e02b169c61b575fd63e0e9d64e640c6d078687192a998fd307828837b9a"
+          }
+        ],
+        "originalEndpoints": [
+          {
+            "method": "POST",
+            "path": "/v1/delivery/projects/${idPath(project.id)}/milestones",
+            "service": "delivery",
+            "resolution": "dynamic"
+          }
+        ],
+        "dynamicEndpointBindings": [
+          {
+            "original": {
+              "method": "POST",
+              "path": "/v1/delivery/projects/${idPath(project.id)}/milestones",
+              "service": "delivery",
+              "resolution": "dynamic"
+            },
+            "routeIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones"]
+          }
+        ],
+        "backendPolicies": [
+          {
+            "routeId": "api-route:delivery:backend:POST /v1/projects/:id/milestones",
+            "owningService": "delivery",
+            "source": {
+              "path": "services/delivery/src/transport/routes.ts",
+              "line": 50,
+              "endLine": 54,
+              "fingerprint": "f008e7f65d964f86ccc2336149d9a7508a674d7c5fb6bb539362e0de9fe4b501"
+            },
+            "authorization": {
+              "status": "AUTHENTICATED_SERVICE_MIDDLEWARE_REQUIRES_POLICY_REVIEW",
+              "controls": ["requireOwner", "requireRole"],
+              "roles": ["admin", "client", "delivery", "rep"],
+              "evidence": [
+                "packages/service-kit/src/auth.ts:139-140",
+                "packages/service-kit/src/auth.ts:141-148",
+                "packages/service-kit/src/auth.ts:149-161",
+                "packages/service-kit/src/auth.ts:162-168",
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:23-55",
+                "services/delivery/src/transport/routes.ts:50-54"
+              ]
+            },
+            "persistenceEvent": {
+              "status": "SOURCE_REFERENCES_NOT_PERSISTENCE_PROOF",
+              "tables": ["projects"],
+              "events": [],
+              "evidence": [
+                "packages/service-kit/src/http.ts:124-150",
+                "services/delivery/src/application/projects.ts:18-22",
+                "services/delivery/src/application/projects.ts:23-55"
+              ]
+            }
+          }
+        ],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      },
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "form:apps/rep-mobile/src/server/views/account.ts:b5dba45b150c:1",
       "source": "apps/rep-mobile/src/server/views/account.ts",
       "mode": "server",
@@ -22037,7 +26136,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "form:apps/rep-mobile/src/server/views/quotes.ts:fe8edea907cb:2",
@@ -22229,7 +26328,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "form:apps/rep-mobile/src/server/views/visits.ts:fe8edea907cb:2",
@@ -26605,7 +30704,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "handler:apps/rep-mobile/src/server/views/quotes.ts:83b76ed3b285:1",
@@ -27639,7 +31738,7 @@
       "tables": [],
       "events": [],
       "sourceTrace": null,
-      "resolution": "REVIEW_REQUIRED"
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "handler:apps/rep-mobile/src/server/views/visits.ts:3badad20f028:1",

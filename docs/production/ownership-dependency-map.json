@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8c7244b1efa163697f4c2866eaffa2841e1f2d4b920f35b2411f1ea087f2e1b7",
+  "sourceDigest": "0ea29add75d2d4cd888d63bd3eb29cc43bd558ba3b4242cf198f87bf23a2b6aa",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -869,6 +869,8 @@
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./policy-checks.mts" },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./load.mts" },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./recovery.mts" },
+    { "source": "infra/railway/staging/acceptance.mts", "specifier": "./bootstrap.mts" },
+    { "source": "infra/railway/staging/acceptance.mts", "specifier": "./preview-origins.mts" },
     { "source": "infra/railway/staging/acceptance.mts", "specifier": "./target.mts" },
     { "source": "infra/railway/staging/backup-crypto.mts", "specifier": "node:crypto" },
     { "source": "infra/railway/staging/backup-crypto.mts", "specifier": "node:fs" },
@@ -900,6 +902,7 @@
       "source": "infra/railway/staging/bootstrap.mts",
       "specifier": "../../identity/provision.mts"
     },
+    { "source": "infra/railway/staging/bootstrap.mts", "specifier": "./preview-origins.mts" },
     { "source": "infra/railway/staging/bootstrap.mts", "specifier": "./target.mts" },
     { "source": "infra/railway/staging/entry.mts", "specifier": "node:fs/promises" },
     { "source": "infra/railway/staging/entry.mts", "specifier": "./backup.mts" },
@@ -969,6 +972,15 @@
     { "source": "infra/railway/staging/policy-checks.mts", "specifier": "./identity-fixture.mts" },
     { "source": "infra/railway/staging/policy-checks.mts", "specifier": "./journey.mts" },
     { "source": "infra/railway/staging/policy-checks.mts", "specifier": "./http.mts" },
+    {
+      "source": "infra/railway/staging/preview-origins.mts",
+      "specifier": "../../identity/admin-client.mts"
+    },
+    {
+      "source": "infra/railway/staging/preview-origins.mts",
+      "specifier": "../../identity/types.mts"
+    },
+    { "source": "infra/railway/staging/preview-origins.mts", "specifier": "./target.mts" },
     { "source": "infra/railway/staging/recovery.mts", "specifier": "./pg-command.mts" },
     { "source": "infra/railway/staging/recovery.mts", "specifier": "pg" },
     {
@@ -1269,6 +1281,7 @@
     { "source": "services/api-gateway/src/main.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/api-gateway/src/main.ts", "specifier": "./app.ts" },
     { "source": "services/api-gateway/src/main.ts", "specifier": "./infrastructure/config.ts" },
+    { "source": "services/api-gateway/src/main.ts", "specifier": "./infrastructure/cors.ts" },
     { "source": "services/api-gateway/src/transport/routes.ts", "specifier": "fastify" },
     {
       "source": "services/api-gateway/src/transport/routes.ts",
@@ -2384,6 +2397,62 @@
       "source": "tests/backend/hosted-backup-crypto.test.ts",
       "specifier": "../../infra/railway/staging/backup-crypto.mts"
     },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    { "source": "tests/backend/hosted-delivery-completion.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/hosted-delivery-completion.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../admin/fixture.mts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../infra/railway/staging/journey.mts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../infra/railway/staging/identity-fixture.mts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../infra/railway/staging/target.mts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../infra/railway/staging/http.mts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "@elvorance/questionnaire"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../services/crm/src/domain/model.ts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../services/sales/src/domain/model.ts"
+    },
+    {
+      "source": "tests/backend/hosted-delivery-completion.test.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    { "source": "tests/backend/hosted-load-budgets.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/hosted-load-budgets.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/hosted-load-budgets.test.ts",
+      "specifier": "../../infra/railway/staging/load.mts"
+    },
+    {
+      "source": "tests/backend/hosted-load-budgets.test.ts",
+      "specifier": "../../infra/railway/staging/identity-fixture.mts"
+    },
+    {
+      "source": "tests/backend/hosted-load-budgets.test.ts",
+      "specifier": "../../infra/railway/staging/target.mts"
+    },
     { "source": "tests/backend/hosted-load.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/hosted-load.test.ts", "specifier": "node:assert/strict" },
     {
@@ -2609,6 +2678,20 @@
       "specifier": "../../tooling/scripts/copy-content.mts"
     },
     { "source": "tests/backend/pr-repair-security.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/preview-origins.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/preview-origins.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/preview-origins.test.ts",
+      "specifier": "../../infra/railway/staging/preview-origins.mts"
+    },
+    {
+      "source": "tests/backend/preview-origins.test.ts",
+      "specifier": "../../infra/railway/staging/bootstrap.mts"
+    },
+    {
+      "source": "tests/backend/preview-origins.test.ts",
+      "specifier": "../../infra/identity/admin-client.mts"
+    },
     {
       "source": "tests/backend/questionnaire-configuration.test.ts",
       "specifier": "node:assert/strict"
@@ -2911,6 +2994,12 @@
       "source": "tests/backend/sprint09-discount-fulfillment.test.ts",
       "specifier": "../../services/sales/src/domain/model.ts"
     },
+    { "source": "tests/backend/staging-cors-config.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/staging-cors-config.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/staging-cors-config.test.ts",
+      "specifier": "../../services/api-gateway/src/infrastructure/cors.ts"
+    },
     { "source": "tests/backend/tracking-and-communications.test.ts", "specifier": "node:test" },
     {
       "source": "tests/backend/tracking-and-communications.test.ts",
@@ -2929,6 +3018,12 @@
       "specifier": "../../services/communications/src/app.ts"
     },
     { "source": "tests/backend/tracking-and-communications.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/vercel-staging-build.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/vercel-staging-build.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/vercel-staging-build.test.ts",
+      "specifier": "../../tooling/scripts/hosted/vercel-staging.mts"
+    },
     {
       "source": "tests/browser/rep-field-entry.ts",
       "specifier": "../../apps/rep-mobile/src/server/workspace.ts"
@@ -3631,6 +3726,7 @@
     { "source": "tooling/scripts/dev.mts", "specifier": "./workspace.mts" },
     { "source": "tooling/scripts/hosted/build-backup.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/hosted/build-ops.mts", "specifier": "esbuild" },
+    { "source": "tooling/scripts/hosted/build-vercel.mts", "specifier": "./vercel-staging.mts" },
     { "source": "tooling/scripts/hosted/build-web.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/hosted/build-web.mts", "specifier": "node:fs/promises" },
     { "source": "tooling/scripts/hosted/build-web.mts", "specifier": "node:crypto" },
@@ -3641,6 +3737,15 @@
     },
     { "source": "tooling/scripts/hosted/styles.mts", "specifier": "node:fs/promises" },
     { "source": "tooling/scripts/hosted/styles.mts", "specifier": "node:path" },
+    { "source": "tooling/scripts/hosted/vercel-staging.mts", "specifier": "esbuild" },
+    { "source": "tooling/scripts/hosted/vercel-staging.mts", "specifier": "node:crypto" },
+    { "source": "tooling/scripts/hosted/vercel-staging.mts", "specifier": "node:fs/promises" },
+    { "source": "tooling/scripts/hosted/vercel-staging.mts", "specifier": "node:path" },
+    { "source": "tooling/scripts/hosted/vercel-staging.mts", "specifier": "./styles.mts" },
+    {
+      "source": "tooling/scripts/hosted/vercel-staging.mts",
+      "specifier": "../../../infra/railway/staging/target.mts"
+    },
     { "source": "tooling/scripts/mobile.mts", "specifier": "node:child_process" },
     { "source": "tooling/scripts/mobile.mts", "specifier": "node:path" },
     { "source": "tooling/scripts/mobile.mts", "specifier": "node:url" },
