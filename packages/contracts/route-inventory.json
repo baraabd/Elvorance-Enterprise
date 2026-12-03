@@ -25,6 +25,14 @@
   },
   {
     "service": "identity",
+    "method": "PATCH",
+    "gatewayPath": "/v1/identity/tenant",
+    "servicePath": "/v1/tenant",
+    "roles": ["admin"],
+    "summary": "Update tenant display profile with optimistic versioning"
+  },
+  {
+    "service": "identity",
     "method": "GET",
     "gatewayPath": "/v1/identity/memberships",
     "servicePath": "/v1/memberships",

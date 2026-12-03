@@ -656,3 +656,129 @@ test('S05 a late lookup failure cannot replace a newer Admin route', async () =>
     dom.window.close();
   }
 });
+
+test('S10 Admin tenant settings edit persists through the real form contract and never exposes OIDC controls', async () => {
+  let tenant = entity('tenant-a', {
+    name: 'Current institution',
+    locale: 'ar',
+    currency: 'SAR',
+  });
+  const commands: Array<Record<string, unknown>> = [];
+  const fetcher: typeof fetch = async (input, init) => {
+    const path = new URL(String(input)).pathname;
+    if (path === '/v1/identity/me')
+      return Response.json({
+        principal: { sub: 'admin-a', tenantId: 'tenant-a', roles: ['admin'] },
+      });
+    if (path !== '/v1/identity/tenant')
+      return Response.json({ error: 'Unexpected test endpoint' }, { status: 500 });
+    if (init?.method !== 'PATCH') return Response.json({ tenant });
+    const body = JSON.parse(String(init.body)) as Record<string, unknown>;
+    commands.push(body);
+    if (body.expectedVersion !== tenant.version)
+      return Response.json({ code: 'VERSION_CONFLICT', message: 'Stale version' }, { status: 409 });
+    tenant = {
+      ...tenant,
+      name: String(body.name),
+      locale: String(body.locale),
+      currency: String(body.currency),
+      version: tenant.version + 1,
+    };
+    return Response.json(tenant);
+  };
+  const dom = new JSDOM('<!doctype html><div id="root"></div>', {
+    url: 'https://admin.test/#/admin/settings',
+    pretendToBeVisual: true,
+  });
+  Object.defineProperty(dom.window, 'crypto', { value: globalThis.crypto });
+  const root = dom.window.document.getElementById('root');
+  assert.ok(root);
+  const stop = await mountAdminWorkspace({
+    root,
+    role: 'admin',
+    baseUrl: 'https://api.test',
+    accessToken: async () => 'admin-token',
+    fetch: fetcher,
+  });
+  const settle = () => new Promise((resolve) => setTimeout(resolve, 160));
+  try {
+    await settle();
+    const edit = [...root.querySelectorAll('button')].find(
+      (item) => item.textContent === 'تعديل ملف المؤسسة',
+    );
+    assert.ok(edit, root.textContent ?? 'missing root');
+    edit.click();
+    await settle();
+    const form = root.querySelector<HTMLFormElement>('form[data-admin-form="tenant-edit"]');
+    assert.ok(form, root.textContent ?? 'missing form');
+    const name = form.querySelector<HTMLInputElement>('input[name="name"]');
+    const locale = form.querySelector<HTMLSelectElement>('select[name="locale"]');
+    const confirm = form.querySelector<HTMLInputElement>('input[name="_confirmation"]');
+    assert.ok(name && locale && confirm);
+    assert.equal(name.value, 'Current institution');
+    name.value = 'Updated institution';
+    locale.value = 'en';
+    confirm.checked = true;
+    form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true }));
+    await settle();
+    assert.equal(tenant.name, 'Updated institution');
+    assert.equal(tenant.version, 2);
+    assert.deepEqual(
+      commands.map((body) => Object.keys(body).sort()),
+      [['currency', 'expectedVersion', 'locale', 'name']],
+    );
+    assert.ok(root.textContent?.includes('Updated institution'));
+    assert.ok(root.textContent?.includes('الأدوار وإعدادات الأمان'));
+  } finally {
+    stop();
+    dom.window.close();
+  }
+});
+
+test('S10 tenant metadata changes through the actual gateway and tenant-scoped service; no identity privilege grants', async (t) => {
+  const stack = await fixture('memory');
+  t.after(stack.close);
+  const created = await stack.call('/v1/identity/tenant', 'POST', {
+    name: 'Owner workspace',
+    locale: 'ar',
+    currency: 'SAR',
+  });
+  assert.equal(created.status, 200);
+  const updated = await stack.call('/v1/identity/tenant', 'PATCH', {
+    expectedVersion: created.data.version,
+    name: 'Owner workspace updated',
+  });
+  assert.equal(updated.status, 200, JSON.stringify(updated.data));
+  assert.equal(updated.data.version, 2);
+  assert.equal(updated.data.name, 'Owner workspace updated');
+  const stale = await stack.call('/v1/identity/tenant', 'PATCH', {
+    expectedVersion: created.data.version,
+    name: 'Stale owner workspace',
+  });
+  assert.equal(stale.status, 409);
+  const outsider = await stack.call(
+    '/v1/identity/tenant',
+    'PATCH',
+    {
+      expectedVersion: 2,
+      name: 'Other tenant injection',
+    },
+    stack.outsider,
+  );
+  assert.equal(outsider.status, 404);
+  const rep = await stack.call(
+    '/v1/identity/tenant',
+    'PATCH',
+    {
+      expectedVersion: 2,
+      name: 'Rep privilege escalation',
+    },
+    stack.rep,
+  );
+  assert.equal(rep.status, 403);
+  const reread = await stack.call('/v1/identity/tenant');
+  assert.equal((reread.data.tenant as Row).name, 'Owner workspace updated');
+  const id = await stack.call('/v1/identity/me', 'GET', undefined, stack.rep);
+  assert.equal(id.status, 200);
+  assert.deepEqual((id.data.principal as { roles: string[] }).roles, ['rep']);
+});
