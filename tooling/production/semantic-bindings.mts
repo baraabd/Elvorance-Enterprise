@@ -143,7 +143,10 @@ function dynamicBindings(row: Feature, routes: Feature[]): SourceTrace['dynamicE
       const routeIds = dynamicOperations(original).map((operation) => {
         const matches = routes.filter((route) =>
           route.endpoints.some(
-            (endpoint) => endpoint.method === operation.method && endpoint.path === operation.path,
+            (endpoint) =>
+              endpoint.method === operation.method &&
+              endpoint.path.replace(/:[A-Za-z][A-Za-z0-9_]*(?=\/|$)/g, ':id') ===
+                operation.path.replace(/:[A-Za-z][A-Za-z0-9_]*(?=\/|$)/g, ':id'),
           ),
         );
         if (matches.length !== 1)
@@ -351,6 +354,7 @@ const stagingEvidenceSources = new Set([
   'infra/railway/staging/target.mts',
   'infra/railway/staging/journey.mts',
   'infra/railway/staging/policy-checks.mts',
+  'infra/railway/staging/load.mts',
 ]);
 export async function applySemanticBindings(ws: Workspace, features: Feature[]): Promise<void> {
   let raw: string;

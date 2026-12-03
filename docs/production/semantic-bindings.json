@@ -50,7 +50,7 @@
     "packages/demo-data/src/repository.ts": "d80d4eae529d0b6e01a9f0d23e2eafe01f601d37da94b91d2716e8c01d05b02d",
     "packages/mobile-auth/src/configuration.ts": "687d878bee667a8460541dab2da87053348802e1048c9add276f38900bd9dbdd",
     "packages/mobile-auth/src/host.ts": "c1548594165939e531ac444a3e549de55fcc0162048e5c8d5247279ed8fd98f6",
-    "packages/mobile-auth/src/oidc.ts": "a3b2b5ccd14cd006fa43b7367fa8d4591746aab8510e2c765b3b79d7e85a3673",
+    "packages/mobile-auth/src/oidc.ts": "b88bd01e42e305965b793904d6b4cf6bfb0cc4d9c4f14f609a59c4b9ce067ea6",
     "packages/mobile-auth/src/platform.ts": "b3ea1e4ccd0e49b3bd4c0a62438e48fd9d8a281c4effd574465f63ea48f38710",
     "packages/mobile-auth/src/session.ts": "ced4f3134d7a1b3ec10e0bc4059dfb2ced429c4585483401414fde0611219dea",
     "packages/mobile-auth/src/vault.ts": "e3eed1c22df53095c31652b7558cef3d84ee150f91cf15730cafb7e932efdebe",
@@ -109,10 +109,13 @@
     "apps/client-mobile/ios/App/App/Auth/ElvoranceAuthBridgePlugin.swift": "e7dc872b4fd98c61afb715835b12655be01fa1be48a5b689f309f0bb4d57b3d3",
     "apps/client-mobile/ios/App/App/ClientBridgeViewController.swift": "d777b28a06204f8cb2f22ac1ebad98374cd1277898fc046cc78c1cb7e2d771af",
     "infra/railway/staging/http.mts": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509",
-    "infra/railway/staging/journey.mts": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+    "infra/railway/staging/journey.mts": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
     "infra/railway/staging/policy-checks.mts": "0be4b6b16524df68689e3ec73868a3d3a4f5f50c6260837f391e259cfb95e88c",
     "infra/railway/staging/target.mts": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866",
     "services/sales/src/transport/service-request-routes.ts": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5",
+    "services/delivery/src/application/projects.ts": "8354893a4c7b7a4697aa7820374ae848f9d64312ec52a9cf435c877e45f569ca",
+    "services/billing/src/domain/model.ts": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250",
+    "infra/railway/staging/load.mts": "7e7827d83742795bb3a0118710db3237fd31ba48389b4f0793a1736eea6ead92",
     "apps/admin-web/src/server/export.ts": "c8b962d8912c6b1aff95fef86040ecb8751b36298781856f425a68fa8d2d5eb5"
   },
   "bindings": [
@@ -5797,7 +5800,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:09a6ef11d9fc:1",
       "sourceFingerprint": "6697b81710f7aa2da9f9e3ff96aee6ed7a236775b81e2890566dc1474e02e61a",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5818,7 +5821,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:09a6ef11d9fc:2",
       "sourceFingerprint": "f5d35c4e7a132bdc14b85a9c6f70bd8a4b9af49e3b533c7951f0ab2d2d0ab649",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5839,7 +5842,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:2d34d55f1f11:1",
       "sourceFingerprint": "6ae7c1ac8df697f02d8b7da7c39d38ef9168dac0d11b63409997a8927aebd055",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5860,7 +5863,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:383fab09d85f:1",
       "sourceFingerprint": "325cb824bf984ef3875bba5f724a33f9ad2a0aff165cec379a92e945212c54eb",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5881,7 +5884,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:383fab09d85f:2",
       "sourceFingerprint": "4fbc852548929290176f0b31346e2edbc83f5ca64ce84f0c386bb994f8ecf988",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5902,7 +5905,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:383fab09d85f:3",
       "sourceFingerprint": "f6bf8df2ed8f6a23c67bc8e62b8dccd17ab25f350f761eb2dc3747920974f30b",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5923,7 +5926,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:5b11516e3ea3:1",
       "sourceFingerprint": "4611e3dc67546e268a2e4baa2b824a6a580853c6a7016dccdd3b37e06b226dda",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5943,7 +5946,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:83c96c23e94d:1",
       "sourceFingerprint": "61bfa62bfc79d517cd1f643f8363a12a5d8713197c663bd6d9f53aba8f3f86b5",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5964,7 +5967,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:9257862cf885:1",
       "sourceFingerprint": "d3f39a222fbb3ab4e2260b61fd077d800c871e5cf4aa6ee72d856da191af9969",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -5984,7 +5987,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:aff5e65ee8ac:1",
       "sourceFingerprint": "0aa48d073645b84f07846a815d29f8d621b26966e8b62247658a90e666c8e2c6",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6005,7 +6008,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:b41cdafd9b19:1",
       "sourceFingerprint": "ca74eee04c9ed969fc26a20b5390af3852bd1ebaabc597ed96b85ade2e5adf3e",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6025,7 +6028,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:1",
       "sourceFingerprint": "d7f2ece0e1938e460e2beee8c640f0ab654a7742bba9acc150878ff51b3d4793",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6046,7 +6049,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:2",
       "sourceFingerprint": "838de3c939b76b7729cba215baa0268a5d41d338ddf982e872f1e9cca66f8992",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6067,7 +6070,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:cd958b20655b:3",
       "sourceFingerprint": "2728f73bef4caac05b28819fbfe52a40e57b62ae8d3b9b6568f98a0fe5288fc7",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6088,7 +6091,7 @@
     {
       "featureId": "api-call:infra/railway/staging/journey.mts:fba75bda349f:1",
       "sourceFingerprint": "28eefee7cd9aaabc29c672ddb442755450ca4ce1916f4d53c350c07afb72cd47",
-      "sourceFileSha256": "cdde20f68442d7d4ad7f95abb8789c7f0d73b8719e42fac71e20455b0325134d",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
       "category": "parameterized-http",
       "rationale": "The staging acceptance caller uses a literal HTTP verb and one resource identifier validated by staging/http.mts idPath (1-128 ASCII letters, digits, underscore or hyphen; no URL delimiters). The resulting template matches the exact registered domain operation and its authorization/application sources. Both successful and deliberately rejected requests remain source traces only: this binding does not claim that hosted acceptance ran or replace missing contract, integration or E2E evidence.",
       "resolves": ["Dynamic URL/method requires runtime contract validation."],
@@ -6388,6 +6391,746 @@
         "apps/admin-web/src/server/workspace.ts",
         "services/sales/src/transport/service-request-routes.ts"
       ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:1a543a8a6b37:1",
+      "sourceFingerprint": "261015d5366d262d8a40660672a585da9099390996698f3c0e7acdab7ee521b0",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/delivery/projects/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:GET /v1/projects/:id"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:1a543a8a6b37:2",
+      "sourceFingerprint": "aa6434128615605d27a47cc9db47a40f9a3e9e96baa89ebfd360adf04a514963",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/delivery/projects/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:GET /v1/projects/:id"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:1",
+      "sourceFingerprint": "c6986fb8d4c6a529df63cba486dafe66e2e95cadcea4ffe3f32ee661b03c67e8",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:2",
+      "sourceFingerprint": "0a9d95a941c58f9d66dfc5de157c1a419db6ba96333d323116800f19fc714e9b",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:3",
+      "sourceFingerprint": "1355b8e77dd9dab1355bddc334d4a99606b41314a9f9e60573e31ac45340a659",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:4",
+      "sourceFingerprint": "c6986fb8d4c6a529df63cba486dafe66e2e95cadcea4ffe3f32ee661b03c67e8",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:5",
+      "sourceFingerprint": "c6986fb8d4c6a529df63cba486dafe66e2e95cadcea4ffe3f32ee661b03c67e8",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:6",
+      "sourceFingerprint": "e1a977aeed20012b21fb6f2f80446fc17d28817229aba0a4be0b864b82b9c657",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:23a0f19eb34c:7",
+      "sourceFingerprint": "e1a977aeed20012b21fb6f2f80446fc17d28817229aba0a4be0b864b82b9c657",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/complete. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/complete"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:1",
+      "sourceFingerprint": "4f60413a727e791b782e7a7692e443d108f0713eca2d146a8218e3fcbdcd0538",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:2",
+      "sourceFingerprint": "4f60413a727e791b782e7a7692e443d108f0713eca2d146a8218e3fcbdcd0538",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:47d7c2a5a9b3:3",
+      "sourceFingerprint": "0688cb982e4c1ecfd034e0022dafb7771751117e5c27e13e9c9f177550b32670",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:POST /v1/invoices/:id/payments"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:553d1a956e93:1",
+      "sourceFingerprint": "16deeb13f538c91564275d2cb69f845f311402516660d66175ba61e41fca7f02",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id/payments. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:GET /v1/invoices/:id/payments"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:69c670337307:1",
+      "sourceFingerprint": "3d41dcfdc2cd51ef79d0ff17ca1fa8a016ce48ae0c0d8a2dabf9bb9947bce298",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:GET /v1/invoices/:id"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:69c670337307:2",
+      "sourceFingerprint": "3f620bddba125f8f5deb58aa835955ee263c74a0f7f31127c4d8d7e6c6f23fd5",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/invoices/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:GET /v1/invoices/:id"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/application/payments.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:74a37f8b3d97:1",
+      "sourceFingerprint": "329954453f99867016fa9d4219a3ebe7aa6ddf7cee61b9ed473c573330dda510",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/contracts/:id/account. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:GET /v1/contracts/:id/account"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/domain/model.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:74a37f8b3d97:2",
+      "sourceFingerprint": "329954453f99867016fa9d4219a3ebe7aa6ddf7cee61b9ed473c573330dda510",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal GET method and validated idPath segments for exactly /v1/billing/contracts/:id/account. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:billing:backend:GET /v1/contracts/:id/account"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/billing/src/domain/model.ts",
+        "services/billing/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:7e82e4fe353c:1",
+      "sourceFingerprint": "cffdc2df7d56371414dc8b73e7a6b07f8e0a48c1789c7f89dfa2618d8cee0b11",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:1",
+      "sourceFingerprint": "bb133587ee6605714f79ef7de7291f9aa3ca39a30bcfd3222aeb688e0b6ac04f",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:2",
+      "sourceFingerprint": "987a6d8e2750f1aa2233b14be831c073e616504dadbf320bb73f3104189c9244",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:3",
+      "sourceFingerprint": "42f4ce4e64d76ef5c40b2439cce6fd86a7a5cfa2e6ed3a24d62d83b92b79fe05",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:4",
+      "sourceFingerprint": "21f47dbb782a59d937004cd888b62c90b3ef23622e1a533bfdd73fe662b0f8e6",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:9cfcefa2ec14:5",
+      "sourceFingerprint": "698136e4836d9a0f711b9423fc0cd5c3810ca89177914fdfb81622854710aa38",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones/:id. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:1",
+      "sourceFingerprint": "d1dac3c04aa2ff15d6e14b8eedbb0ec5e01078b2a294a7820542bd0a3d0337aa",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:2",
+      "sourceFingerprint": "d1dac3c04aa2ff15d6e14b8eedbb0ec5e01078b2a294a7820542bd0a3d0337aa",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:ad315384229e:3",
+      "sourceFingerprint": "a8bf36be68bf2142a65656ebc3c76df8620d1d9625ec91606184ceb7066f34b8",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/deliverables"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:afdf85a46517:1",
+      "sourceFingerprint": "bbf4386f619b72740215fc15d21dfdf548c511d2787d62edcb2c7393f1d4be94",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/revise. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:1",
+      "sourceFingerprint": "dd60980d1ce50df057a19d2b69f1469b8f98f822720733260b6c7f7030427e23",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:2",
+      "sourceFingerprint": "99bfba05aefec8682917793f3789d32df1d15ae75019b1f7b0fb95d6a1da7e46",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:3",
+      "sourceFingerprint": "51cc8c0ca8514136b0a3879b9c0daa358f67c6305499880374d9b715665bb07a",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:4",
+      "sourceFingerprint": "4b3639db3bd2a3e34f68be73f5c996fa4948c1b83dc93e1ca2c417f4d9fbd341",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:5",
+      "sourceFingerprint": "3227020dd828769f7143d987972cec6ba26d8f5b7d453cb065ef5973d37d05af",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:6",
+      "sourceFingerprint": "5aa903cfbdbc69efff01f23f616345711cf3e93eea56a2cdca1ee3c834c49b0e",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "api-call:infra/railway/staging/journey.mts:edc2d8960f61:7",
+      "sourceFingerprint": "5aa903cfbdbc69efff01f23f616345711cf3e93eea56a2cdca1ee3c834c49b0e",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/deliverables/:id/review. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": [
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review"
+      ],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "failure-state:infra/railway/staging/journey.mts:021f90ed3dda:1",
+      "sourceFingerprint": "932ef9e6db443e34a6ffc1fc8ab855465217cddfa785bece7e41a0bf1c3f1c1e",
+      "sourceFileSha256": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+      "category": "parameterized-http",
+      "rationale": "Reviewed final-delivery/ledger acceptance caller uses the literal POST method and validated idPath segments for exactly /v1/delivery/projects/:id/milestones. The owning service enforces role, tenant, ownership, version and business state. Positive and negative observations are source traces, not independent review, hosted execution, device acceptance, payment collection or completed test coverage.",
+      "resolves": ["Dynamic URL/method requires runtime contract validation."],
+      "backendRouteIds": ["api-route:delivery:backend:POST /v1/projects/:id/milestones"],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "infra/railway/staging/http.mts",
+        "infra/railway/staging/journey.mts",
+        "infra/railway/staging/target.mts",
+        "packages/service-kit/src/auth.ts",
+        "packages/service-kit/src/http.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:infra/railway/staging/load.mts:481f3e3c8210:1",
+      "sourceFingerprint": "c0c1f3f7485921c4b3bb84285326dbb351449a2f4987d0c3f771d55bf31af50b",
+      "sourceFileSha256": "7e7827d83742795bb3a0118710db3237fd31ba48389b4f0793a1736eea6ead92",
+      "category": "resource-lifecycle",
+      "rationale": "This subscription observes the existing authentication session refreshing event and increments a local numeric evidence counter only. It does not send an HTTP request, grant roles, mutate provider state or establish successful refresh by itself. The actual token refresh remains in getAccessToken and the shared session implementation; hosted execution is separate.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": ["infra/railway/staging/load.mts", "packages/mobile-auth/src/session.ts"],
       "nativeMembers": []
     },
     {

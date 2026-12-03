@@ -62,15 +62,21 @@ export async function fixture(mode: 'memory' | 'postgres' = 'memory') {
     OIDC_AUDIENCE: 's05-isolated',
     DEV_JWT_SECRET: secret,
   });
-  async function token(role: string, tenant = 'tenant-s05', clientId?: string) {
+  async function token(
+    role: string,
+    tenant = 'tenant-s05',
+    clientId?: string,
+    repId = 'rep-s05',
+    subject?: string,
+  ) {
     return new SignJWT({
       tenant_id: tenant,
       roles: [role],
-      ...(role === 'rep' ? { rep_id: 'rep-s05' } : {}),
+      ...(role === 'rep' ? { rep_id: repId } : {}),
       ...(clientId ? { client_id: clientId } : {}),
     })
       .setProtectedHeader({ alg: 'HS256' })
-      .setSubject(`s05-${role}`)
+      .setSubject(subject ?? `s05-${role}`)
       .setIssuer('https://s05-isolated.invalid/')
       .setAudience('s05-isolated')
       .setIssuedAt()
