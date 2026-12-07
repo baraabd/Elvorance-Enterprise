@@ -6,31 +6,30 @@ on:
 permissions:
   contents: read
 jobs:
-  source-review:
+  toolchain:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          path: elvorance
           persist-credentials: false
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          repository: baraabd/homeservicemarketplace
-          ref: cf6bb83dbeef80ae4d20328a66b18fd2b851bc1a
-          path: reference
-          persist-credentials: false
-      - name: Archive tracked source only for identity parity review
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Package dependency-only isolated test toolchain
         shell: bash
         run: |
           set -euo pipefail
-          mkdir snapshot
-          git -C elvorance archive --format=tar HEAD > snapshot/elvorance.tar
-          git -C reference archive --format=tar HEAD > snapshot/reference.tar
-          printf '%s\n' "Elvorance: $(git -C elvorance rev-parse HEAD)" "Reference: $(git -C reference rev-parse HEAD)" > snapshot/revisions.txt
+          mkdir -p /tmp/identity-toolchain
+          tar -czf /tmp/identity-toolchain/dependencies.tar.gz node_modules
+          cp "$(command -v node)" /tmp/identity-toolchain/node
+          printf '%s\n' "Source: $GITHUB_SHA" "Node: $(node --version)" "npm: $(npm --version)" > /tmp/identity-toolchain/versions.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: identity-source-review
-          path: snapshot/
+          name: identity-test-toolchain
+          path: /tmp/identity-toolchain/
           retention-days: 1
           if-no-files-found: error
