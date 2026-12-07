@@ -1,15 +1,12 @@
-name: Import verified identity draft
+name: Identity OTP and presentation verification
 on:
+  pull_request:
   push:
-    branches: [feat/identity-otp-reference]
-    paths: [.github/workflows/identity-verification.yml]
+    branches: [main, feat/identity-otp-reference]
 permissions:
   contents: read
 jobs:
-  import:
-    if: github.ref == 'refs/heads/feat/identity-otp-reference' && github.repository == 'baraabd/Elvorance-Enterprise'
-    permissions:
-      contents: write
+  identity-auth:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -21,35 +18,7 @@ jobs:
           node-version: 24.22.1
           cache: npm
       - run: npm install --global npm@11.19.0
-      - name: Apply exact reviewed source patch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          : > /tmp/identity.patch.xz
-          for sha in c1fb8c85f9ae97c00903823b5fe916a57b0a05c8 a6078a0943aefda71f77bb81abdb3b7964f6dc6f 9a2f2d362da562b904de0e3c498ff8634582b218; do
-            gh api "repos/baraabd/Elvorance-Enterprise/git/blobs/$sha" --jq .content | base64 --decode >> /tmp/identity.patch.xz
-          done
-          echo '47a0a477b7176a2e5f3e74c2f61e9db2faeb1b9d626c93243032902cbf652b49  /tmp/identity.patch.xz' | sha256sum --check
-          xz --decompress --stdout /tmp/identity.patch.xz > /tmp/identity.patch
-          echo '2bcb29441d764138755cfdf763716e1553ec9744d29f56071622d390e850b726  /tmp/identity.patch' | sha256sum --check
-          git apply --check /tmp/identity.patch
-          git apply --index /tmp/identity.patch
-          git diff --cached --check
       - run: npm ci
       - run: npm run check:types
       - run: npm run check:boundaries
       - run: npm run test:identity:auth
-      - name: Commit only to the isolated feature branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          test "$GITHUB_REF" = 'refs/heads/feat/identity-otp-reference'
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'feat(identity): add tested inactive OTP and RTL authentication modules'
-          gh auth setup-git
-          git push origin HEAD:refs/heads/feat/identity-otp-reference
