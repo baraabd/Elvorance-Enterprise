@@ -1,0 +1,88 @@
+name: Verify PR33 pending email recovery repair
+on:
+  push:
+    branches: [repair/pr33-pending-email-authoring]
+    paths: [.github/workflows/pr33-pending-email-authoring.yml]
+permissions:
+  contents: write
+jobs:
+  verify-repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 331583205be1abc21dd852b67fcbb4f8803c2f46
+          persist-credentials: true
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - name: Apply exact reviewed correction to the pinned PR revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 331583205be1abc21dd852b67fcbb4f8803c2f46
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H 'Accept: application/vnd.github+json' \
+            https://api.github.com/repos/baraabd/Elvorance-Enterprise/git/blobs/50dfb67f7f26e5e3e6c029721bb4711d8870fbd0 \
+            -o /tmp/pr33-reviewed-blob.json
+          python3 - <<'PY'
+          import base64, gzip, hashlib, json, pathlib
+          blob = json.loads(pathlib.Path('/tmp/pr33-reviewed-blob.json').read_text())
+          assert blob['sha'] == '50dfb67f7f26e5e3e6c029721bb4711d8870fbd0'
+          patch = gzip.decompress(base64.b64decode(blob['content']))
+          assert hashlib.sha256(patch).hexdigest() == '8d7780debceea04851f660f0ef731590082e74adcd7e1c72651f07ad8a88bf60'
+          pathlib.Path('/tmp/pr33-reviewed.patch').write_bytes(patch)
+          PY
+          git apply --check /tmp/pr33-reviewed.patch
+          git apply /tmp/pr33-reviewed.patch
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: npm audit --audit-level=low
+      - run: npm run check:types
+      - run: npm run check:boundaries
+      - run: npm run test:identity:auth
+      - name: Regenerate traceability without changing any quality baseline
+        run: |
+          set -euo pipefail
+          npm run inventory:write
+          node tooling/qa/sprint09-matrix.mts --write
+          sha256sum --check <<'HASHES'
+          9444e801504756739acf71dcf80f533fa525334db0f188bffb57ed006b9c98b9  docs/production/architecture-inventory.json
+          675fc67912ff13d7676502f7a34065684fa2f70932582b72c49fcc7476a08e87  docs/production/data-flow-inventory.json
+          9be7ce4735a31de3e851d7bd79a8e23f65ba1fd647fa85b3193339122d21d592  docs/production/feature-matrix.json
+          f21cf0ccc71cf6b82ec2fad02b7d43467a486b1e8fe7d4434d6d3de2b0f88f4a  docs/production/ownership-dependency-map.json
+          d0f74a5d789c1e5775e65d00f3a84f1736c9aedb532509931afc3e93c7cdd7d2  docs/production/semantic-review.json
+          9d850f8c8b52fe7c4dbbad713a4a77159222b5f3a43e2b8f30ddb03ed30f9748  docs/qa/sprint09/test-matrix.json
+          HASHES
+          npm run inventory:check
+          node tooling/qa/sprint09-matrix.mts
+      - run: npm run check:format
+      - name: Publish only to a new isolated result branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --check
+          git add services/identity/src/modules/iam/authentication/services/authentication.service.ts \
+            tests/backend/identity-auth/pending-email-recovery.test.ts \
+            docs/IDENTITY-OTP-PR33-REPAIR.md \
+            docs/production/semantic-bindings.json \
+            docs/production/architecture-inventory.json \
+            docs/production/data-flow-inventory.json \
+            docs/production/feature-matrix.json \
+            docs/production/ownership-dependency-map.json \
+            docs/production/semantic-review.json \
+            docs/qa/sprint09/test-matrix.json
+          test -z "$(git diff --name-only)"
+          test -z "$(git ls-files --others --exclude-standard)"
+          test "$(git diff --cached --name-only | wc -l)" -eq 10
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(identity): recover pending email signups only after mailbox ownership proof'
+          test "$(git rev-parse HEAD^)" = 331583205be1abc21dd852b67fcbb4f8803c2f46
+          git push origin HEAD:refs/heads/repair/pr33-pending-email-result
+          printf 'Verified repair commit: %s\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
