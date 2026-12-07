@@ -46,7 +46,8 @@ for (const file of files) {
     platform: 'node',
     format: isCjs ? 'cjs' : 'esm',
     target: 'node24',
-    external: ['pg-native', ...(isCjs ? ['esbuild', 'jsdom'] : [])],
+    // Native Argon2 binaries and Nodemailer's dynamic transports retain their package layout.
+    external: ['pg-native', 'argon2', 'nodemailer', ...(isCjs ? ['esbuild', 'jsdom'] : [])],
     banner: {
       js: isCjs
         ? ''

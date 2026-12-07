@@ -2,8 +2,24 @@
   "schemaVersion": 1,
   "scope": "Explicit source-analysis annotations for this snapshot. Not independent human approval, product completion, measured workflow coverage or release authorization. Test gaps and planned IDs are not cleared by these bindings. Any evidence-source edit requires re-review.",
   "evidenceFiles": {
+    "apps/admin-web/src/server/api.ts": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e",
+    "apps/admin-web/src/server/export.ts": "c8b962d8912c6b1aff95fef86040ecb8751b36298781856f425a68fa8d2d5eb5",
+    "apps/admin-web/src/server/forms.ts": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
+    "apps/admin-web/src/server/operations.ts": "91c10fbb7a67f6a8d86f0cc5503046f17dc9e6cfaafeefecbb1baa077e4bfe7f",
+    "apps/admin-web/src/server/quote-editor.ts": "f5049a25f2ff33900a73199bbd579cf8decd4cea2785ef5ba6d2332b1a8d4617",
+    "apps/admin-web/src/server/reports.ts": "95d8fb07187da5b70b89cb91460a9019cfe26c9e5b7b1d195c1efc952d8fadf3",
+    "apps/admin-web/src/server/workspace.ts": "0702deeff1c0bf9e291b6998f6ba02874f2cc8ab53edb8d2a872babc3b8b24af",
     "apps/client-mobile/android/app/src/main/java/com/elvorance/client/MainActivity.java": "a8f5a75e6c8e45ffcbad4a55cae06720215c907723afc721feb4ddbcfc4e4f27",
+    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthBrowserSession.java": "45df220d532912a83f5428082f3779bbc8ad5dea99f038feeb97ef2ad762edd6",
+    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthRedirect.java": "f4973299de77005e83fe158dcd34058dd1cdcb4557207fc3fa70daa7b187256a",
+    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthSecureStore.java": "67e26a22771c1852aec53c59af9e232c75f3fd6e2ce6cbfbccfe3d9c516a8cff",
+    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/ElvoranceAuthBridgePlugin.java": "f27b933d0b61a35ee78e743194ec0859273564d149a46c4fef1e58872ebd41dc",
     "apps/client-mobile/ios/App/App/AppDelegate.swift": "481e2ad8672b14acbd3e3df65acdc6d046526ae542b7bec903cf842fc68d9e49",
+    "apps/client-mobile/ios/App/App/Auth/AuthBrowserSession.swift": "22334d35b5717829af800ea8ec8b732897e6ae01c52382cd450205b925b5bd41",
+    "apps/client-mobile/ios/App/App/Auth/AuthRedirect.swift": "7b51a077bb17b63050b547513172d743169a8088ee6343720007d305bbadbba5",
+    "apps/client-mobile/ios/App/App/Auth/AuthSecureStore.swift": "ca7908ff8f72549539896e45b6310a5db073aa69bcee274646b52db133b1f35d",
+    "apps/client-mobile/ios/App/App/Auth/ElvoranceAuthBridgePlugin.swift": "e7dc872b4fd98c61afb715835b12655be01fa1be48a5b689f309f0bb4d57b3d3",
+    "apps/client-mobile/ios/App/App/ClientBridgeViewController.swift": "d777b28a06204f8cb2f22ac1ebad98374cd1277898fc046cc78c1cb7e2d771af",
     "apps/client-mobile/ios/App/App/SceneDelegate.swift": "116b1e29e6a71ecbaa7eb7490afc9330e0f12a47814155d9ae7aa0f10b5bccfa",
     "apps/client-mobile/ios/App/CapApp-SPM/Package.swift": "5f13ff4857d17313b79aba85b55d302db4dd3df9cbb08e3368e9daf477470e74",
     "apps/client-mobile/ios/App/CapApp-SPM/Sources/CapApp-SPM/CapApp-SPM.swift": "70bf9dafddc35e3877dfb133a996f5be7ccd1e132897a98fdbf4869ff605ece9",
@@ -37,16 +53,24 @@
     "apps/rep-mobile/src/server/views/quote-editor.ts": "deb4c12d25b4b6e6206c9456a27f2379a95bef4babdba198d384cfb84a248f0f",
     "apps/rep-mobile/src/server/views/quotes.ts": "f3a22bd19a92b8f4b656576cc42d35563d07a34c93ceeb0a75b1aca4324ed860",
     "apps/rep-mobile/src/server/views/records.ts": "39814ff41736c6ff652d4f33679820e80be44bd8d497cadacdae12a106505145",
+    "apps/rep-mobile/src/server/views/schedule-model.ts": "fe7b95b15a6b88a1fd9a4dcfb6fc23814ce7a0865ee14d1d62e637d28084263b",
+    "apps/rep-mobile/src/server/views/schedule.ts": "ba17cc9fc85f9dc2b4b5c8c5b577ed1003595e6f025f9e28a73badf20156e4fa",
     "apps/rep-mobile/src/server/views/support.ts": "8a5d3a7db20fb470141162d1428089ea96203e886dfee2d935ebb155db3cf867",
     "apps/rep-mobile/src/server/views/visits.ts": "8182388ed079ebf7af4a3db7b1a425d1ca37332c82863ff8f5930a06653b2242",
     "apps/rep-mobile/src/server/workspace.ts": "a815e8a6b1f72426f319d45e36eff5279e64af290e5c02b020c6a47a1ac60a03",
     "apps/rep-mobile/src/state/local-demo.ts": "89c68f5d6a5b25a27e7ab7db3b93e203054804d08a2f220e67b63b0736c05af2",
+    "infra/railway/staging/http.mts": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509",
+    "infra/railway/staging/journey.mts": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
+    "infra/railway/staging/load.mts": "6c587e78ce4e5018ff66f01980ee4ef77affee7c707cbe27afa8de1c92e2fd6d",
+    "infra/railway/staging/policy-checks.mts": "0be4b6b16524df68689e3ec73868a3d3a4f5f50c6260837f391e259cfb95e88c",
+    "infra/railway/staging/target.mts": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866",
     "packages/api-client/src/authenticated-workspace.ts": "b84f2f3fa5f8bdb5cc21222e41a8f3b8849ab7612a212b59389f9189a5e6df47",
     "packages/api-client/src/live-actions.ts": "6bc9bb46609ce9361c0fce2f2e677f07eebd277542f135c90644a3d7334dca95",
     "packages/api-client/src/live-commercial.ts": "5521e7b6caa5755255b8f3f0ace661f95faa4f3884f13e623fccdabd77fa606b",
     "packages/api-client/src/live-data.ts": "181c31d853a0903c4f1b10da77f57bdc09797f9695745b4f6977261c30c12d90",
     "packages/api-client/src/live-workspace.ts": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
     "packages/app-runtime/src/index.ts": "bc42607cf9faf3e0482320342c843e444e9f319ac8b25fae5b413b9b406298dc",
+    "packages/contracts/src/authentication.ts": "8acf26c89871008c2feab9a20fa9c9d3db2c9257859d41cfc67e18479a1c5fa6",
     "packages/demo-data/src/repository.ts": "d80d4eae529d0b6e01a9f0d23e2eafe01f601d37da94b91d2716e8c01d05b02d",
     "packages/mobile-auth/src/configuration.ts": "687d878bee667a8460541dab2da87053348802e1048c9add276f38900bd9dbdd",
     "packages/mobile-auth/src/host.ts": "c1548594165939e531ac444a3e549de55fcc0162048e5c8d5247279ed8fd98f6",
@@ -55,15 +79,23 @@
     "packages/mobile-auth/src/session.ts": "ced4f3134d7a1b3ec10e0bc4059dfb2ced429c4585483401414fde0611219dea",
     "packages/mobile-auth/src/vault.ts": "e3eed1c22df53095c31652b7558cef3d84ee150f91cf15730cafb7e932efdebe",
     "packages/mobile-platform/src/index.ts": "a6b14897e72a651343261d142b33a02d076d85b1579afc301aa924c15e94af30",
+    "packages/mobile-platform/src/location-permission.ts": "825cfc4a23c9b33d6f50dbb47754c78487b11f9ec29a6be66f6396a6510e6e44",
     "packages/questionnaire/src/sync.ts": "fabecc407cfc4152d3c9c13de2304364bb88bc8c124337465dfa865d9f369024",
     "packages/service-kit/src/auth.ts": "7f91946a4f4a1a23b334b89f2cab7e8f66a1cd9adc09d0e2251b623e1457c4a5",
     "packages/service-kit/src/http.ts": "5e225b062f079c600b1ff4f0b5969d4f875c65484abcf088e6e951d76ea56b6d",
     "packages/service-kit/src/memory-repository.ts": "f850fee4dd26c15e266fa57c140f143a0bc8a1ed0d10aa520c1be96d63907abf",
     "packages/service-kit/src/pagination.ts": "742f412c924bbecca8a2f91b5e95b5204a63dd721982549e6f120213f694f566",
     "packages/service-kit/src/pg-repository.ts": "f0993f56e176445c6afa4e0dc03d569f7a104fd447271727fa3eadcfe9d61452",
+    "packages/ui/src/auth/authentication-settings.ts": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+    "packages/ui/src/auth/authentication.ts": "05a8586ae13ff284dc7a52d187d7165ebef788f738e65d819b1bdf0ca1360f80",
+    "packages/ui/src/auth/credential-screens.ts": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+    "packages/ui/src/auth/dom.ts": "2ca0cdbe532d93dd795f4632ec8eefcdc1cda3b3530bb926a96946683a6333c2",
+    "packages/ui/src/auth/otp-screen.ts": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+    "packages/ui/src/enterprise-ux.ts": "46b766fe4d3d92ed719d92833d998e12dab2e63ccf3ac32ccdbc422189fc967c",
     "packages/ui/src/forms.ts": "f3dbc05aeb377aaae2a972c9b3344a40ee58c5c622e8ee789fb9733cab49c28b",
     "packages/ui/src/page-heads.ts": "1872e0f902a36c5c87f1b7659a2540de39f143b3e30c7add21d1a36c522b0558",
     "services/billing/src/application/payments.ts": "31867bd3976e839e2d7616105c62cc759d7d00f7de555f499b36dc287d293a3c",
+    "services/billing/src/domain/model.ts": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250",
     "services/billing/src/transport/routes.ts": "fc276d7246a276958c654a43c123d2c15b4b504598d9eaa763cdec0575fb5790",
     "services/communications/src/application/conversations.ts": "3ea0129a8d3d7ac95ebfef4a60d450cc177eb5df1650a2721f4b6223c98841e6",
     "services/communications/src/application/tickets.ts": "4a0f6a6450b8c6411e1392db14c4dbffda3e1ef97039248b5f69ed60fad27a96",
@@ -74,7 +106,10 @@
     "services/crm/src/application/discovery.ts": "80cf6c166b001422ec082c1b44962bed0067920bd60d6d67fee73b2f3e90fd41",
     "services/crm/src/transport/discovery-routes.ts": "54d17341ed376104ce7dcb34715a89fbac4b44601c45faea8cc405fda9423bb1",
     "services/crm/src/transport/routes.ts": "1a9717a24eb66dbb1d8be21012f0d1ed77902a945457a798a956b59f3567d95d",
+    "services/delivery/src/application/projects.ts": "ca71422cbf6f884620136e7868a2504bdfe90f01afb779b31b7256a53c5a14f9",
     "services/delivery/src/transport/routes.ts": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2",
+    "services/identity/src/modules/iam/authentication/services/authentication.service.ts": "be14d9cae3b948f82b4aecdd34a6f3565978ddabf0adc33aa2e7cb9ad5261efb",
+    "services/identity/src/transport/routes.ts": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9",
     "services/sales/src/application/assignment.ts": "924721aac63a4ee4fd5ddff5672ecc71a28d41de6cd173d53f8c481668acc570",
     "services/sales/src/application/discounts.ts": "8f45e859baa206b4aaed50f392146ecd2ab623278dbcbac2df870c94fd6cd485",
     "services/sales/src/application/opportunities.ts": "e40e25cce0b8dc280b5ab41bc886f7ddb44a05f100544b6be6927ee6ca4e2f0c",
@@ -86,37 +121,9 @@
     "services/sales/src/transport/discount-routes.ts": "d38af9c98d8e327df81e540bcae4a8e717d77f04b66c0ef3166217877e4a3ad2",
     "services/sales/src/transport/rep-work-routes.ts": "dd19fa27388169c367cc54b978b3cc19a6e26cc32fe96f089049010fd3128391",
     "services/sales/src/transport/routes.ts": "ae2aa71277acb7fa3273b53c85883ff1072ef2b222163b5dfb0372ba76c69e81",
-    "services/tracking/src/application/sessions.ts": "35bc4c2364ae6892350c02316a66d307a647948939af88d085e329a31e3ee0ca",
-    "services/tracking/src/transport/routes.ts": "b521ece511103019bd0c9d2d401d532c8eb0ee119b44e961cb387ae56b977974",
-    "packages/ui/src/enterprise-ux.ts": "46b766fe4d3d92ed719d92833d998e12dab2e63ccf3ac32ccdbc422189fc967c",
-    "apps/admin-web/src/server/api.ts": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e",
-    "apps/admin-web/src/server/forms.ts": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
-    "apps/admin-web/src/server/operations.ts": "91c10fbb7a67f6a8d86f0cc5503046f17dc9e6cfaafeefecbb1baa077e4bfe7f",
-    "apps/admin-web/src/server/quote-editor.ts": "f5049a25f2ff33900a73199bbd579cf8decd4cea2785ef5ba6d2332b1a8d4617",
-    "apps/admin-web/src/server/reports.ts": "95d8fb07187da5b70b89cb91460a9019cfe26c9e5b7b1d195c1efc952d8fadf3",
-    "apps/admin-web/src/server/workspace.ts": "0702deeff1c0bf9e291b6998f6ba02874f2cc8ab53edb8d2a872babc3b8b24af",
-    "apps/rep-mobile/src/server/views/schedule-model.ts": "fe7b95b15a6b88a1fd9a4dcfb6fc23814ce7a0865ee14d1d62e637d28084263b",
-    "apps/rep-mobile/src/server/views/schedule.ts": "ba17cc9fc85f9dc2b4b5c8c5b577ed1003595e6f025f9e28a73badf20156e4fa",
-    "packages/mobile-platform/src/location-permission.ts": "825cfc4a23c9b33d6f50dbb47754c78487b11f9ec29a6be66f6396a6510e6e44",
-    "services/identity/src/transport/routes.ts": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9",
-    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthBrowserSession.java": "45df220d532912a83f5428082f3779bbc8ad5dea99f038feeb97ef2ad762edd6",
-    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthRedirect.java": "f4973299de77005e83fe158dcd34058dd1cdcb4557207fc3fa70daa7b187256a",
-    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/AuthSecureStore.java": "67e26a22771c1852aec53c59af9e232c75f3fd6e2ce6cbfbccfe3d9c516a8cff",
-    "apps/client-mobile/android/app/src/main/java/com/elvorance/client/auth/ElvoranceAuthBridgePlugin.java": "f27b933d0b61a35ee78e743194ec0859273564d149a46c4fef1e58872ebd41dc",
-    "apps/client-mobile/ios/App/App/Auth/AuthBrowserSession.swift": "22334d35b5717829af800ea8ec8b732897e6ae01c52382cd450205b925b5bd41",
-    "apps/client-mobile/ios/App/App/Auth/AuthRedirect.swift": "7b51a077bb17b63050b547513172d743169a8088ee6343720007d305bbadbba5",
-    "apps/client-mobile/ios/App/App/Auth/AuthSecureStore.swift": "ca7908ff8f72549539896e45b6310a5db073aa69bcee274646b52db133b1f35d",
-    "apps/client-mobile/ios/App/App/Auth/ElvoranceAuthBridgePlugin.swift": "e7dc872b4fd98c61afb715835b12655be01fa1be48a5b689f309f0bb4d57b3d3",
-    "apps/client-mobile/ios/App/App/ClientBridgeViewController.swift": "d777b28a06204f8cb2f22ac1ebad98374cd1277898fc046cc78c1cb7e2d771af",
-    "infra/railway/staging/http.mts": "cc8d3398780aeac5dca4a6459920aee998ce44d6a6e6fc3e016f8263c152e509",
-    "infra/railway/staging/journey.mts": "068d714498e09317a2712e6a7138d44437bd059aa588160a37d7136a02b9b843",
-    "infra/railway/staging/policy-checks.mts": "0be4b6b16524df68689e3ec73868a3d3a4f5f50c6260837f391e259cfb95e88c",
-    "infra/railway/staging/target.mts": "0e9491538a9c4d2ec524d3c64f97cc399a0109b2e28f161c1fe30590210f1866",
     "services/sales/src/transport/service-request-routes.ts": "31bc15be67d4db3386b0ed6d480143a21100fb22c6d55549275a94c742c0ded5",
-    "services/delivery/src/application/projects.ts": "ca71422cbf6f884620136e7868a2504bdfe90f01afb779b31b7256a53c5a14f9",
-    "services/billing/src/domain/model.ts": "b76781f3f351a971a9a2cf5908e0d832030bc73103572e157a8f008dd4940250",
-    "infra/railway/staging/load.mts": "6c587e78ce4e5018ff66f01980ee4ef77affee7c707cbe27afa8de1c92e2fd6d",
-    "apps/admin-web/src/server/export.ts": "c8b962d8912c6b1aff95fef86040ecb8751b36298781856f425a68fa8d2d5eb5"
+    "services/tracking/src/application/sessions.ts": "35bc4c2364ae6892350c02316a66d307a647948939af88d085e329a31e3ee0ca",
+    "services/tracking/src/transport/routes.ts": "b521ece511103019bd0c9d2d401d532c8eb0ee119b44e961cb387ae56b977974"
   },
   "bindings": [
     {
@@ -7276,6 +7283,589 @@
         "apps/admin-web/src/server/operations.ts",
         "apps/admin-web/src/server/workspace.ts",
         "services/sales/src/transport/service-request-routes.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:369cac2812cb:1",
+      "sourceFingerprint": "c59a31cfb097c078232be93510f0cdb1e9cafafe1f944d132cbe619c8138396c",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "navigation-delegate",
+      "rationale": "Opens the email-contact form locally; the later submit delegates to AuthenticationSettingsApi.requestContact. No HTTP controller is implemented by this button.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:3c58b2647981:1",
+      "sourceFingerprint": "287ade67905c4ed88381876d0d11cd881d31b80359baa5a5679da5039642a7d0",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "navigation-delegate",
+      "rationale": "Opens the WhatsApp-contact form locally; the later submit delegates to AuthenticationSettingsApi.requestContact. This is not a mounted authentication route.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:40b4e4571fbc:1",
+      "sourceFingerprint": "70ddf32f0f5f96d5539a2aee02d81547927651a3753d37d78fded4197e30b369",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "Native submit button delegates to the settings form submit listener in the same source; AuthenticationSettingsApi.select is an injected port, not a registered HTTP endpoint.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:6be3c8ea5f69:1",
+      "sourceFingerprint": "66d407141ba12fcf5756eb6aa36dac865fe071b95c3b42db0f7553629871fb9c",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "The settings submit listener snapshots the displayed version and calls the injected AuthenticationSettingsApi.select port. The production admin controller and authorization binding remain unimplemented.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:6be3c8ea5f69:2",
+      "sourceFingerprint": "4edefba36c02cbd0892167708fcb78644f3b324c715d55836a65f910b18e01c3",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "The contact submit listener validates and clears the password field then calls injected AuthenticationSettingsApi.requestContact. This source trace does not invent an authenticated HTTP route.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:72bd4875704d:1",
+      "sourceFingerprint": "b603a9d0084b0a131cf77bc505d9253d84e9f04626cd8d7c06e24b897bc407d2",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "navigation-delegate",
+      "rationale": "Returns to load(), which invokes the injected AuthenticationSettingsApi.configuration port and redraws settings. No backend route can be claimed from this local navigation.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:9db35155e918:1",
+      "sourceFingerprint": "ff3344dd28e758a9d3e391e1a08c6703ef255a9c9c801144d41b1fc94696e9a3",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "resource-lifecycle",
+      "rationale": "run() invokes a supplied async operation with an AbortSignal and owns busy/error/disposal handling. Its call sites are typed AuthenticationSettingsApi ports, not discovered HTTP controllers.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:9ebb37fa9fe3:1",
+      "sourceFingerprint": "7a9f9f2f20f510c3488640ab203e80438cac41a8fb4831f0e547824732f06b89",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "Retry invokes load() and the injected AuthenticationSettingsApi.configuration port. The component has no production HTTP implementation or application mounting.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:c7b923856311:1",
+      "sourceFingerprint": "4be6949d17ba7a8ca2772c7c3e710bec68c8003e414f36700e52cb9a9f861a03",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "This submit button is handled by the contact form listener and its requestContact API port in the same source. It does not itself send an OTP or define a controller.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication-settings.ts:f23635a9a495:1",
+      "sourceFingerprint": "5683e952aa487db893b4d4f7b840908d1327bd3db9c4668a58991a24c0b92f93",
+      "sourceFileSha256": "86c6e357dff0cd187cf697acec5bba07292357a0acd62886e9c3ddd76b20a82a",
+      "category": "callback-adapter",
+      "rationale": "Refresh delegates to load() and the injected configuration port. The source establishes presentation-to-port dispatch only; real admin API integration remains required.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication.ts:74d70aff092a:1",
+      "sourceFingerprint": "af6e478de0483c33c61c259dd5bfafe682d500aec8c9c4a12572cd7b4f0d6bfc",
+      "sourceFileSha256": "05a8586ae13ff284dc7a52d187d7165ebef788f738e65d819b1bdf0ca1360f80",
+      "category": "callback-adapter",
+      "rationale": "Retry invokes load(), which calls the injected AuthenticationApi.configuration port. No registered HTTP or OIDC interaction endpoint is supplied by this component.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication.ts:9db35155e918:1",
+      "sourceFingerprint": "2866c4958319affd2086ef8f90651d249ac63b6f1ee17d84febe234d0bc9f670",
+      "sourceFileSha256": "05a8586ae13ff284dc7a52d187d7165ebef788f738e65d819b1bdf0ca1360f80",
+      "category": "resource-lifecycle",
+      "rationale": "perform() runs the supplied AuthenticationApi operation with an AbortSignal, sequence check and error handling. The port implementation and OIDC bridge are deliberately absent.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/authentication.ts:db6caaf0e0c2:1",
+      "sourceFingerprint": "c5e15b85b3b215031e6cd4ef13c81a4ef12395a3cc7fb3d68fa5210fe71e5f8d",
+      "sourceFileSha256": "05a8586ae13ff284dc7a52d187d7165ebef788f738e65d819b1bdf0ca1360f80",
+      "category": "auth-host",
+      "rationale": "The host callback is invoked after injected verifyOtp succeeds. It does not issue, store or validate an OIDC session; production host integration remains an activation gate.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+      "sourceFingerprint": "bbcee6cf213933af2dceba9c3ab5849f55a91b5d7779d899f7a61afa182987cd",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "navigation-delegate",
+      "rationale": "Navigates within credentialScreen to the registration presentation mode through its injected navigate callback. This is neither public account provisioning nor a registered backend endpoint.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+      "sourceFingerprint": "662bd582eadc65d1f81517026a127ec411aa5cd0093e49a99262df0fb06a43eb",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "navigation-delegate",
+      "rationale": "Navigates locally to the login presentation mode through the typed navigate callback; no HTTP request or identity-provider session is created here.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+      "sourceFingerprint": "cfeed7b6335b43e80abb2ba52d4903436256b026f5345a2ed6891c70ebc72f73",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "callback-adapter",
+      "rationale": "The mode-dependent submit button uses the credential form submit listener, then a typed presentation callback. Register/login/recovery HTTP implementations are not part of this source.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+      "sourceFingerprint": "1f8582dd9e75b16dca8b65215c43b09e5732614fa30f2380d4b24bdcbd99e12f",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "callback-adapter",
+      "rationale": "The credential listener validates, collects and clears form values before calling submit(values). authentication.ts maps modes to injected API ports, not registered production controllers.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+      "sourceFingerprint": "49b6dbc42c7236be86d3c008f77bd538f5cc2bec1a3d64c54a46a8b30e02b72d",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "local-form-state",
+      "rationale": "Clears only the password-confirmation input custom-validity message while the user edits it. This local validation listener has no network or persistence side effect.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+      "sourceFingerprint": "0785787662cb9e9188df84f5b13eed4ea7f57c848de3ae724b72e6166dcee90f",
+      "sourceFileSha256": "ace6f05821dd24c53862d14b81b3be30d0e26fac18826f24e254b1b2bff8e0f2",
+      "category": "navigation-delegate",
+      "rationale": "Switches to the forgotten-password presentation through navigate(forgot); recovery is later delegated through an injected port, with no live issuer session implied.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
+      "sourceFingerprint": "12e57f80abcbc8598e90fcf10bcb4b05ce57a5b4b4116a2c8fb3b31bf76e3f6a",
+      "sourceFileSha256": "2ca0cdbe532d93dd795f4632ec8eefcdc1cda3b3530bb926a96946683a6333c2",
+      "category": "callback-adapter",
+      "rationale": "The shared button helper attaches a caller-supplied click callback, or uses native submit when none is supplied. Domain behavior belongs to its typed callers, not an implicit endpoint.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:1fa39d4de630:1",
+      "sourceFingerprint": "63fb85beb4d56771e1a6f7be1b154e00f75a3993324968b288aa3505d96c8c1a",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "navigation-delegate",
+      "rationale": "Invokes the injected back callback to return from OTP entry to local credentials/settings. Production page routing and authentication integration remain outside this component.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:5fe95578c67f:1",
+      "sourceFingerprint": "987c95cb211c7031d3ad9a4bff435d2fedfd6ed1116e4c790c309e1aa5dac7a0",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "callback-adapter",
+      "rationale": "The OTP submit button is handled by the adjacent form submit listener. Its injected verify callback is not an implemented identity HTTP endpoint.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:6be3c8ea5f69:1",
+      "sourceFingerprint": "272664bacc095b8eb3c0bd5566fd310b65834c1f3141a89737c8392ebe8cff10",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "callback-adapter",
+      "rationale": "Normalizes and validates OTP/password fields, clears secret inputs and invokes verify. Authentication hosts map the callback to verifyOtp/resetPassword/verifyContact ports; real controllers remain missing.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:8a27a86f7e50:1",
+      "sourceFingerprint": "82a57690cb3ff7e4ecdee26707a9f616b333d24440d0e93c410839e005848e61",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "local-form-state",
+      "rationale": "Normalizes the OTP field on input using normalizeOtp; this does not verify a code, read persisted challenges or perform any network request.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:bb8b4da56eed:1",
+      "sourceFingerprint": "01b3be66b567e61f4182b637d9ccadd7f69c98d29d7dfbc24f6e3312691161f8",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "callback-adapter",
+      "rationale": "Invokes the injected resend callback, which hosts map to resendOtp/resendContact API ports. Backend enforcement and real delivery cannot be inferred from this button trace.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:ce866defd047:1",
+      "sourceFingerprint": "49b6dbc42c7236be86d3c008f77bd538f5cc2bec1a3d64c54a46a8b30e02b72d",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "local-form-state",
+      "rationale": "Clears only the OTP recovery password-confirmation validation message on input. No authentication or backend side effect exists in this listener.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/otp-screen.ts:d9ac88e6d7a2:1",
+      "sourceFingerprint": "87e4958e308011a7541f0531b5aef33c58a48afa223a9ef868f766159fa2f699",
+      "sourceFileSha256": "3eff0c26e877847873fd0078b5439d99ee1715dac43d54e225ce1ddd80b27ad1",
+      "category": "local-form-state",
+      "rationale": "Reads pasted text, normalizes six OTP digits and emits the input event. Clipboard text is not persisted or sent until an explicit, separately handled submission.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "packages/contracts/src/authentication.ts",
+        "packages/ui/src/auth/dom.ts",
+        "packages/ui/src/auth/authentication.ts",
+        "packages/ui/src/auth/authentication-settings.ts",
+        "packages/ui/src/auth/credential-screens.ts",
+        "packages/ui/src/auth/otp-screen.ts"
+      ],
+      "nativeMembers": []
+    },
+    {
+      "featureId": "handler:services/identity/src/modules/iam/authentication/services/authentication.service.ts:9db35155e918:1",
+      "sourceFingerprint": "40169243fc3c4dc8f4b38516dc72cd53f460e0170c7ffce616f81fe43ef9255a",
+      "sourceFileSha256": "be14d9cae3b948f82b4aecdd34a6f3565978ddabf0adc33aa2e7cb9ad5261efb",
+      "category": "resource-lifecycle",
+      "rationale": "The private padded() helper runs an internal application-service closure and pads completion time in finally. It is not a request handler, registered route or authorization boundary.",
+      "resolves": [
+        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
+      ],
+      "backendRouteIds": [],
+      "delegateFeatureIds": [],
+      "evidencePaths": [
+        "services/identity/src/modules/iam/authentication/services/authentication.service.ts"
       ],
       "nativeMembers": []
     }

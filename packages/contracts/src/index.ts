@@ -182,3 +182,5 @@ export const eventTypes = {
   discountApprovalRequested: 'sales.discount_approval_requested.v1',
   discountApprovalDecided: 'sales.discount_approval_decided.v1',
 } as const;
+
+export * from './authentication.ts';

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "c74bddd079a9a214de10e7cd041ddaa4704d96a85686520d0b9453bcaa4f0746",
+  "sourceDigest": "29631bea2c94a0d8512bad906887f210ec9b2caba83f29cfeafb10037bb4900e",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -178,7 +178,10 @@
       "sourceRoot": "services/identity",
       "proposedAccountableRole": "identity domain maintainer (named owner UNASSIGNED)",
       "databaseOwnership": "separate owned database/role; migrations in service infrastructure; verified execution recorded separately",
-      "migrationFiles": ["services/identity/src/infrastructure/migrations/001_initial.ts"],
+      "migrationFiles": [
+        "services/identity/src/infrastructure/migrations/001_initial.ts",
+        "services/identity/src/infrastructure/migrations/004_authentication.ts"
+      ],
       "routeIds": [
         "api-route:identity:backend:GET /health",
         "api-route:identity:backend:GET /ready",
@@ -414,7 +417,7 @@
     {
       "name": "@elvorance/ui",
       "path": "packages/ui/package.json",
-      "dependencies": { "@elvorance/design-system": "2.0.0" }
+      "dependencies": { "@elvorance/contracts": "2.0.0", "@elvorance/design-system": "2.0.0" }
     },
     {
       "name": "@elvorance/api-gateway",
@@ -473,9 +476,11 @@
       "path": "services/identity/package.json",
       "dependencies": {
         "@elvorance/contracts": "2.0.0",
-        "@elvorance/service-kit": "2.0.0",
         "@elvorance/events": "2.0.0",
-        "fastify": "5.12.8"
+        "@elvorance/service-kit": "2.0.0",
+        "argon2": "0.44.0",
+        "fastify": "5.12.8",
+        "nodemailer": "10.1.4"
       }
     },
     {
@@ -1062,6 +1067,7 @@
     { "source": "packages/app-runtime/src/index.ts", "specifier": "./utilities.ts" },
     { "source": "packages/app-runtime/src/index.ts", "specifier": "./demo-workflows.ts" },
     { "source": "packages/contracts/src/index.ts", "specifier": "./catalog.ts" },
+    { "source": "packages/contracts/src/index.ts", "specifier": "./authentication.ts" },
     { "source": "packages/demo-data/src/index.ts", "specifier": "@elvorance/questionnaire" },
     { "source": "packages/events/src/index.ts", "specifier": "amqplib" },
     { "source": "packages/events/src/index.ts", "specifier": "./topology.ts" },
@@ -1265,6 +1271,25 @@
       "specifier": "./migrations.ts"
     },
     { "source": "packages/service-kit/src/validation.ts", "specifier": "./errors.ts" },
+    { "source": "packages/ui/src/auth/auth-layout.ts", "specifier": "./dom.ts" },
+    {
+      "source": "packages/ui/src/auth/authentication-settings.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    { "source": "packages/ui/src/auth/authentication-settings.ts", "specifier": "./dom.ts" },
+    { "source": "packages/ui/src/auth/authentication-settings.ts", "specifier": "./otp-screen.ts" },
+    { "source": "packages/ui/src/auth/authentication.ts", "specifier": "@elvorance/contracts" },
+    { "source": "packages/ui/src/auth/authentication.ts", "specifier": "./auth-layout.ts" },
+    { "source": "packages/ui/src/auth/authentication.ts", "specifier": "./credential-screens.ts" },
+    { "source": "packages/ui/src/auth/authentication.ts", "specifier": "./dom.ts" },
+    { "source": "packages/ui/src/auth/authentication.ts", "specifier": "./otp-screen.ts" },
+    { "source": "packages/ui/src/auth/credential-screens.ts", "specifier": "@elvorance/contracts" },
+    { "source": "packages/ui/src/auth/credential-screens.ts", "specifier": "./dom.ts" },
+    { "source": "packages/ui/src/auth/index.ts", "specifier": "./authentication.ts" },
+    { "source": "packages/ui/src/auth/index.ts", "specifier": "./otp-screen.ts" },
+    { "source": "packages/ui/src/auth/index.ts", "specifier": "./authentication-settings.ts" },
+    { "source": "packages/ui/src/auth/otp-screen.ts", "specifier": "@elvorance/contracts" },
+    { "source": "packages/ui/src/auth/otp-screen.ts", "specifier": "./dom.ts" },
     { "source": "packages/ui/src/index.ts", "specifier": "./primitives.ts" },
     { "source": "packages/ui/src/index.ts", "specifier": "./buttons.ts" },
     { "source": "packages/ui/src/index.ts", "specifier": "./forms.ts" },
@@ -1705,12 +1730,176 @@
     },
     { "source": "services/identity/src/domain/model.ts", "specifier": "@elvorance/contracts" },
     {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "../persistence/authentication.repository.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "../persistence/iam/auth-account.repository.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "../../modules/iam/authentication/account.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/auth-channel.service.ts",
+      "specifier": "../../modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/email-auth.transport.ts",
+      "specifier": "nodemailer"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/email-auth.transport.ts",
+      "specifier": "../../modules/iam/authentication/helpers/contact-identity.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/email-auth.transport.ts",
+      "specifier": "../../modules/iam/authentication/helpers/otp-codec.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/green-api-whatsapp-auth.transport.ts",
+      "specifier": "./delivery-config.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/green-api-whatsapp-auth.transport.ts",
+      "specifier": "./green-api.config.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/green-api-whatsapp-auth.transport.ts",
+      "specifier": "./whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/meta-whatsapp-auth.transport.ts",
+      "specifier": "./delivery-config.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/meta-whatsapp-auth.transport.ts",
+      "specifier": "./whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "../../modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "../../modules/iam/authentication/helpers/contact-identity.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "../../modules/iam/authentication/helpers/otp-codec.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+      "specifier": "./auth-channel.service.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "../../modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "./otp-delivery.service.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "./email-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "./whatsapp-auth.adapter.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "specifier": "./secret-box.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/secret-box.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+      "specifier": "./delivery-config.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+      "specifier": "./green-api-whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+      "specifier": "./meta-whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+      "specifier": "./whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+      "specifier": "./whatsapp-auth.transport.ts"
+    },
+    {
       "source": "services/identity/src/infrastructure/migrations/001_initial.ts",
       "specifier": "@elvorance/service-kit"
     },
     {
       "source": "services/identity/src/infrastructure/migrations/001_initial.ts",
       "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/migrations/004_authentication.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/migrations/004_authentication.ts",
+      "specifier": "../persistence/authentication.repository.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/persistence/authentication.repository.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/persistence/authentication.repository.ts",
+      "specifier": "../../modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/persistence/iam/auth-account.repository.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/infrastructure/persistence/iam/auth-account.repository.ts",
+      "specifier": "../../../modules/iam/authentication/account.ts"
+    },
+    {
+      "source": "services/identity/src/infrastructure/persistence/iam/auth-account.repository.ts",
+      "specifier": "../../../modules/iam/authentication/helpers/contact-identity.ts"
     },
     {
       "source": "services/identity/src/infrastructure/repository.ts",
@@ -1724,6 +1913,174 @@
     { "source": "services/identity/src/main.ts", "specifier": "@elvorance/events" },
     { "source": "services/identity/src/main.ts", "specifier": "./infrastructure/repository.ts" },
     { "source": "services/identity/src/main.ts", "specifier": "./app.ts" },
+    {
+      "source": "services/identity/src/modules/iam/authentication/account.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/account.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/account.ts",
+      "specifier": "./types.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/input.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/input.ts",
+      "specifier": "./contact-identity.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/otp-codec.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/otp-codec.ts",
+      "specifier": "argon2"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/otp-codec.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/helpers/rejection.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../helpers/rejection.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../../../../infrastructure/persistence/iam/auth-account.repository.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../../../../infrastructure/persistence/authentication.repository.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../../../../infrastructure/auth-channel/auth-channel.service.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../../../../infrastructure/auth-channel/otp-delivery.service.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../account.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../helpers/contact-identity.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../helpers/input.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../helpers/otp-codec.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "../types.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "./password.service.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "./otp.service.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "specifier": "./login-attempt.service.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/login-attempt.service.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/login-attempt.service.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/login-attempt.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "../../../../infrastructure/persistence/authentication.repository.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "../helpers/contact-identity.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "../helpers/otp-codec.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "../helpers/rejection.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/otp.service.ts",
+      "specifier": "../types.ts"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/password.service.ts",
+      "specifier": "argon2"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/password.service.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/services/password.service.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/identity/src/modules/iam/authentication/types.ts",
+      "specifier": "@elvorance/contracts"
+    },
     { "source": "services/identity/src/transport/routes.ts", "specifier": "fastify" },
     {
       "source": "services/identity/src/transport/routes.ts",
@@ -2639,6 +2996,130 @@
       "specifier": "../../services/api-gateway/src/domain/routes.ts"
     },
     { "source": "tests/backend/http-response-semantics.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/identity-auth/authentication.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/identity-auth/authentication.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    { "source": "tests/backend/identity-auth/authentication.test.ts", "specifier": "./fixture.ts" },
+    {
+      "source": "tests/backend/identity-auth/authentication.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/account.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/authentication.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/types.ts"
+    },
+    { "source": "tests/backend/identity-auth/delivery.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/identity-auth/delivery.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/identity-auth/delivery.test.ts", "specifier": "./fixture.ts" },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/secret-box.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/delivery-config.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/green-api-whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/meta-whatsapp-auth.transport.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/green-api.config.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/delivery.test.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/email-auth.transport.ts"
+    },
+    { "source": "tests/backend/identity-auth/fixture.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/identity-auth/fixture.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/identity-auth/fixture.ts", "specifier": "@elvorance/service-kit" },
+    { "source": "tests/backend/identity-auth/fixture.ts", "specifier": "@elvorance/contracts" },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/persistence/authentication.repository.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/services/authentication.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/services/otp.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/services/login-attempt.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/services/password.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/account.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/auth-channel.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/secret-box.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/delivery-config.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/fixture.ts",
+      "specifier": "../../../services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts"
+    },
+    { "source": "tests/backend/identity-auth/otp.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/identity-auth/otp.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/identity-auth/otp.test.ts", "specifier": "./fixture.ts" },
+    {
+      "source": "tests/backend/identity-auth/otp.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/helpers/otp-codec.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/otp.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "node:test"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "./fixture.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/account.ts"
+    },
     { "source": "tests/backend/identity-configuration.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/identity-configuration.test.ts", "specifier": "node:assert/strict" },
     {
@@ -3673,6 +4154,14 @@
     { "source": "tests/ux/component_inventory.mts", "specifier": "node:fs/promises" },
     { "source": "tests/ux/component_inventory.mts", "specifier": "node:crypto" },
     { "source": "tests/ux/component_inventory.mts", "specifier": "node:path" },
+    { "source": "tests/ux/identity-pages.test.cts", "specifier": "node:test" },
+    { "source": "tests/ux/identity-pages.test.cts", "specifier": "node:assert/strict" },
+    { "source": "tests/ux/identity-pages.test.cts", "specifier": "jsdom" },
+    {
+      "source": "tests/ux/identity-pages.test.cts",
+      "specifier": "../../packages/ui/src/auth/index.ts"
+    },
+    { "source": "tests/ux/identity-pages.test.cts", "specifier": "@elvorance/contracts" },
     {
       "source": "tests/ux/server-entry.ts",
       "specifier": "../../packages/api-client/src/live-workspace.ts"
@@ -4067,6 +4556,11 @@
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "node:fs/promises" },
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "node:assert/strict" },
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "prettier" },
+    { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:fs/promises" },
+    { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:path" },
+    { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:url" },
+    { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:child_process" },
+    { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/test-local-identity.mts", "specifier": "esbuild" },
     { "source": "tooling/scripts/test-local-identity.mts", "specifier": "node:child_process" },
     { "source": "tooling/scripts/test-local-identity.mts", "specifier": "node:path" },

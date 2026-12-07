@@ -7,6 +7,7 @@ from __future__ import annotations
 import argparse, hashlib, json, re, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from stable_capture import stable_screenshot
 
 ROOT = Path(__file__).resolve().parents[2]
 # Use the same CPU raster/compositor path for baseline, candidate and repeat.
@@ -79,10 +80,11 @@ def run(args):
                         axe = page.evaluate('''async () => {const r=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});return {violations:r.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),incomplete:r.incomplete.map(v=>({id:v.id,nodes:v.nodes.length})),passes:r.passes.length};}''')
                     file = f'{app}-{name}-{width}.png'
                     digest = None
+                    capture_attempts = None
                     if args.screenshots and width != 320:
-                        page.screenshot(path=str(args.output/file),full_page=True,animations='disabled')
+                        capture_attempts = stable_screenshot(page, args.output/file)
                         digest = hashlib.sha256((args.output/file).read_bytes()).hexdigest()
-                    result={'app':app,'route':name,'width':width,'routeDefinition':route,'params':params,'fixture':case.get('fixture','default'),'diagnostics':diagnostics,'axe':axe,'pageErrors':errors.copy(),'screenshot':file if digest else None,'sha256':digest}
+                    result={'app':app,'route':name,'width':width,'routeDefinition':route,'params':params,'fixture':case.get('fixture','default'),'diagnostics':diagnostics,'axe':axe,'pageErrors':errors.copy(),'screenshot':file if digest else None,'sha256':digest,'captureAttempts':capture_attempts}
                     results.append(result)
                     print(app,name,width,'overflow' if diagnostics['overflow'] else 'fits', 'axe='+str(len(axe['violations'])) if axe else '', flush=True)
                     (args.output/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))

@@ -1,0 +1,25 @@
+name: Identity OTP and presentation verification
+on:
+  pull_request:
+  push:
+    branches: [main, feat/identity-otp-reference]
+permissions:
+  contents: read
+jobs:
+  identity-auth:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: npm audit --audit-level=low
+      - run: npm run check:types
+      - run: npm run check:boundaries
+      - run: npm run test:identity:auth

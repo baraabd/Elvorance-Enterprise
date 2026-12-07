@@ -6,9 +6,12 @@
   "exports": {
     ".": "./src/index.ts",
     "./primitives": "./src/primitives.ts",
-    "./enterprise-ux": "./src/enterprise-ux.ts"
+    "./enterprise-ux": "./src/enterprise-ux.ts",
+    "./auth": "./src/auth/index.ts",
+    "./auth/styles": "./src/auth/authentication.css"
   },
   "dependencies": {
+    "@elvorance/contracts": "2.0.0",
     "@elvorance/design-system": "2.0.0"
   },
   "devDependencies": {

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "c74bddd079a9a214de10e7cd041ddaa4704d96a85686520d0b9453bcaa4f0746",
+  "sourceDigest": "29631bea2c94a0d8512bad906887f210ec9b2caba83f29cfeafb10037bb4900e",
   "status": "BLOCKED",
   "semanticStatus": "SOURCE_TRACE_COMPLETE_NOT_RUNTIME_ACCEPTANCE",
-  "sourceBoundDecisions": 304,
+  "sourceBoundDecisions": 332,
   "scope": "Extractor warning classification, not completeness certification, test execution or workflow coverage.",
   "unknownWarningsFailClosed": true,
   "totals": {
-    "unresolvedRecords": 1273,
+    "unresolvedRecords": 1305,
     "recordsWithSemanticGaps": 0,
-    "recordsWithOnlyTestMappingDebt": 1273,
+    "recordsWithOnlyTestMappingDebt": 1305,
     "workflowsWithoutTestCandidates": 239
   },
-  "categoryCounts": { "test-mapping": 1273 },
+  "categoryCounts": { "test-mapping": 1305 },
   "byCategory": {
     "test-mapping": [
       "account-lifecycle:apps/admin-web/src/app.ts:c83e652f3ba1:1",
@@ -647,6 +647,31 @@
       "failure-state:services/communications/src/application/conversations.ts:b3ac817d2cbb:1",
       "failure-state:services/delivery/src/application/projects.ts:0f90b7ace075:1",
       "failure-state:services/identity/src/application/profile.ts:ed607161c154:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:0f24077ae01f:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:bb58f84f0261:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:fed4475f0383:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:7dd5b806c489:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:c0c94ac1e019:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1d30d8a6c28b:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1f70e72f69a6:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:26cc0113edfa:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:39591a8889fb:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dc4b2125066:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dd5b806c489:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:a869ffb2f7e0:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c0c94ac1e019:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c90c6f20d605:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:ca0338ae7ba0:1",
+      "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:f0b147b7c1f8:1",
+      "failure-state:services/identity/src/infrastructure/persistence/authentication.repository.ts:03d2e95c7808:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:9a56e2b821cc:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:a81fd277649a:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:acec996b81cc:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:c3741013ab15:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:473cfc094346:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f2d229b9a4bd:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f34596dd14c3:1",
+      "failure-state:services/identity/src/modules/iam/authentication/helpers/rejection.ts:ef66cf289f01:1",
       "failure-state:services/sales/src/application/assignment.ts:313df5dfe161:1",
       "failure-state:services/sales/src/application/assignment.ts:a869ffb2f7e0:1",
       "failure-state:services/sales/src/application/assignment.ts:c82c0b8aebf1:1",
@@ -922,6 +947,13 @@
       "handler:packages/questionnaire/src/sync.ts:2b39bd848660:1",
       "handler:packages/questionnaire/src/sync.ts:2b39bd848660:2",
       "handler:packages/questionnaire/src/sync.ts:919bb0e0b52a:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+      "handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+      "handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
       "handler:packages/ui/src/forms.ts:7ced19a942ec:1",
       "handler:packages/ui/src/page-heads.ts:389ebf037c65:1",
       "permission:packages/mobile-platform/src/index.ts:1f8a6e3308c2:1",
@@ -24676,6 +24708,931 @@
       "disposition": "OPEN_NOT_ACCEPTED"
     },
     {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:0f24077ae01f:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+        "line": 43,
+        "endLine": 43,
+        "fingerprint": "82a6b5240822d1f7c83020a511f1caeeb029db08bfbf6323ed98951ab8582e38"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:0f24077ae01f:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:0f24077ae01f:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:0f24077ae01f:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:bb58f84f0261:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+        "line": 45,
+        "endLine": 45,
+        "fingerprint": "6e5cab981ccdc8ff9f6689cbdec3820cbcfa5954a10bd6e4582c9b808631a5a7"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:bb58f84f0261:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:bb58f84f0261:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:bb58f84f0261:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:fed4475f0383:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts",
+        "line": 47,
+        "endLine": 47,
+        "fingerprint": "beefefe473eccb19eb280c81ba0e493e87d58ce65aa4c463bbeb6063c2c0f64a"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:fed4475f0383:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:fed4475f0383:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/otp-delivery.service.ts:fed4475f0383:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:7dd5b806c489:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+        "line": 27,
+        "endLine": 27,
+        "fingerprint": "fe1decd2ac6ba49a769f2d4d24859e305e0fdd337d14f6449d1579ad2d622aa3"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:7dd5b806c489:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:7dd5b806c489:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:7dd5b806c489:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:c0c94ac1e019:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts",
+        "line": 25,
+        "endLine": 25,
+        "fingerprint": "f13122ebdc399f6f74cc59c6587b36ea91d4a41afde35416d687f8020855f736"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:c0c94ac1e019:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:c0c94ac1e019:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.adapter.ts:c0c94ac1e019:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1d30d8a6c28b:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 49,
+        "endLine": 49,
+        "fingerprint": "07edebda3e28097ba1d4774ffc004b90dce2a8b0becd6c5e7aff4c5a5cfd9a88"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1d30d8a6c28b:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1d30d8a6c28b:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1d30d8a6c28b:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1f70e72f69a6:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 40,
+        "endLine": 40,
+        "fingerprint": "fcab554e710bf75e46989efb4fbee7bce9b8760709c3b8790c90862c6dde3995"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1f70e72f69a6:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1f70e72f69a6:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:1f70e72f69a6:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:26cc0113edfa:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 45,
+        "endLine": 45,
+        "fingerprint": "7adc1ff2be4cfe8b998a6ec4f7ac4c48b115441843c65afd4fc6dd41f328cabd"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:26cc0113edfa:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:26cc0113edfa:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:26cc0113edfa:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:39591a8889fb:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 40,
+        "endLine": 40,
+        "fingerprint": "989f53713a9a8180a331e776b9d8db559d89097027b1f3b33b85726c4f8d1a82"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:39591a8889fb:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:39591a8889fb:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:39591a8889fb:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dc4b2125066:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 55,
+        "endLine": 60,
+        "fingerprint": "b74cd40af71d51e00f633a7f5f8ea9c4f3a238d6f51641c895b88f67732e0400"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dc4b2125066:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dc4b2125066:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dc4b2125066:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dd5b806c489:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 50,
+        "endLine": 50,
+        "fingerprint": "fe1decd2ac6ba49a769f2d4d24859e305e0fdd337d14f6449d1579ad2d622aa3"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dd5b806c489:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dd5b806c489:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:7dd5b806c489:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:a869ffb2f7e0:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 54,
+        "endLine": 54,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:a869ffb2f7e0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:a869ffb2f7e0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:a869ffb2f7e0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c0c94ac1e019:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 47,
+        "endLine": 47,
+        "fingerprint": "f13122ebdc399f6f74cc59c6587b36ea91d4a41afde35416d687f8020855f736"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c0c94ac1e019:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c0c94ac1e019:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c0c94ac1e019:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c90c6f20d605:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 48,
+        "endLine": 49,
+        "fingerprint": "cd9a4baf2eb1f679835d96e4e7b1a77ad1191dfadc4d3e962e4ae5d761b08daa"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c90c6f20d605:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c90c6f20d605:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:c90c6f20d605:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:ca0338ae7ba0:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 46,
+        "endLine": 47,
+        "fingerprint": "ce87ce2fd5a381de82a43830ba479d6c20d8cd07eedb7e91e254275d87fb0d2b"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:ca0338ae7ba0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:ca0338ae7ba0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:ca0338ae7ba0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:f0b147b7c1f8:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts",
+        "line": 53,
+        "endLine": 61,
+        "fingerprint": "659747605607f3104bf24b2fd80fc8baa910c1845ef675605e359e86c38f23a4"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:f0b147b7c1f8:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:f0b147b7c1f8:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/auth-channel/whatsapp-auth.transport.ts:f0b147b7c1f8:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/infrastructure/persistence/authentication.repository.ts:03d2e95c7808:1",
+      "source": {
+        "path": "services/identity/src/infrastructure/persistence/authentication.repository.ts",
+        "line": 36,
+        "endLine": 36,
+        "fingerprint": "ec85e9bbf04b9890a3552d3265b01925dd518bae1b92c2f53e86869fd11396aa"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/infrastructure/persistence/authentication.repository.ts:03d2e95c7808:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/infrastructure/persistence/authentication.repository.ts:03d2e95c7808:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/infrastructure/persistence/authentication.repository.ts:03d2e95c7808:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:9a56e2b821cc:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+        "line": 18,
+        "endLine": 22,
+        "fingerprint": "549aff93681b0580a9b822575eab4eb39a5210750a7fdeb1b2588eaa6947f02c"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:9a56e2b821cc:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:9a56e2b821cc:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:9a56e2b821cc:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:a81fd277649a:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+        "line": 13,
+        "endLine": 13,
+        "fingerprint": "0d2a30118ccbeaba8263f4d0ac3d6b39c9063e68dc54fc8743f5a839a08096c8"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:a81fd277649a:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:a81fd277649a:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:a81fd277649a:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:acec996b81cc:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+        "line": 8,
+        "endLine": 9,
+        "fingerprint": "b7282b06d55b5e065a4d95b950978c7db101ca44083c24591486cc4ff7911a03"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:acec996b81cc:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:acec996b81cc:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:acec996b81cc:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:c3741013ab15:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/contact-identity.ts",
+        "line": 9,
+        "endLine": 9,
+        "fingerprint": "414801c7b12c2385d1311f095d7d5d552f073e284f9c0e03ebb30383f28be065"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:c3741013ab15:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:c3741013ab15:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/contact-identity.ts:c3741013ab15:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:473cfc094346:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/input.ts",
+        "line": 18,
+        "endLine": 18,
+        "fingerprint": "8808e32478c8c6ea56ad42d339e1d4bc31d72edf3716bc61254dd17b51c51bee"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:473cfc094346:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:473cfc094346:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:473cfc094346:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f2d229b9a4bd:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/input.ts",
+        "line": 10,
+        "endLine": 10,
+        "fingerprint": "2d8d0a7b79d91ff501af3abd7e78155d961cbd86eeedde0eb74e82d464e39641"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f2d229b9a4bd:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f2d229b9a4bd:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f2d229b9a4bd:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f34596dd14c3:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/input.ts",
+        "line": 27,
+        "endLine": 31,
+        "fingerprint": "43b84a275329086fd61f2ab1a559f994ca7c5c7d19dd571d759c81584009189e"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f34596dd14c3:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f34596dd14c3:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/input.ts:f34596dd14c3:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/helpers/rejection.ts:ef66cf289f01:1",
+      "source": {
+        "path": "services/identity/src/modules/iam/authentication/helpers/rejection.ts",
+        "line": 12,
+        "endLine": 12,
+        "fingerprint": "a731400c191dd9ddf99f5a25da3cf965cc6f1dcf6d07e77c94baa267aff20752"
+      },
+      "owningService": "identity",
+      "targetService": "identity",
+      "mode": "backend",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/identity/src/modules/iam/authentication/helpers/rejection.ts:ef66cf289f01:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/identity/src/modules/iam/authentication/helpers/rejection.ts:ef66cf289f01:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/identity/src/modules/iam/authentication/helpers/rejection.ts:ef66cf289f01:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
       "featureId": "failure-state:services/sales/src/application/assignment.ts:313df5dfe161:1",
       "source": {
         "path": "services/sales/src/application/assignment.ts",
@@ -34844,6 +35801,265 @@
         },
         {
           "id": "PLANNED:e2e:handler:packages/questionnaire/src/sync.ts:919bb0e0b52a:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 94,
+        "endLine": 94,
+        "fingerprint": "bbcee6cf213933af2dceba9c3ab5849f55a91b5d7779d899f7a61afa182987cd"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:4b38abc13454:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 98,
+        "endLine": 98,
+        "fingerprint": "662bd582eadc65d1f81517026a127ec411aa5cd0093e49a99262df0fb06a43eb"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:569ab7304ad0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 65,
+        "endLine": 71,
+        "fingerprint": "cfeed7b6335b43e80abb2ba52d4903436256b026f5345a2ed6891c70ebc72f73"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:5fe95578c67f:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 73,
+        "endLine": 88,
+        "fingerprint": "1f8582dd9e75b16dca8b65215c43b09e5732614fa30f2380d4b24bdcbd99e12f"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:6be3c8ea5f69:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 63,
+        "endLine": 63,
+        "fingerprint": "49b6dbc42c7236be86d3c008f77bd538f5cc2bec1a3d64c54a46a8b30e02b72d"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:ce866defd047:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+      "source": {
+        "path": "packages/ui/src/auth/credential-screens.ts",
+        "line": 95,
+        "endLine": 95,
+        "fingerprint": "0785787662cb9e9188df84f5b13eed4ea7f57c848de3ae724b72e6166dcee90f"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/credential-screens.ts:e7130ca81e35:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "disposition": "OPEN_NOT_ACCEPTED"
+    },
+    {
+      "featureId": "handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
+      "source": {
+        "path": "packages/ui/src/auth/dom.ts",
+        "line": 48,
+        "endLine": 48,
+        "fingerprint": "12e57f80abcbc8598e90fcf10bcb4b05ce57a5b4b4116a2c8fb3b31bf76e3f6a"
+      },
+      "owningService": null,
+      "targetService": "identity",
+      "mode": "shared",
+      "targetSprint": "S02",
+      "reasons": [
+        {
+          "category": "test-mapping",
+          "reason": "No source-reference test mapping discovered; required tests remain planned, not executed."
+        }
+      ],
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:packages/ui/src/auth/dom.ts:f9db78ae399e:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
