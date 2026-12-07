@@ -1,0 +1,118 @@
+name: PR33 isolated main reconciliation
+on:
+  push:
+    branches: [repair/pr33-publication-20261207]
+    paths: [.github/workflows/pr33-reconcile.yml]
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 2356f3822e1d04ca1d615447173cd32ec6752069
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - name: Reconcile only the explicitly reviewed conflicts
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --no-commit --no-ff a60f7a2159aae5ecfbaaacbd6d634aba713f6f99 || test $? = 1
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          head = '2356f3822e1d04ca1d615447173cd32ec6752069'
+          main = 'a60f7a2159aae5ecfbaaacbd6d634aba713f6f99'
+          base = 'f732b013508d139b07806478f6fee96cf86a7865'
+          derived = [f'docs/production/{name}.json' for name in ['architecture-inventory', 'data-flow-inventory', 'feature-matrix', 'ownership-dependency-map', 'semantic-review', 'workflow-debt']]
+          allowed = set(derived + ['docs/production/semantic-bindings.json', 'package.json', 'tests/design-parity/artifacts/latest-results.json'])
+          conflicts = set(subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=U'], text=True).splitlines())
+          if not conflicts <= allowed:
+            raise SystemExit('Unexpected conflicts: ' + ', '.join(sorted(conflicts - allowed)))
+          def raw(ref, path):
+            return subprocess.check_output(['git', 'show', ref + ':' + path])
+          def read(ref, path):
+            return json.loads(raw(ref, path))
+          def write(path, data):
+            pathlib.Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+          package = read(head, 'package.json')
+          package['dependencies'] = read(main, 'package.json')['dependencies']
+          write('package.json', package)
+          path = 'docs/production/semantic-bindings.json'
+          b, o, m = [read(ref, path) for ref in [base, head, main]]
+          bi = {row['featureId']: row for row in b['bindings']}
+          mi = {row['featureId']: row for row in m['bindings']}
+          additions = 0
+          for row in o['bindings']:
+            key = row['featureId']
+            if row == bi.get(key):
+              continue
+            if key in mi and mi[key] != bi.get(key) and mi[key] != row:
+              raise SystemExit('Conflicting semantic decision: ' + key)
+            mi[key] = row
+            additions += key not in bi
+          if additions != 28:
+            raise SystemExit('Unexpected semantic annotation set')
+          for key, value in o['evidenceFiles'].items():
+            if value == b['evidenceFiles'].get(key):
+              continue
+            if key in m['evidenceFiles'] and m['evidenceFiles'][key] != b['evidenceFiles'].get(key) and m['evidenceFiles'][key] != value:
+              raise SystemExit('Conflicting semantic evidence: ' + key)
+            m['evidenceFiles'][key] = value
+          m['bindings'] = list(mi.values())
+          m['evidenceFiles'] = dict(sorted(m['evidenceFiles'].items()))
+          write(path, m)
+          for path in derived + ['tests/design-parity/artifacts/latest-results.json']:
+            pathlib.Path(path).write_bytes(raw(main, path))
+          subprocess.run(['git', 'add', '--', *sorted(allowed)], check=True)
+          if subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=U']).strip():
+            raise SystemExit('Unresolved merge entries remain')
+          PY
+      - run: npm exec --yes --package=prettier@3.6.2 -- prettier --write package.json package-lock.json docs/production/semantic-bindings.json
+      - name: Verify the reviewed merged lockfile
+        run: echo 'b286df53ec756092943549207ed529145411066d5b0a141bbfb4037bb1457b56  package-lock.json' | sha256sum --check
+      - run: npm ci
+      - run: npm audit --audit-level=low
+      - name: Regenerate both branches' complete inventory
+        run: npm run inventory:write
+      - name: Verify exact combined-source inventory checksums
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib
+          expected = {
+            'architecture-inventory.json': '4aeb697475ff67f019aac27115978381597a0d1e198c5a60f92bb40d82deaee7',
+            'data-flow-inventory.json': 'ee25cd9817fbea81671b903bfa0072a1b85a41188948c793aeeea81d54b44542',
+            'feature-matrix.json': '843c2363945474b3705be25799dccbf727a81b98a4aba68173fa0aab592d8dac',
+            'ownership-dependency-map.json': 'aa8fb9ef6d6fcc40f519f963445e88c3dcf712594ee7dd9d950e51735c7a8f05',
+            'semantic-review.json': '8eccd273124d69871b2361136a240663934dacc1a3b1d6b74dec780ff75c4f61',
+            'workflow-debt.json': 'd56168b18600943cacd0f560d28af211d919bd04575b3618435cfb96b429436a',
+          }
+          for name, digest in expected.items():
+            if hashlib.sha256((pathlib.Path('docs/production') / name).read_bytes()).hexdigest() != digest:
+              raise SystemExit('Reviewed combined inventory differs: ' + name)
+          PY
+      - run: npm run inventory:check
+      - run: npm run check:types
+      - run: npm run check:boundaries
+      - run: npm run test:identity:auth
+      - run: npm run check:format
+      - name: Commit the reconciled tree to an isolated branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 2356f3822e1d04ca1d615447173cd32ec6752069
+          test "$(cat .git/MERGE_HEAD)" = a60f7a2159aae5ecfbaaacbd6d634aba713f6f99
+          git add -- package.json package-lock.json docs/production/
+          git diff --cached --check
+          git commit -m 'merge: reconcile identity foundation with current main and preserve all changes'
+          git push origin HEAD:refs/heads/repair/pr33-reconciled-20261207
+          git show --stat --oneline HEAD
