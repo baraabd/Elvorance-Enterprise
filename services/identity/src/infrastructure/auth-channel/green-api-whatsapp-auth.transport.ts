@@ -46,10 +46,20 @@ export class GreenApiWhatsAppAuthTransport implements WhatsAppAuthTransport {
   ): Promise<WhatsAppProviderAcceptance> {
     // Recheck here before building a URL: never send a token to an arbitrary host,
     // including when a transport is constructed directly outside the delivery adapter.
-    if (!this.isConfigured()) throw new WhatsAppDeliveryError('EAUTH');
-    const origin = new URL(this.config.get('GREEN_API_URL')!).origin;
-    const instance = encodeURIComponent(this.config.get('GREEN_API_ID_INSTANCE')!);
-    const token = encodeURIComponent(this.config.get('GREEN_API_TOKEN')!);
+    const configuredUrl = this.config.get('GREEN_API_URL');
+    const configuredInstance = this.config.get('GREEN_API_ID_INSTANCE');
+    const configuredToken = this.config.get('GREEN_API_TOKEN');
+    if (
+      !configuredUrl ||
+      !isGreenApiOrigin(configuredUrl) ||
+      !configuredInstance ||
+      !/^[0-9]{1,32}$/u.test(configuredInstance) ||
+      !configuredToken?.trim()
+    )
+      throw new WhatsAppDeliveryError('EAUTH');
+    const origin = new URL(configuredUrl).origin;
+    const instance = encodeURIComponent(configuredInstance);
+    const token = encodeURIComponent(configuredToken);
     const endpoint = (method: 'getStateInstance' | 'sendMessage' | 'sendTemplate') =>
       `${origin}/waInstance${instance}/${method}/${token}`;
 

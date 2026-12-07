@@ -1,5 +1,5 @@
 import { mkdir, readdir } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { build } from 'esbuild';
@@ -18,10 +18,7 @@ for (const input of inputs) {
   const commonjs = input.endsWith('.cts');
   const output = resolve(
     out,
-    input
-      .split('/')
-      .at(-1)!
-      .replace(/\.(?:cts|ts)$/u, commonjs ? '.cjs' : '.mjs'),
+    basename(input).replace(/\.(?:cts|ts)$/u, commonjs ? '.cjs' : '.mjs'),
   );
   await build({
     entryPoints: [resolve(root, input)],

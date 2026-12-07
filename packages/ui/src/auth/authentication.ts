@@ -143,9 +143,10 @@ export function mountAuthentication(root: HTMLElement, options: AuthenticationOp
           );
       },
       () => {
-        if (challenge)
+        const currentChallenge = challenge;
+        if (currentChallenge)
           void perform(
-            (signal) => options.api.resendOtp(challenge!.challengeId, signal),
+            (signal) => options.api.resendOtp(currentChallenge.challengeId, signal),
             showChallenge,
           );
       },

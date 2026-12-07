@@ -34,8 +34,9 @@ test('OTP never persists plaintext; normalizes contact and has a non-secret resp
   const stored = await f.repository.transaction('tenant-a', (tx) =>
     tx.get<VerificationToken>('auth_verification_tokens', issued.challengeId),
   );
-  assert.equal(stored?.deliveryTarget, 'user@example.test');
-  assert.equal('rawCode' in stored!, false);
+  assert.ok(stored, 'Expected persisted verification challenge');
+  assert.equal(stored.deliveryTarget, 'user@example.test');
+  assert.equal('rawCode' in stored, false);
   assert.equal(JSON.stringify(stored).includes(issued.rawCode), false);
   const publicValue = f.otp.publicChallenge(issued);
   assert.equal('rawCode' in publicValue, false);
@@ -112,7 +113,8 @@ test('resend enforces cooldown/cap, rotates old code, retains attempts and the o
   );
   await f.repository.transaction('tenant-a', async (tx) => {
     const setting = await tx.get('auth_channel_settings', 'auth.otpChannel');
-    await tx.replace('auth_channel_settings', { ...setting!, value: 'whatsapp' }, setting!.version);
+    assert.ok(setting, 'Expected saved authentication channel');
+    await tx.replace('auth_channel_settings', { ...setting, value: 'whatsapp' }, setting.version);
   });
   let latest = issued;
   for (let i = 0; i < 3; i++) {

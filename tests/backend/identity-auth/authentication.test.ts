@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { fixture, TEST_PASSWORD } from './fixture.ts';
 import {
   accountSubject,
+  parseAccountSubject,
   matchesAssurance,
   sessionAssurance,
   type AuthAccount,
@@ -143,8 +144,9 @@ test('password recovery changes the credential epoch but does not authenticate t
   const changed = await f.repository.transaction('tenant-a', (tx) =>
     tx.get<AuthAccount>('auth_accounts', account.id),
   );
-  assert.equal(changed?.sessionVersion, 2);
-  assert.equal(matchesAssurance(changed!, sessionAssurance(1)), false);
+  assert.ok(changed, 'Expected recovered account');
+  assert.equal(changed.sessionVersion, 2);
+  assert.equal(matchesAssurance(changed, sessionAssurance(1)), false);
   assert.equal(await f.passwords.verify(changed?.passwordHash, TEST_PASSWORD), false);
   await assert.rejects(() =>
     f.service.resetPassword(
@@ -162,13 +164,16 @@ test('channel selection is persistent, fail-closed, tenant-bound and requires an
       f.repository.transaction('tenant-a', (tx) => f.channels.select(tx, principal, 'whatsapp', 1)),
     { code: 'CONTACT_VERIFICATION_REQUIRED' },
   );
+  const { phoneNumber, phoneVerifiedAt } = admin;
+  assert.ok(phoneNumber, 'Expected administrator phone number');
+  assert.ok(phoneVerifiedAt, 'Expected administrator verification timestamp');
   await f.repository.transaction('tenant-a', (tx) =>
     tx.insert<VerifiedContact>('auth_verified_contacts', {
       id: `${admin.id}:whatsapp`,
       subject: principal.sub,
       channel: 'whatsapp',
-      destination: admin.phoneNumber!,
-      verifiedAt: admin.phoneVerifiedAt!,
+      destination: phoneNumber,
+      verifiedAt: phoneVerifiedAt,
     }),
   );
   const saved = await f.repository.transaction('tenant-a', (tx) =>
@@ -245,10 +250,11 @@ test('account status and cross-tenant contexts cannot be used to verify an other
   );
   await f.repository.transaction('tenant-a', async (tx) => {
     const current = await tx.get<AuthAccount>('auth_accounts', account.id);
+    assert.ok(current, 'Expected account before disabling it');
     return tx.replace<AuthAccount>(
       'auth_accounts',
-      { ...current!, status: 'disabled' },
-      current!.version,
+      { ...current, status: 'disabled' },
+      current.version,
     );
   });
   await assert.rejects(() =>
@@ -267,4 +273,14 @@ test('persistent admission limits commit rejected attempts without storing recip
   assert.equal(JSON.stringify(rows).includes('private@example.test'), false);
   f.advance(15 * 60_000);
   await f.attempts.admit('tenant-a', '127.0.0.1', 'private@example.test', 'issue');
+});
+
+test('account subjects require both validated tenant and account captures', () => {
+  const id = '00000000-0000-4000-8000-000000000001';
+  assert.deepEqual(parseAccountSubject(accountSubject('tenant-a', id)), {
+    tenantId: 'tenant-a',
+    id,
+  });
+  for (const subject of ['', 'tenant-a', `:${id}`, 'tenant-a:', `tenant-a:${id}:suffix`])
+    assert.throws(() => parseAccountSubject(subject), { code: 'INVALID_TOKEN' });
 });

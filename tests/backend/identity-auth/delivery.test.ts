@@ -19,16 +19,17 @@ test('encrypted dispatch jobs bind ciphertext to tenant and clear it after provi
     tx.list<DeliveryJob>('auth_delivery_jobs'),
   );
   assert.equal(jobs.length, 1);
-  assert.ok(jobs[0]?.sealed);
+  const job = jobs[0];
+  assert.ok(job?.sealed, 'Expected encrypted delivery job');
   assert.equal(JSON.stringify(jobs).includes('person@example.test'), false);
   assert.equal(f.messages.length, 0);
   await Promise.all([
-    f.dispatcher.dispatch({ id: jobs[0]!.id, tenantId: 'tenant-a' }),
-    f.dispatcher.dispatch({ id: jobs[0]!.id, tenantId: 'tenant-a' }),
+    f.dispatcher.dispatch({ id: job.id, tenantId: 'tenant-a' }),
+    f.dispatcher.dispatch({ id: job.id, tenantId: 'tenant-a' }),
   ]);
   assert.equal(f.messages.length, 1);
   const done = await f.repository.transaction('tenant-a', (tx) =>
-    tx.get<DeliveryJob>('auth_delivery_jobs', jobs[0]!.id),
+    tx.get<DeliveryJob>('auth_delivery_jobs', job.id),
   );
   assert.equal(done?.sealed, null);
   assert.equal(done?.status, 'sent');
@@ -112,7 +113,8 @@ test('GREEN-API authorization state is shared; transport accepts only a message 
   let states = 0;
   const requests: RequestInit[] = [];
   const fetcher: typeof fetch = async (url, init) => {
-    requests.push(init!);
+    assert.ok(init, 'Expected transport request options');
+    requests.push(init);
     if (String(url).includes('getStateInstance')) {
       states++;
       return Response.json({ stateInstance: 'authorized' });
@@ -163,4 +165,51 @@ test('unconfigured or unapproved Meta and insecure production SMTP fail closed',
       ),
   );
   assert.equal(new SmtpEmailAuthTransport(undefined, 'production').isConfigured(), false);
+});
+
+test('missing encrypted delivery material fails closed without contacting providers', async () => {
+  const f = await fixture();
+  await f.account();
+  await f.service.login(
+    { channel: 'email', email: 'person@example.test', password: TEST_PASSWORD },
+    f.context(),
+  );
+  const id = await f.repository.transaction('tenant-a', async (tx) => {
+    const [job] = await tx.list<DeliveryJob>('auth_delivery_jobs');
+    assert.ok(job, 'Expected issued delivery job');
+    await tx.replace('auth_delivery_jobs', { ...job, sealed: null }, job.version);
+    return job.id;
+  });
+  await f.dispatcher.tick();
+  assert.equal(f.messages.length, 0);
+  const failed = await f.repository.transaction('tenant-a', (tx) =>
+    tx.get<DeliveryJob>('auth_delivery_jobs', id),
+  );
+  assert.equal(failed?.status, 'failed');
+  assert.equal(failed?.sealed, null);
+});
+test('GREEN-API revalidates the configuration snapshot before any network request', async () => {
+  let calls = 0;
+  for (const values of [
+    {},
+    {
+      GREEN_API_URL: 'https://evil.test',
+      GREEN_API_ID_INSTANCE: '12345',
+      GREEN_API_TOKEN: 'test-token',
+    },
+    {
+      GREEN_API_URL: 'https://api.green-api.com',
+      GREEN_API_ID_INSTANCE: '12345',
+      GREEN_API_TOKEN: '   ',
+    },
+  ]) {
+    const transport = new GreenApiWhatsAppAuthTransport(deliveryConfig(values), async () => {
+      calls++;
+      return Response.json({ idMessage: 'must-not-be-sent' });
+    });
+    await assert.rejects(() =>
+      transport.sendCode('+966501234567', '123456', new AbortController().signal),
+    );
+  }
+  assert.equal(calls, 0);
 });

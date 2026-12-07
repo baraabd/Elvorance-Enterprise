@@ -56,8 +56,10 @@ export function accountSubject(tenantId: string, id: string): string {
 }
 export function parseAccountSubject(subject: string): { tenantId: string; id: string } {
   const match = /^([\w-]{1,100}):([a-f0-9-]{36})$/u.exec(subject);
-  if (!match) throw new AppError(401, 'INVALID_TOKEN', 'The account subject is invalid.');
-  return { tenantId: match[1]!, id: match[2]! };
+  const tenantId = match?.[1];
+  const id = match?.[2];
+  if (!tenantId || !id) throw new AppError(401, 'INVALID_TOKEN', 'The account subject is invalid.');
+  return { tenantId, id };
 }
 export function sessionAssurance(version: number): string {
   return `urn:elvorance:session-version:${version}`;

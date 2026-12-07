@@ -100,9 +100,10 @@ export function mountAuthenticationSettings(
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const channel = select.value;
-      if ((channel !== 'email' && channel !== 'whatsapp') || !settings) return;
+      const currentSettings = settings;
+      if ((channel !== 'email' && channel !== 'whatsapp') || !currentSettings) return;
       void run(
-        (signal) => api.select(channel, settings!.version, signal),
+        (signal) => api.select(channel, currentSettings.version, signal),
         (saved) => {
           draw(saved);
           status.textContent = 'تم تحديث قناة تسجيل الدخول.';

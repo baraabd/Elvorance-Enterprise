@@ -6,6 +6,7 @@ import argparse,hashlib,json,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from browser_audit import PRELUDE, RENDER_ARGS
+from stable_capture import stable_screenshot
 
 def run(args):
     args.output.mkdir(parents=True,exist_ok=True)
@@ -35,8 +36,10 @@ def run(args):
                         diagnostics=page.evaluate('''()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,scrollWidth:document.documentElement.scrollWidth,title:document.title,content:document.querySelector('main').innerText,forms:document.querySelectorAll('main form').length,focus:document.activeElement.tagName,overlappingNavLabels:[...document.querySelectorAll('.app-nav .nav-link')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)})''')
                         axe=page.evaluate('''async()=>{const r=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});return {violations:r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),incomplete:r.incomplete.map(v=>({id:v.id,nodes:v.nodes.length})),passes:r.passes.length};}''')
                         filename=f'{role}-{name}-{width}-{state}.png'
-                        if args.screenshots and width!=320 and state=='records':page.screenshot(path=str(args.output/filename),full_page=True,animations='disabled')
-                        results.append({'app':role,'route':name,'width':width,'scenario':state,'diagnostics':diagnostics,'axe':axe,'pageErrors':errors.copy(),'unexpectedRequests':page.evaluate('uxHarness.unexpectedRequests'),'calls':page.evaluate('uxHarness.calls'),'screenshot':filename if (args.output/filename).exists() else None})
+                        capture_attempts = None
+                        if args.screenshots and width!=320 and state=='records':
+                            capture_attempts = stable_screenshot(page, args.output/filename)
+                        results.append({'app':role,'route':name,'width':width,'scenario':state,'diagnostics':diagnostics,'axe':axe,'pageErrors':errors.copy(),'unexpectedRequests':page.evaluate('uxHarness.unexpectedRequests'),'calls':page.evaluate('uxHarness.calls'),'captureAttempts':capture_attempts,'screenshot':filename if (args.output/filename).exists() else None})
                         (args.output/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
                         print(role,name,width,state,'overflow' if diagnostics['overflow'] else 'fits','axe='+str(len(axe['violations'])),flush=True)
                 page.close()

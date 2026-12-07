@@ -44,8 +44,10 @@ function dom() {
       configurable: true,
       writable: true,
     });
+  const root = page.window.document.querySelector<HTMLElement>('#root');
+  assert.ok(root, 'Expected test root');
   return {
-    root: page.window.document.querySelector<HTMLElement>('#root')!,
+    root,
     page,
     close() {
       page.window.close();
@@ -92,16 +94,16 @@ function api(channel: 'email' | 'whatsapp' = 'email') {
   return { service, calls };
 }
 function input(root: HTMLElement, name: string, value: string) {
-  const field = root.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
+  const field = root.querySelector<HTMLInputElement>(`input[name="${name}"]`);
   assert.ok(field, name);
   field.value = value;
   field.dispatchEvent(new Event('input', { bubbles: true }));
   return field;
 }
 function submit(root: HTMLElement) {
-  root
-    .querySelector('form')!
-    .dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+  const form = root.querySelector('form');
+  assert.ok(form, 'Expected form');
+  form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
 }
 function click(root: HTMLElement, text: string) {
   const button = [...root.querySelectorAll('button')].find((button) => button.textContent === text);
@@ -120,12 +122,13 @@ test('email login renders Elvorance RTL, accessible labels, password proof then 
   });
   try {
     await flush();
-    assert.equal(d.root.querySelector('section')!.dir, 'rtl');
-    assert.match(d.root.textContent!, /إلفورانس/);
-    assert.equal(
-      d.root.querySelector<HTMLInputElement>('input[name=password]')!.autocomplete,
-      'current-password',
-    );
+    const section = d.root.querySelector('section');
+    assert.ok(section, 'Expected authentication section');
+    assert.equal(section.dir, 'rtl');
+    assert.match(d.root.textContent, /إلفورانس/);
+    const password = d.root.querySelector<HTMLInputElement>('input[name=password]');
+    assert.ok(password, 'Expected password field for email');
+    assert.equal(password.autocomplete, 'current-password');
     assert.ok([...d.root.querySelectorAll('input')].every((node) => node.closest('label')));
     input(d.root, 'contact', 'person@example.test');
     input(d.root, 'password', 'a sufficiently long password');
@@ -215,8 +218,10 @@ test('recovery requires code plus new password and returns to login without auth
     await flush();
     assert.equal(f.calls.at(-1)?.name, 'reset');
     assert.equal(authenticated, 0);
-    assert.match(d.root.textContent!, /تم تغيير كلمة المرور/);
-    assert.equal(d.root.querySelector('h1')!.textContent, 'تسجيل الدخول');
+    assert.match(d.root.textContent, /تم تغيير كلمة المرور/);
+    const heading = d.root.querySelector('h1');
+    assert.ok(heading, 'Expected login heading after recovery');
+    assert.equal(heading.textContent, 'تسجيل الدخول');
   } finally {
     dispose();
     d.close();
@@ -226,7 +231,7 @@ test('provider errors are not rendered and disposal aborts pending requests with
   const d = dom();
   const f = api();
   let signal: AbortSignal | undefined;
-  let release!: () => void;
+  let release: (() => void) | undefined;
   f.service.configuration = (current) => {
     signal = current;
     return new Promise((resolve) => {
@@ -241,6 +246,7 @@ test('provider errors are not rendered and disposal aborts pending requests with
     },
   });
   dispose();
+  assert.ok(release, 'Expected pending request resolver');
   release();
   await flush();
   assert.equal(signal?.aborted, true);
@@ -251,7 +257,7 @@ test('provider errors are not rendered and disposal aborts pending requests with
   const disposeAgain = mountAuthentication(d.root, { api: f.service, onAuthenticated() {} });
   try {
     await flush();
-    assert.equal(d.root.textContent!.includes('private-provider'), false);
+    assert.equal(d.root.textContent.includes('private-provider'), false);
     assert.ok(d.root.querySelector('button'));
   } finally {
     disposeAgain();
@@ -270,7 +276,7 @@ test('unavailable selected provider does not expose a silent fallback and OTP di
   try {
     await flush();
     assert.equal(d.root.querySelector('form'), null);
-    assert.match(d.root.textContent!, /غير متاحة/);
+    assert.match(d.root.textContent, /غير متاحة/);
     assert.equal(normalizeOtp('۰۱٢ ٣٤۵'), '012345');
   } finally {
     dispose();
@@ -299,13 +305,14 @@ test('admin channel changes send the displayed version and surface a verified-co
   const dispose = mountAuthenticationSettings(d.root, service);
   try {
     await flush();
-    const select = d.root.querySelector('select')!;
+    const select = d.root.querySelector('select');
+    assert.ok(select, 'Expected channel selector');
     assert.equal(select.options.length, 2);
     select.value = 'whatsapp';
     submit(d.root);
     await flush();
     assert.deepEqual(calls, [{ channel: 'whatsapp', version: 7 }]);
-    assert.match(d.root.textContent!, /وثّق وسيلة التواصل/);
+    assert.match(d.root.textContent, /وثّق وسيلة التواصل/);
   } finally {
     dispose();
     d.close();

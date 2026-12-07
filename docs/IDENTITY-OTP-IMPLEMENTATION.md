@@ -2,7 +2,7 @@
 
 ## Release decision
 
-**DRAFT / NOT READY TO MERGE OR DEPLOY.** This is a tested, inactive implementation slice, not a completed identity replacement. The requested end-to-end feature has **not** been activated. Existing OIDC login and the three application entry points are unchanged. No production data, provider secrets, branch protection, Railway or Vercel settings were changed.
+**INACTIVE FOUNDATION / NOT APPROVED FOR ACTIVATION OR DEPLOYMENT.** This is an implementation slice, not a completed identity replacement. Integration of PR #33 is limited to this dormant code and is conditional on successful final-revision CI. The requested end-to-end feature has **not** been activated. Existing OIDC login, service startup, migrations and the three application entry points remain unchanged. No production data, provider secrets, branch protection, Railway or Vercel settings are changed by this PR.
 
 The OTP service, account application service, delivery adapters and presentation components exist. The production HTTP/OIDC bridge, administrative API endpoints, application mounting, CRM provisioning handoff and release verification remain incomplete. Do not equate passing component tests with a production identity system.
 
@@ -69,7 +69,7 @@ Authentication audit records are saved locally in `auth_audit_log` within the ow
 
 Provider error bodies and exceptions are not persisted or displayed. GREEN-API uses an explicit HTTPS provider-origin allowlist and refuses redirects. Meta requires an approved authentication template configuration. SMTP refuses insecure production/local-mailbox overrides. Real credentials were not used.
 
-## Verification evidence and limitations
+## Original verification evidence and limitations
 
 Executed locally with Node **24.22.1**, resolved dependencies from a clean GitHub Actions installation using npm **11.19.0**, and real native Argon2:
 
@@ -88,7 +88,7 @@ The local package-lock-only dependency pruning used the container's npm 10.9.2 w
 
 **Not executed:** new-schema PostgreSQL/RLS integration across processes; actual SMTP delivery; actual Meta/GREEN-API delivery; browser E2E through a real OIDC issuer; native Android/iOS login/refresh/logout; signed builds; staging deployment; real accessibility scan or responsive visual regression. DOM tests are not screenshots, browser E2E, or proof of WCAG compliance.
 
-## Mandatory completion gates before merge/activation
+## Mandatory completion gates before feature activation
 
 1. Implement and independently review the OIDC interaction bridge while preserving Authorization Code + PKCE, existing issuer/client claims, secure native token storage, nonce/state, exact redirect validation, and server-side tenant/role selection. Do not activate a second issuer implicitly.
 2. Add the public interaction controllers with signed interaction binding, CSRF/origin enforcement, narrow CORS, rate limits, secure cookie/proxy handling, safe responses and reviewed route contracts.
@@ -99,4 +99,12 @@ The local package-lock-only dependency pruning used the container's npm 10.9.2 w
 7. Complete delivery worker lifecycle, production dependency packaging for native Argon2 and SMTP, secret-manager configuration/rotation, monitoring and user-visible delivery failure handling. Do not log OTPs or provider credentials.
 8. Test real email and WhatsApp delivery using authorized staging accounts, then real browser/native journeys, accessibility/responsiveness, all existing CI lanes, conflict status and an independent review of the final SHA.
 
-Until these gates pass, retain this change as a **draft pull request** and keep `main` and the existing authentication route unchanged.
+These are **feature activation gates**, not completed tasks. A green PR may integrate the inactive foundation without enabling its schema, delivery worker or authentication routes. Integration must not be presented as completion of the requested identity system. Existing production authentication remains unchanged until the above gates pass. Final-SHA CI and merge status must be read from GitHub rather than inferred from this document.
+
+## PR #33 CI repair scope
+
+The original PR had a stale production inventory. Regenerating it correctly exposed 35 newly introduced non-null assertions rejected by the existing debt gate. They were replaced with explicit validation, stable closure snapshots or test assertions; the debt and quality baselines were not expanded. Three additional backend tests cover malformed subjects, missing encrypted delivery payloads and invalid transport configuration. The identity suite now contains 32 tests. The 28 new callback warnings received source-bound navigation, local-state, typed-port or lifecycle annotations, without inventing HTTP endpoints or clearing test debt.
+
+The failing visual repeat was `rep-messages-390.png`: 14 pixels differed with a maximum RGB delta of 3, exceeding the unchanged limit of 1. Captures now wait for loaded fonts and require two consecutive pixel-identical screenshots, with a six-capture bound. An unstable capture fails and removes stale evidence. This stabilization never consults a baseline image, applies no masks and does not change `visual_compare.py` or its tolerances. Five new capture tests cover stabilization, one-level differences, dimension changes, corrupt images and invalid attempt limits.
+
+The generated production inventories must be committed after reviewing the final source and must pass both normal drift detection and the unchanged quality/debt checks. These repairs do not implement any of the activation gaps above. See `IDENTITY-OTP-PR33-REPAIR.md` and the PR checks for revision-specific execution evidence.

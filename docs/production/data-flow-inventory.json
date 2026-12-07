@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "8c7244b1efa163697f4c2866eaffa2841e1f2d4b920f35b2411f1ea087f2e1b7",
+  "sourceDigest": "d3babc61bea2fb829800c7a059d8c2a5edf4b4a025a96cdb6d66794f11760155",
   "trustBoundaries": [
     {
       "id": "TB1",
@@ -19794,6 +19794,23 @@
       "resolution": "REVIEW_REQUIRED"
     },
     {
+      "featureId": "failure-state:services/identity/src/modules/iam/authentication/services/authentication.service.ts:cfaf6d7b5e1a:1",
+      "source": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
+      "mode": "backend",
+      "owner": "identity",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": ["user_profiles"],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
+    },
+    {
       "featureId": "form:apps/rep-mobile/src/server/views/account.ts:b5dba45b150c:1",
       "source": "apps/rep-mobile/src/server/views/account.ts",
       "mode": "server",
@@ -35902,6 +35919,23 @@
       "events": [],
       "sourceTrace": null,
       "resolution": "REVIEW_REQUIRED"
+    },
+    {
+      "featureId": "search-filter:services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts:b218eb8cd8d0:1",
+      "source": "services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts",
+      "mode": "backend",
+      "owner": "identity",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "tables": ["auth_delivery_jobs"],
+      "events": [],
+      "sourceTrace": null,
+      "resolution": "SOURCE_OBSERVED_NOT_EXECUTION"
     },
     {
       "featureId": "search-filter:services/identity/src/transport/routes.ts:b218eb8cd8d0:1",

@@ -101,8 +101,9 @@ export class OtpDispatcher implements MailPort {
     if (!claimed) return;
     let sent = false;
     try {
+      if (!claimed.sealed) throw new Error('Missing encrypted delivery payload.');
       const raw = this.box.open(
-        claimed.sealed!,
+        claimed.sealed,
         this.context(ticket.tenantId, ticket.id),
       ) as OtpDeliveryInput;
       if (

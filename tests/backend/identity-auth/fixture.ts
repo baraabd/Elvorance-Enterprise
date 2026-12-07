@@ -1,4 +1,5 @@
 import { createHash, randomUUID } from 'node:crypto';
+import assert from 'node:assert/strict';
 import { MemoryRepository } from '@elvorance/service-kit';
 import type { Principal } from '@elvorance/contracts';
 import { authenticationTables } from '../../../services/identity/src/infrastructure/persistence/authentication.repository.ts';
@@ -51,10 +52,12 @@ export async function fixture(channel: 'email' | 'whatsapp' = 'email') {
       to: string;
       template: { components: { parameters: { text: string }[] }[] };
     };
+    const code = body.template.components[0]?.parameters[0]?.text;
+    assert.ok(code, 'Expected OTP in authentication template');
     messages.push({
       channel: 'whatsapp',
       destination: '+' + body.to,
-      code: body.template.components[0]!.parameters[0]!.text,
+      code,
     });
     return new Response(JSON.stringify({ messages: [{ id: 'wamid.test-message' }] }), {
       status: 200,
