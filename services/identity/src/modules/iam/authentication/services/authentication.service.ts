@@ -85,6 +85,35 @@ export class AuthenticationService {
       this.unlocked(account)
     );
   }
+  private canRecover(
+    account: AuthAccount,
+    contact: ContactIdentity,
+    context: AuthenticationContext,
+  ): boolean {
+    if (!account.roles.some((role) => context.allowedRoles.includes(role))) return false;
+    if (account.status === 'active') return this.verified(account, contact);
+    // An unverified public email signup must not reserve someone else's mailbox.
+    // Only its owner may replace the password, after redeeming a bound recovery OTP.
+    // Do not extend this path to invitations, privileged accounts or linked contacts.
+    // Like active-account recovery, this remains available during a login lockout.
+    return (
+      contact.channel === 'email' &&
+      context.allowRegistration &&
+      context.allowedRoles.length === 1 &&
+      context.allowedRoles[0] === 'client' &&
+      account.status === 'pending' &&
+      account.publicSignup &&
+      !account.initialEmailInvitation &&
+      account.roles.length === 1 &&
+      account.roles[0] === 'client' &&
+      account.clientId !== null &&
+      account.repId === null &&
+      account.emailVerifiedAt === null &&
+      account.phoneNumber === null &&
+      account.phoneVerifiedAt === null &&
+      this.owns(account, contact)
+    );
+  }
   private async selected(tx: Transaction, contact: ContactIdentity): Promise<void> {
     if ((await this.channels.getChannel(tx)) !== contact.channel)
       throw new AppError(
@@ -343,12 +372,7 @@ export class AuthenticationService {
       return this.repository.transaction(context.tenantId, async (tx) => {
         await this.selected(tx, contact);
         const account = await this.accounts.byContact(tx, contact);
-        const eligible = Boolean(
-          account &&
-            account.status === 'active' &&
-            this.verified(account, contact) &&
-            account.roles.some((role) => context.allowedRoles.includes(role)),
-        );
+        const eligible = Boolean(account && this.canRecover(account, contact, context));
         return this.issue(
           tx,
           context,
@@ -554,11 +578,14 @@ export class AuthenticationService {
       const account = await this.intentAccount(tx, verdict.consumed, context.binding);
       if (
         !account ||
-        account.status !== 'active' ||
-        !this.verified(account, {
-          channel: verdict.consumed.deliveryChannel,
-          destination: verdict.consumed.deliveryTarget,
-        })
+        !this.canRecover(
+          account,
+          {
+            channel: verdict.consumed.deliveryChannel,
+            destination: verdict.consumed.deliveryTarget,
+          },
+          context,
+        )
       )
         return rejectAuthentication(invalid());
       const changed = await this.accounts.save(tx, {
@@ -575,6 +602,7 @@ export class AuthenticationService {
         requestId: context.requestId,
       });
       // No authenticated flow or session is created by a recovery code.
+      // A recovered pending signup still needs the normal login + registration OTP.
       return { success: true as const };
     });
     return unwrapAuthentication(result);

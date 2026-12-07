@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "d5b4d01153a4f1c3aae43afb9d7a12040fd96a5bc03722f9675435e98866bce8",
+  "sourceDigest": "29631bea2c94a0d8512bad906887f210ec9b2caba83f29cfeafb10037bb4900e",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -3103,6 +3103,22 @@
     {
       "source": "tests/backend/identity-auth/otp.test.ts",
       "specifier": "../../../services/identity/src/modules/iam/authentication/types.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "node:test"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "./fixture.ts"
+    },
+    {
+      "source": "tests/backend/identity-auth/pending-email-recovery.test.ts",
+      "specifier": "../../../services/identity/src/modules/iam/authentication/account.ts"
     },
     { "source": "tests/backend/identity-configuration.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/identity-configuration.test.ts", "specifier": "node:assert/strict" },
