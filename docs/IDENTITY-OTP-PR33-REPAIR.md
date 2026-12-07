@@ -3,7 +3,8 @@
 ## Scope and provenance
 
 Repair starting revision: `d08c061d253708ce70f041a79dc60074fe02ad86` on `feat/identity-otp-reference`.
-Target base: `f732b013508d139b07806478f6fee96cf86a7865` on `main`.
+Initial target base: `f732b013508d139b07806478f6fee96cf86a7865` on `main`.
+Reconciled target base: `a60f7a2159aae5ecfbaaacbd6d634aba713f6f99`; see the integration update below.
 
 This change repairs the existing inactive OTP foundation. It does not activate a new authentication system, register the new schema, replace OIDC, contact real delivery recipients, change deployment settings or complete the original end-to-end feature. See [the implementation and activation gates](IDENTITY-OTP-IMPLEMENTATION.md).
 
@@ -34,7 +35,7 @@ Both capture scripts now wait for loaded fonts and require two consecutive pixel
 
 Five new tests cover consecutive-frame stability, rejecting even one-level alternating changes, dimension changes, corrupt image output and an invalid one-attempt limit. The cross-run pixel gate remains authoritative after stabilization.
 
-## Verification actually executed before publication
+## Original verification before reconciling current main
 
 Local execution used the source-bound CI dependency archive and Node.js `24.22.1`:
 
@@ -53,3 +54,14 @@ Local execution used the source-bound CI dependency archive and Node.js `24.22.1
 The publication run and local results are not the complete PR acceptance result. The actual final-revision FULL-CI, Enterprise UX, identity OTP, isolated acceptance, Sprint 09 QA and hosted-tooling checks must all finish successfully before merging. Verify the current PR head and base, unresolved review feedback and conflict status; merge with an expected-head SHA. Do not override failed or pending checks. Revision-specific run links and the actual merge result are recorded in [PR #33](https://github.com/baraabd/Elvorance-Enterprise/pull/33), not inferred from this report.
 
 Integration of this PR, when those checks pass, is limited to the inactive foundation. Production HTTP/OIDC integration, real session revocation, actual application mounting, CRM provisioning acknowledgement, registered PostgreSQL migration, delivery-worker operations and real email/WhatsApp end-to-end acceptance remain open activation gates. They must not be checked off merely because this repair is merged.
+
+## Integration update after main advanced
+
+During repair, main was found to have advanced by 25 commits to `a60f7a2159aae5ecfbaaacbd6d634aba713f6f99`. The reconciliation retains both histories and all intervening backend, client, staging, delivery and workflow changes. Eight textual conflict files were resolved: six overlapping inventory/semantic files, the root package manifest and the generated design-parity report. All six derived inventory outputs were regenerated from the combined source instead of selecting a stale branch copy. The semantic decisions were merged by feature ID with explicit conflict rejection.
+
+The dependency resolution preserves main's AWS SDK `3.1183.0`, the identity dependencies and the existing audited `cross-spawn`/`minimatch` fixes. Clean installation, `npm audit --audit-level=low`, TypeScript, boundaries, inventory and the 32 identity tests passed in [the isolated reconciliation runner](https://github.com/baraabd/Elvorance-Enterprise/actions/runs/47762425412). Its generated inventory checksums matched the locally reviewed combined source. An initial publication-only whitespace check flagged two pre-existing Markdown hard breaks from main; the publication check was corrected to compare this PR's delta against current main, without altering those unrelated documents or repository quality gates.
+
+Combined-source inventory digest: `d5b4d01153a4f1c3aae43afb9d7a12040fd96a5bc03722f9675435e98866bce8`.
+Combined lockfile SHA-256: `b286df53ec756092943549207ed529145411066d5b0a141bbfb4037bb1457b56`.
+
+The reconciled local `npm run verify` and formatting checks passed: 569 tests, 568 passed, one PostgreSQL-dependent test skipped, zero failures; 64 design-parity routes and all seven regression suites passed. The Python UX suite now contains 27 passing tests, including the four capture-pipeline tests already merged into main. The semantic-binding suite contains 29 passing tests. Local structural verification used the previously installed dependency archive; clean reconciliation and final CI installations are the authoritative checks for the updated lockfile. These figures supersede the pre-reconciliation local totals above, but do not replace the required final-revision GitHub and PostgreSQL results.
