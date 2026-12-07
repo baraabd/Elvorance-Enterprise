@@ -23,7 +23,19 @@ test('Sprint 04 adds eight operations without changing the prior 84 public opera
     gatewayPath: string;
   }>;
   assert.equal(Object.keys(baseline.operations).length, 84);
-  assert.equal(inventory.length, 92);
+  // Preserve the original Sprint 04 baseline exactly, while accounting for the separately
+  // reviewed S10 tenant-display PATCH. This is not a relaxation of the 84 contract hashes.
+  const tenantEdit = inventory.filter(
+    (entry) =>
+      entry.service === 'identity' &&
+      entry.method === 'PATCH' &&
+      entry.servicePath === '/v1/tenant' &&
+      entry.gatewayPath === '/v1/identity/tenant',
+  );
+  assert.equal(tenantEdit.length, 1, 'Expected exactly one reviewed S10 tenant edit route');
+  assert.equal(inventory.filter((entry) => entry !== tenantEdit[0]).length, 92);
+  assert.equal(inventory.length, 93);
+  assert.ok(api.paths['/v1/identity/tenant']?.patch, 'New API route must have OpenAPI contract');
   for (const [key, hash] of Object.entries(baseline.operations)) {
     const split = key.indexOf(' ');
     const method = key.slice(0, split).toLowerCase(),

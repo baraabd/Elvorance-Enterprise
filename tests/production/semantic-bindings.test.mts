@@ -370,3 +370,52 @@ test('only reviewed and scanned staging sources can supply semantic evidence', a
     });
   }
 });
+
+test('nested validated identifier labels do not change the registered HTTP operation', () => {
+  const f = fixture();
+  f.caller.endpoints = [
+    {
+      method: 'POST',
+      path: '/v1/sales/quotes/${idPath(existing.id)}/items/${idPath(item.id)}',
+      service: 'sales',
+      resolution: 'dynamic',
+    },
+  ];
+  f.route.endpoints = [
+    {
+      method: 'POST',
+      path: '/v1/sales/quotes/:quoteId/items/:itemId',
+      service: 'sales',
+      resolution: 'literal',
+    },
+  ];
+  bindSemantics(f.document, f.features, f.sources);
+  assert.deepEqual(f.caller.sourceTrace?.dynamicEndpointBindings[0]?.routeIds, [f.route.id]);
+  assert.deepEqual(f.caller.unresolved, [testDebt]);
+});
+test('identifier-label normalization still rejects wrong methods, literal segments and missing segments', () => {
+  for (const [method, path] of [
+    ['GET', '/v1/sales/quotes/:quoteId/items/:itemId'],
+    ['POST', '/v1/sales/quotes/:quoteId/other/:itemId'],
+    ['POST', '/v1/sales/quotes/:quoteId/items'],
+    ['POST', '/v1/sales/quotes/fixed/items/:itemId'],
+  ]) {
+    const f = fixture();
+    f.caller.endpoints = [
+      {
+        method: 'POST',
+        path: '/v1/sales/quotes/${idPath(existing.id)}/items/${idPath(item.id)}',
+        service: 'sales',
+        resolution: 'dynamic',
+      },
+    ];
+    f.route.endpoints = [
+      { method: method ?? '', path: path ?? '', service: 'sales', resolution: 'literal' },
+    ];
+    assert.throws(
+      () => bindSemantics(f.document, f.features, f.sources),
+      /exact registered operation/,
+    );
+    assert.ok(f.caller.unresolved.includes(semanticReasons[1]));
+  }
+});
