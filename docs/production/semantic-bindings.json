@@ -108,7 +108,7 @@
     "services/crm/src/transport/routes.ts": "1a9717a24eb66dbb1d8be21012f0d1ed77902a945457a798a956b59f3567d95d",
     "services/delivery/src/application/projects.ts": "ca71422cbf6f884620136e7868a2504bdfe90f01afb779b31b7256a53c5a14f9",
     "services/delivery/src/transport/routes.ts": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2",
-    "services/identity/src/modules/iam/authentication/services/authentication.service.ts": "f9306e8cb1295bdb1670d3b9e804a1f59a5239ebe2f34f912bca2922b02efe1f",
+    "services/identity/src/modules/iam/authentication/services/authentication.service.ts": "0c099a109411ab0068d0f637b57af80a0aa1f6cc39f91c90b26dc1f7ac99b6d2",
     "services/identity/src/transport/routes.ts": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9",
     "services/sales/src/application/assignment.ts": "924721aac63a4ee4fd5ddff5672ecc71a28d41de6cd173d53f8c481668acc570",
     "services/sales/src/application/discounts.ts": "8f45e859baa206b4aaed50f392146ecd2ab623278dbcbac2df870c94fd6cd485",
@@ -7856,7 +7856,7 @@
     {
       "featureId": "handler:services/identity/src/modules/iam/authentication/services/authentication.service.ts:9db35155e918:1",
       "sourceFingerprint": "40169243fc3c4dc8f4b38516dc72cd53f460e0170c7ffce616f81fe43ef9255a",
-      "sourceFileSha256": "f9306e8cb1295bdb1670d3b9e804a1f59a5239ebe2f34f912bca2922b02efe1f",
+      "sourceFileSha256": "0c099a109411ab0068d0f637b57af80a0aa1f6cc39f91c90b26dc1f7ac99b6d2",
       "category": "resource-lifecycle",
       "rationale": "The private padded() helper runs an internal application-service closure and pads completion time in finally. It is not a request handler, registered route or authorization boundary.",
       "resolves": [

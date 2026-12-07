@@ -85,6 +85,30 @@ export class AuthenticationService {
       this.unlocked(account)
     );
   }
+  private recoverable(
+    account: AuthAccount,
+    contact: ContactIdentity,
+    context: AuthenticationContext,
+  ): boolean {
+    if (!account.roles.some((role) => context.allowedRoles.includes(role))) return false;
+    if (account.status === 'active') return this.verified(account, contact);
+    // An unverified public email reservation is not ownership. Allow its mailbox
+    // owner to recover via an interaction-bound OTP, but never expand this path
+    // to invitations, privileged accounts or accounts with another contact.
+    return (
+      context.allowRegistration &&
+      contact.channel === 'email' &&
+      account.status === 'pending' &&
+      account.publicSignup &&
+      !account.initialEmailInvitation &&
+      account.roles.length === 1 &&
+      account.roles[0] === 'client' &&
+      account.emailVerifiedAt === null &&
+      account.phoneNumber === null &&
+      account.phoneVerifiedAt === null &&
+      this.owns(account, contact)
+    );
+  }
   private async selected(tx: Transaction, contact: ContactIdentity): Promise<void> {
     if ((await this.channels.getChannel(tx)) !== contact.channel)
       throw new AppError(
@@ -343,12 +367,7 @@ export class AuthenticationService {
       return this.repository.transaction(context.tenantId, async (tx) => {
         await this.selected(tx, contact);
         const account = await this.accounts.byContact(tx, contact);
-        const eligible = Boolean(
-          account &&
-            account.status === 'active' &&
-            this.verified(account, contact) &&
-            account.roles.some((role) => context.allowedRoles.includes(role)),
-        );
+        const eligible = Boolean(account && this.recoverable(account, contact, context));
         return this.issue(
           tx,
           context,
@@ -552,14 +571,11 @@ export class AuthenticationService {
       ]);
       if ('rejection' in verdict) return verdict;
       const account = await this.intentAccount(tx, verdict.consumed, context.binding);
-      if (
-        !account ||
-        account.status !== 'active' ||
-        !this.verified(account, {
-          channel: verdict.consumed.deliveryChannel,
-          destination: verdict.consumed.deliveryTarget,
-        })
-      )
+      const contact = contactIdentity(
+        verdict.consumed.deliveryChannel,
+        verdict.consumed.deliveryTarget,
+      );
+      if (!account || !this.recoverable(account, contact, context))
         return rejectAuthentication(invalid());
       const changed = await this.accounts.save(tx, {
         ...account,
@@ -574,7 +590,8 @@ export class AuthenticationService {
         action: 'password_reset',
         requestId: context.requestId,
       });
-      // No authenticated flow or session is created by a recovery code.
+      // No authenticated flow or session is created by a recovery code. A
+      // recovered public signup stays pending until normal password + OTP login.
       return { success: true as const };
     });
     return unwrapAuthentication(result);

@@ -284,3 +284,189 @@ test('account subjects require both validated tenant and account captures', () =
   for (const subject of ['', 'tenant-a', `:${id}`, 'tenant-a:', `tenant-a:${id}:suffix`])
     assert.throws(() => parseAccountSubject(subject), { code: 'INVALID_TOKEN' });
 });
+
+test('a pending email owner can reclaim credentials only after mailbox OTP proof', async () => {
+  const f = await fixture();
+  const originalContext = f.context();
+  const original = await f.service.register(
+    { ...email, displayName: 'Unverified registrant', password: TEST_PASSWORD },
+    originalContext,
+  );
+  const originalCode = await f.code();
+  const newPassword = 'Mailbox owner replacement password 2026!';
+  await f.service.register(
+    { ...email, displayName: 'Anonymous replacement', password: newPassword },
+    f.context(),
+  );
+  const readAccount = () =>
+    f.repository.transaction('tenant-a', async (tx) => {
+      const rows = await tx.list<AuthAccount>('auth_accounts');
+      assert.equal(rows.length, 1);
+      const row = rows[0];
+      assert.ok(row);
+      return row;
+    });
+  const before = await readAccount();
+  assert.equal(await f.passwords.verify(before.passwordHash, TEST_PASSWORD), true);
+  assert.equal(before.displayName, 'Unverified registrant');
+  const recovery = f.context();
+  const challenge = await f.service.forgotPassword(email, recovery);
+  const code = await f.code();
+  assert.equal(f.messages.length, 2, 'The mailbox owner must receive a recovery code');
+  assert.equal(f.messages[1]?.destination, email.email);
+  assert.deepEqual(await readAccount(), before, 'Issuance must not change pending credentials');
+  const payload = { challengeId: challenge.challengeId, code, password: newPassword };
+  const wrongCode = `${code[0] === '0' ? '1' : '0'}${code.slice(1)}`;
+  await assert.rejects(() => f.service.resetPassword({ ...payload, code: wrongCode }, recovery), {
+    code: 'AUTH_OTP_INVALID',
+  });
+  await assert.rejects(() => f.service.resetPassword(payload, f.context()), {
+    code: 'AUTH_OTP_INVALID',
+  });
+  await assert.rejects(
+    () => f.service.resetPassword(payload, { ...recovery, tenantId: 'tenant-b' }),
+    {
+      code: 'AUTH_OTP_INVALID',
+    },
+  );
+  await assert.rejects(
+    () => f.service.verifyOtp({ challengeId: challenge.challengeId, code }, recovery),
+    { code: 'AUTH_OTP_INVALID' },
+  );
+  assert.deepEqual(await readAccount(), before, 'Rejected proof must not change the account');
+  await f.service.resetPassword(payload, recovery);
+  const changed = await readAccount();
+  assert.equal(changed.status, 'pending', 'Recovery does not activate or authenticate the account');
+  assert.equal(changed.emailVerifiedAt, null);
+  assert.equal(changed.sessionVersion, before.sessionVersion + 1);
+  assert.deepEqual(changed.roles, ['client']);
+  assert.equal(changed.clientId, before.clientId);
+  assert.equal(changed.displayName, before.displayName);
+  assert.equal(await f.passwords.verify(changed.passwordHash, newPassword), true);
+  assert.equal(await f.passwords.verify(changed.passwordHash, TEST_PASSWORD), false);
+  await assert.rejects(() => f.service.completed(recovery));
+  await assert.rejects(() => f.service.resetPassword(payload, recovery), {
+    code: 'AUTH_OTP_INVALID',
+  });
+  await assert.rejects(
+    () =>
+      f.service.verifyOtp(
+        { challengeId: original.challengeId, code: originalCode },
+        originalContext,
+      ),
+    { code: 'AUTH_OTP_INVALID' },
+  );
+  await assert.rejects(() => f.service.login({ ...email, password: TEST_PASSWORD }, f.context()), {
+    code: 'AUTH_INVALID_CREDENTIALS',
+  });
+  const loginContext = f.context();
+  const login = await f.service.login({ ...email, password: newPassword }, loginContext);
+  const loginCode = await f.code();
+  await f.service.verifyOtp({ challengeId: login.challengeId, code: loginCode }, loginContext);
+  assert.equal((await readAccount()).status, 'active');
+  const completed = await f.service.completed(loginContext);
+  assert.deepEqual(completed.methods, ['pwd', 'otp']);
+  assert.equal(completed.subject, accountSubject(changed.tenantId, changed.id));
+});
+
+test('pending email recovery excludes invitations, privileged, linked and disabled accounts', async () => {
+  const pending: Partial<AuthAccount> = {
+    status: 'pending',
+    publicSignup: true,
+    emailVerifiedAt: null,
+    phoneNumber: null,
+    phoneVerifiedAt: null,
+  };
+  for (const overrides of [
+    { initialEmailInvitation: true },
+    { publicSignup: false },
+    { roles: ['admin'] as AuthAccount['roles'] },
+    { roles: ['client', 'admin'] as AuthAccount['roles'] },
+    { phoneNumber: phone.phoneNumber },
+    { emailVerifiedAt: 1 },
+    { status: 'disabled' as const },
+    { status: 'active' as const },
+  ]) {
+    const f = await fixture();
+    const account = await f.account({ ...pending, ...overrides });
+    await f.service.forgotPassword(email, f.context());
+    await f.dispatcher.tick();
+    assert.equal(f.messages.length, 0, `Unexpected delivery: ${JSON.stringify(overrides)}`);
+    const after = await f.repository.transaction('tenant-a', (tx) =>
+      tx.get<AuthAccount>('auth_accounts', account.id),
+    );
+    assert.deepEqual(after, account);
+  }
+  for (const closedContext of [
+    { allowRegistration: false },
+    { allowedRoles: ['admin'] as const },
+  ]) {
+    const f = await fixture();
+    await f.account(pending);
+    await f.service.forgotPassword(email, { ...f.context(), ...closedContext });
+    await f.dispatcher.tick();
+    assert.equal(f.messages.length, 0, 'Pending recovery respects the trusted application context');
+  }
+});
+
+test('pending recovery rechecks account eligibility when consuming the code', async () => {
+  const f = await fixture();
+  const account = await f.account({
+    status: 'pending',
+    publicSignup: true,
+    emailVerifiedAt: null,
+    phoneNumber: null,
+    phoneVerifiedAt: null,
+  });
+  const recovery = f.context();
+  const challenge = await f.service.forgotPassword(email, recovery);
+  const code = await f.code();
+  const changed = await f.repository.transaction('tenant-a', async (tx) => {
+    const current = await tx.get<AuthAccount>('auth_accounts', account.id);
+    assert.ok(current);
+    return tx.replace<AuthAccount>(
+      'auth_accounts',
+      { ...current, roles: ['admin'] },
+      current.version,
+    );
+  });
+  await assert.rejects(
+    () =>
+      f.service.resetPassword(
+        { challengeId: challenge.challengeId, code, password: TEST_PASSWORD },
+        recovery,
+      ),
+    { code: 'AUTH_OTP_INVALID' },
+  );
+  const after = await f.repository.transaction('tenant-a', (tx) =>
+    tx.get<AuthAccount>('auth_accounts', account.id),
+  );
+  assert.deepEqual(after, changed, 'A stale intent cannot recover newly privileged credentials');
+});
+
+test('mailbox proof recovers a locked pending signup without creating a session', async () => {
+  const f = await fixture();
+  const account = await f.account({
+    status: 'pending',
+    publicSignup: true,
+    emailVerifiedAt: null,
+    phoneNumber: null,
+    phoneVerifiedAt: null,
+    failedLoginAttempts: 5,
+    lockedUntil: f.now() + 15 * 60_000,
+  });
+  const context = f.context();
+  const challenge = await f.service.forgotPassword(email, context);
+  const code = await f.code();
+  await f.service.resetPassword(
+    { challengeId: challenge.challengeId, code, password: 'New mailbox owner password 2026!' },
+    context,
+  );
+  const recovered = await f.repository.transaction('tenant-a', (tx) =>
+    tx.get<AuthAccount>('auth_accounts', account.id),
+  );
+  assert.equal(recovered?.status, 'pending');
+  assert.equal(recovered?.lockedUntil, null);
+  assert.equal(recovered?.failedLoginAttempts, 0);
+  await assert.rejects(() => f.service.completed(context));
+});

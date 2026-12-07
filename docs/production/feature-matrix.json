@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "d5b4d01153a4f1c3aae43afb9d7a12040fd96a5bc03722f9675435e98866bce8",
+  "sourceDigest": "d9f191a1f4437f7aba74f64dfeead1b9c8ada4bda26d79222309625edef3ea46",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -849,7 +849,7 @@
     },
     {
       "path": "docs/production/semantic-bindings.json",
-      "sha256": "6ed03e5d6da2a0002e55e57850f60c83f33065aad3a1f317a6b0918d3dae4ac8"
+      "sha256": "4a0171ad066bc9bdc402017755efbb29c152ef249b4eeb86bda95c7c1b7781fa"
     },
     {
       "path": "examples/configuration-preview.html",
@@ -1845,7 +1845,7 @@
     },
     {
       "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-      "sha256": "f9306e8cb1295bdb1670d3b9e804a1f59a5239ebe2f34f912bca2922b02efe1f"
+      "sha256": "0c099a109411ab0068d0f637b57af80a0aa1f6cc39f91c90b26dc1f7ac99b6d2"
     },
     {
       "path": "services/identity/src/modules/iam/authentication/services/login-attempt.service.ts",
@@ -2165,7 +2165,7 @@
     },
     {
       "path": "tests/backend/identity-auth/authentication.test.ts",
-      "sha256": "a6db536cbe288cdaa3eb44a01d4c33cb4a7ad50082759671e2ca80b1117dc25d"
+      "sha256": "038e4f261d78ae8953f437b4afa742c3e1197b692934cbe53ae32bc835fd4c7c"
     },
     {
       "path": "tests/backend/identity-auth/delivery.test.ts",
@@ -65479,6 +65479,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -65487,6 +65488,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -65548,6 +65550,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -65556,6 +65559,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -71034,10 +71038,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -71072,10 +71080,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -110239,6 +110251,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110247,6 +110260,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110308,6 +110322,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110316,6 +110331,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110377,6 +110393,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110385,6 +110402,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110446,6 +110464,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110454,6 +110473,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110515,6 +110535,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -110523,6 +110544,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -111640,12 +111662,14 @@
         "integration": [
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:7be694f063ba:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
         "e2e": [],
         "related": [
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:7be694f063ba:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
@@ -112321,8 +112345,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 103,
-        "endLine": 107,
+        "line": 127,
+        "endLine": 131,
         "fingerprint": "1c2fea24d87a91a2bf8450c4e067b5a9b0b79ea8b15df105aed7049f95f87446"
       },
       "owningService": "identity",
@@ -112346,9 +112370,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112360,9 +112388,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112402,8 +112434,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 686,
-        "endLine": 686,
+        "line": 703,
+        "endLine": 703,
         "fingerprint": "2f7bb1075a0420a2013452d2d6980ac31a9e8ff40f5d602a1ea7fe3d420887b5"
       },
       "owningService": "identity",
@@ -112427,9 +112459,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112441,9 +112477,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112483,8 +112523,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 694,
-        "endLine": 694,
+        "line": 711,
+        "endLine": 711,
         "fingerprint": "2f7bb1075a0420a2013452d2d6980ac31a9e8ff40f5d602a1ea7fe3d420887b5"
       },
       "owningService": "identity",
@@ -112508,9 +112548,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112522,9 +112566,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112564,8 +112612,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 111,
-        "endLine": 115,
+        "line": 135,
+        "endLine": 139,
         "fingerprint": "2384a7a6dff0a69f1dbca3e0abf155f0ee19ae8a1fd9d1f66b7ac417cb2571d5"
       },
       "owningService": "identity",
@@ -112589,9 +112637,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112603,9 +112655,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112645,8 +112701,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 591,
-        "endLine": 591,
+        "line": 608,
+        "endLine": 608,
         "fingerprint": "6e34009a0bae95072007faaab836d32f002eee4eaafc3d533313dadf530ad63a"
       },
       "owningService": "identity",
@@ -112670,9 +112726,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112684,9 +112744,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112726,8 +112790,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 453,
-        "endLine": 460,
+        "line": 472,
+        "endLine": 479,
         "fingerprint": "719af767bd9bc94d1d60d2ee6b66ceea0398277782b4e8caec79bb3dec12eeeb"
       },
       "owningService": "identity",
@@ -112744,7 +112808,7 @@
         "tables": ["user_profiles"],
         "events": [],
         "evidence": [
-          "services/identity/src/modules/iam/authentication/services/authentication.service.ts:453-460"
+          "services/identity/src/modules/iam/authentication/services/authentication.service.ts:472-479"
         ]
       },
       "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
@@ -112753,9 +112817,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112767,9 +112835,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112809,8 +112881,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 192,
-        "endLine": 196,
+        "line": 216,
+        "endLine": 220,
         "fingerprint": "ce31c94111b3efdcbe4a8a4e883bc53349fa70ffa7b72e4e4db2cd3cfbe21b24"
       },
       "owningService": "identity",
@@ -112834,9 +112906,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112848,9 +112924,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112890,8 +112970,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 259,
-        "endLine": 259,
+        "line": 283,
+        "endLine": 283,
         "fingerprint": "6fc5cf7b041aa5bb1676dd72d269018d2e64d9c894e32e81662d3a4781b75805"
       },
       "owningService": "identity",
@@ -112915,9 +112995,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112929,9 +113013,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -112971,8 +113059,8 @@
       "mode": "backend",
       "source": {
         "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-        "line": 90,
-        "endLine": 94,
+        "line": 114,
+        "endLine": 118,
         "fingerprint": "33b1e67b049d71c652f5769c5142f9d3a269e6e14796ea3f9ee44f7873b90b85"
       },
       "owningService": "identity",
@@ -112996,9 +113084,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -113010,9 +113102,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -113475,11 +113571,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
@@ -113538,11 +113636,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
@@ -113601,11 +113701,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1"
         ],
@@ -144038,10 +144140,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -144076,10 +144182,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -147759,9 +147869,13 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -147773,9 +147887,13 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -147813,7 +147931,7 @@
         "evidence": [
           {
             "path": "services/identity/src/modules/iam/authentication/services/authentication.service.ts",
-            "sha256": "f9306e8cb1295bdb1670d3b9e804a1f59a5239ebe2f34f912bca2922b02efe1f"
+            "sha256": "0c099a109411ab0068d0f637b57af80a0aa1f6cc39f91c90b26dc1f7ac99b6d2"
           }
         ],
         "originalEndpoints": [],
@@ -187596,10 +187714,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187634,10 +187756,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187721,10 +187847,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187759,10 +187889,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187846,10 +187980,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187884,10 +188022,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -187971,10 +188113,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188009,10 +188155,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188096,10 +188246,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188134,10 +188288,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188221,10 +188379,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188259,10 +188421,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188346,10 +188512,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188384,10 +188554,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/delivery-artifact.test.ts:ed0064f03d5f:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188528,10 +188702,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/discount-fulfillment.test.ts:a04be1b52cbb:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -188563,10 +188741,14 @@
           "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
           "T:tests/backend/discount-fulfillment.test.ts:01e8c665f0be:1",
           "T:tests/backend/discount-fulfillment.test.ts:a04be1b52cbb:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
           "T:tests/backend/identity-auth/authentication.test.ts:44331084c1a8:1",
           "T:tests/backend/identity-auth/authentication.test.ts:532404d78a9a:1",
           "T:tests/backend/identity-auth/authentication.test.ts:6706386bd051:1",
           "T:tests/backend/identity-auth/authentication.test.ts:745731b3a0df:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+          "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d3b7a799e96e:1",
           "T:tests/backend/identity-auth/authentication.test.ts:d5b0aaecc75a:1",
@@ -190137,6 +190319,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -190145,6 +190328,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -190206,6 +190390,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -190214,6 +190399,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
           "T:tests/backend/identity-auth/authentication.test.ts:c37b1911f240:1",
           "T:tests/backend/identity-auth/delivery.test.ts:1259b934b072:1",
           "T:tests/backend/identity-auth/delivery.test.ts:2005be3cdddb:1",
@@ -192946,6 +193132,14 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/identity-auth/authentication.test.ts:07314a072a82:1",
+      "path": "tests/backend/identity-auth/authentication.test.ts",
+      "line": 447,
+      "title": "mailbox proof recovers a locked pending signup without creating a session",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/identity-auth/authentication.test.ts:15ae642d9b2a:1",
       "path": "tests/backend/identity-auth/authentication.test.ts",
       "line": 14,
@@ -192986,10 +193180,34 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/identity-auth/authentication.test.ts:74d4ebb442ec:1",
+      "path": "tests/backend/identity-auth/authentication.test.ts",
+      "line": 372,
+      "title": "pending email recovery excludes invitations, privileged, linked and disabled accounts",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/identity-auth/authentication.test.ts:7be694f063ba:1",
       "path": "tests/backend/identity-auth/authentication.test.ts",
       "line": 278,
       "title": "account subjects require both validated tenant and account captures",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/identity-auth/authentication.test.ts:856bcb00075c:1",
+      "path": "tests/backend/identity-auth/authentication.test.ts",
+      "line": 288,
+      "title": "a pending email owner can reclaim credentials only after mailbox OTP proof",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/identity-auth/authentication.test.ts:b5201db4b394:1",
+      "path": "tests/backend/identity-auth/authentication.test.ts",
+      "line": 412,
+      "title": "pending recovery rechecks account eligibility when consuming the code",
       "scope": "integration",
       "environment": "node"
     },
@@ -196622,7 +196840,7 @@
     "features": 2428,
     "sourceFiles": 705,
     "runtimeRegistrations": 472,
-    "testCatalogEntries": 682,
+    "testCatalogEntries": 686,
     "unmappedWorkflows": 239,
     "unresolvedFeatures": 1305,
     "kind:account-lifecycle": 85,
