@@ -160,6 +160,7 @@ export async function addDeliverable(
     submittedAt: now(),
     reviewedAt: null,
     feedback: '',
+    file: null,
     history: [],
   };
   return tx.replace<Project>(
@@ -201,9 +202,16 @@ export async function reviseDeliverable(
     submittedAt: now(),
     reviewedAt: null,
     feedback: '',
+    file: null,
     history: [
       ...item.history,
-      { content: item.content, url: item.url, revision: item.revision, feedback: item.feedback },
+      {
+        content: item.content,
+        url: item.url,
+        revision: item.revision,
+        feedback: item.feedback,
+        file: item.file ?? null,
+      },
     ],
   };
   return tx.replace<Project>(

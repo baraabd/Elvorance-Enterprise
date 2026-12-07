@@ -111,7 +111,8 @@ jobs:
           if-no-files-found: error
           retention-days: 7
   ios:
-    runs-on: macos-26
+    # Standard x64 pool: preserve Xcode/iOS 26+ tests during ARM runner shortages.
+    runs-on: macos-26-intel
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

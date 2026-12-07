@@ -25,6 +25,14 @@
   },
   {
     "service": "identity",
+    "method": "PATCH",
+    "gatewayPath": "/v1/identity/tenant",
+    "servicePath": "/v1/tenant",
+    "roles": ["admin"],
+    "summary": "Update tenant display profile with optimistic versioning"
+  },
+  {
+    "service": "identity",
     "method": "GET",
     "gatewayPath": "/v1/identity/memberships",
     "servicePath": "/v1/memberships",
@@ -278,6 +286,22 @@
     "servicePath": "/v1/projects/{id}/deliverables",
     "roles": ["admin", "delivery"],
     "summary": "Submit actual content for review"
+  },
+  {
+    "service": "delivery",
+    "method": "POST",
+    "gatewayPath": "/v1/delivery/projects/{id}/deliverables/{deliverableId}/file",
+    "servicePath": "/v1/projects/{id}/deliverables/{deliverableId}/file",
+    "roles": ["admin", "delivery"],
+    "summary": "Upload one immutable private PDF to the pending deliverable revision"
+  },
+  {
+    "service": "delivery",
+    "method": "GET",
+    "gatewayPath": "/v1/delivery/projects/{id}/deliverables/{deliverableId}/file",
+    "servicePath": "/v1/projects/{id}/deliverables/{deliverableId}/file",
+    "roles": ["admin", "delivery", "rep", "client"],
+    "summary": "Download an authorized PDF with integrity checking"
   },
   {
     "service": "delivery",
