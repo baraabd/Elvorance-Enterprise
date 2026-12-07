@@ -1,0 +1,92 @@
+name: PR33 isolated pending-email review fix
+on:
+  push:
+    branches: [repair/pr33-publication-20261207]
+    paths: [.github/workflows/pr33-pending-email-publication.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 331583205be1abc21dd852b67fcbb4f8803c2f46
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - name: Apply exact checksum-reviewed ownership recovery patch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, lzma, os, pathlib, subprocess, urllib.request
+          sha = '362cc7684df845098193e49d5a8b49bbff0b34ed'
+          request = urllib.request.Request(
+            f'https://api.github.com/repos/baraabd/Elvorance-Enterprise/git/blobs/{sha}',
+            headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'},
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+          if data['sha'] != sha or data['encoding'] != 'base64':
+            raise SystemExit('Unexpected source blob')
+          content = base64.b64decode(data['content'])
+          if hashlib.sha1(b'blob ' + str(len(content)).encode() + b'\0' + content).hexdigest() != sha:
+            raise SystemExit('Source blob checksum mismatch')
+          patch = lzma.decompress(content)
+          if hashlib.sha256(patch).hexdigest() != '738e792ecea2624f2b1799a1dfb8b7a4d4afe5606f96cddc0ab02cba539430d9':
+            raise SystemExit('Reviewed patch checksum mismatch')
+          path = pathlib.Path(os.environ['RUNNER_TEMP']) / 'pending-email-reviewed.patch'
+          path.write_bytes(patch)
+          subprocess.run(['git', 'apply', '--check', str(path)], check=True)
+          subprocess.run(['git', 'apply', '--index', str(path)], check=True)
+          PY
+      - run: npm ci
+      - run: npm run inventory:write
+      - run: node tooling/qa/sprint09-matrix.mts --write
+      - name: Verify the exact reviewed generated source and artifacts
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, subprocess
+          expected = {
+            'services/identity/src/modules/iam/authentication/services/authentication.service.ts': '0c099a109411ab0068d0f637b57af80a0aa1f6cc39f91c90b26dc1f7ac99b6d2',
+            'tests/backend/identity-auth/authentication.test.ts': '038e4f261d78ae8953f437b4afa742c3e1197b692934cbe53ae32bc835fd4c7c',
+            'docs/production/semantic-bindings.json': '4a0171ad066bc9bdc402017755efbb29c152ef249b4eeb86bda95c7c1b7781fa',
+            'docs/production/architecture-inventory.json': 'a54c14683fea06b2ed2a383e4e9d89fa68cda85f89df1afb3893a813486b145f',
+            'docs/production/data-flow-inventory.json': 'faed7995f35041b9a536ba791c7ac42302b7888fb7bea97508310d70519a293d',
+            'docs/production/feature-matrix.json': '4d8393aeae1e7153b65993e4754a3e918eceb17509d533a7949bb00718a92bfd',
+            'docs/production/ownership-dependency-map.json': 'd0dd3db18dc7102873fab4c7de1b37f02196d409e4eaf66c825427e625037bd5',
+            'docs/production/semantic-review.json': '2c088a0414238e33af0a588d7f2287d00310cb90c487467ef48f2a85dc44b19a',
+            'docs/production/workflow-debt.json': 'd56168b18600943cacd0f560d28af211d919bd04575b3618435cfb96b429436a',
+            'docs/qa/sprint09/test-matrix.json': '3e092ae4211ec4c01ece812e2cf2aa1dfde4104009a08ee9e12b3e7a1927a1c0',
+          }
+          for name, digest in expected.items():
+            if hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest() != digest:
+              raise SystemExit('Reviewed output differs: ' + name)
+          changes = set(subprocess.check_output(['git', 'diff', 'HEAD', '--name-only'], text=True).splitlines())
+          if not changes <= set(expected):
+            raise SystemExit('Unexpected changes: ' + ', '.join(changes - set(expected)))
+          subprocess.run(['git', 'add', '--', *expected], check=True)
+          PY
+      - run: npm audit --audit-level=low
+      - run: npm run inventory:check
+      - run: node tooling/qa/sprint09-matrix.mts
+      - run: npm run check:types
+      - run: npm run check:boundaries
+      - run: npm run test:identity:auth
+      - run: npm run check:format
+      - name: Publish to isolated result branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 331583205be1abc21dd852b67fcbb4f8803c2f46
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(identity): recover pending email credentials only after mailbox OTP proof'
+          git push origin HEAD:refs/heads/repair/pr33-pending-email-20261207
