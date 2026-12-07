@@ -48,13 +48,15 @@
     "test:production": "node --test --test-reporter=tap tests/production/*.test.mts",
     "ci:project": "node tooling/production/run-lane.mts project-linux",
     "build:admin:server": "node tooling/scripts/build-admin-server.mts",
-    "test:admin:e2e": "node tests/admin/run-e2e.mts"
+    "test:admin:e2e": "node tests/admin/run-e2e.mts",
+    "test:identity:auth": "node tooling/scripts/test-identity-auth.mts"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.2",
     "@types/amqplib": "0.10.8",
     "@types/jsdom": "30.0.0",
     "@types/node": "24.10.1",
+    "@types/nodemailer": "8.0.0",
     "@types/pg": "8.23.1",
     "esbuild": "0.28.2",
     "fflate": "0.8.3",
