@@ -19,17 +19,22 @@ jobs:
           cache: npm
       - run: npm install --global npm@11.19.0
       - run: npm ci
+      - name: Resolve authentication dependencies without changing the branch
+        run: |
+          npm install --save-exact --workspace @elvorance/identity oidc-provider@9.16.0 argon2@0.44.0 nodemailer@10.1.4
+          npm install --save-dev --save-exact @types/oidc-provider @types/nodemailer@8.0.0
       - name: Package dependency-only isolated test toolchain
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p /tmp/identity-toolchain
+          mkdir -p /tmp/identity-toolchain/services/identity
           tar -czf /tmp/identity-toolchain/dependencies.tar.gz node_modules
-          cp "$(command -v node)" /tmp/identity-toolchain/node
+          cp package.json package-lock.json /tmp/identity-toolchain/
+          cp services/identity/package.json /tmp/identity-toolchain/services/identity/
           printf '%s\n' "Source: $GITHUB_SHA" "Node: $(node --version)" "npm: $(npm --version)" > /tmp/identity-toolchain/versions.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: identity-test-toolchain
+          name: identity-resolved-dependencies
           path: /tmp/identity-toolchain/
           retention-days: 1
           if-no-files-found: error
