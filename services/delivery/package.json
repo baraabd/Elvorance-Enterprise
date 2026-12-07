@@ -8,9 +8,10 @@
     "./domain": "./src/domain/model.ts"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1183.0",
     "@elvorance/contracts": "2.0.0",
-    "@elvorance/service-kit": "2.0.0",
     "@elvorance/events": "2.0.0",
+    "@elvorance/service-kit": "2.0.0",
     "fastify": "5.12.8"
   }
 }

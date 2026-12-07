@@ -124,7 +124,8 @@ jobs:
             apps/client-mobile/android/app/build/outputs/androidTest-results/
           retention-days: 7
   client-ios-shell:
-    runs-on: macos-26
+    # Standard x64 pool: preserve Xcode/iOS 26+ tests during ARM runner shortages.
+    runs-on: macos-26-intel
     timeout-minutes: 30
     env:
       ELVORANCE_DISPOSABLE_ACCEPTANCE: '1'

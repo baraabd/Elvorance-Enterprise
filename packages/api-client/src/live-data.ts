@@ -215,6 +215,35 @@ export function createLiveDataApi(options: LiveDataOptions) {
     },
     delivery: {
       projects: () => list<ServerRecord>('/v1/delivery/projects'),
+      downloadFile: (projectId: string, deliverableId: string) =>
+        http.getPdf(
+          '/v1/delivery/projects/' +
+            idSegment(projectId) +
+            '/deliverables/' +
+            idSegment(deliverableId) +
+            '/file',
+          requestOptions({}),
+        ),
+      reviewDeliverable: (
+        projectId: string,
+        deliverableId: string,
+        input: {
+          expectedVersion: number;
+          revision: number;
+          decision: 'approved' | 'changes_requested';
+          feedback: string;
+        },
+        intent: CommandOptions,
+      ) =>
+        command<ServerRecord>(
+          '/v1/delivery/projects/' +
+            idSegment(projectId) +
+            '/deliverables/' +
+            idSegment(deliverableId) +
+            '/review',
+          input,
+          intent,
+        ),
     },
     billing: {
       invoices: () => list<ServerRecord>('/v1/billing/invoices'),

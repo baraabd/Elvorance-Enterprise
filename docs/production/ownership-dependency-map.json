@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "38baa764dafd5c4d2b602f7f69ddeea4ca9ef82b3fca7e6b79dd66c35e7580b9",
+  "sourceDigest": "c74bddd079a9a214de10e7cd041ddaa4704d96a85686520d0b9453bcaa4f0746",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -47,6 +47,7 @@
         "api-route:api-gateway:backend:POST /v1/communications/*",
         "api-route:api-gateway:backend:POST /v1/crm/*",
         "api-route:api-gateway:backend:POST /v1/delivery/*",
+        "api-route:api-gateway:backend:POST /v1/delivery/projects/:id/deliverables/:deliverableId/file",
         "api-route:api-gateway:backend:POST /v1/identity/*",
         "api-route:api-gateway:backend:POST /v1/sales/*",
         "api-route:api-gateway:backend:POST /v1/tracking/*",
@@ -155,14 +156,17 @@
         "api-route:delivery:backend:GET /ready",
         "api-route:delivery:backend:GET /v1/projects",
         "api-route:delivery:backend:GET /v1/projects/:id",
+        "api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file",
         "api-route:delivery:backend:HEAD /health",
         "api-route:delivery:backend:HEAD /ready",
         "api-route:delivery:backend:HEAD /v1/projects",
         "api-route:delivery:backend:HEAD /v1/projects/:id",
+        "api-route:delivery:backend:HEAD /v1/projects/:id/deliverables/:deliverableId/file",
         "api-route:delivery:backend:PATCH /v1/projects/:id",
         "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId",
         "api-route:delivery:backend:POST /v1/projects/:id/complete",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise",
         "api-route:delivery:backend:POST /v1/projects/:id/milestones",
@@ -457,9 +461,10 @@
       "name": "@elvorance/delivery",
       "path": "services/delivery/package.json",
       "dependencies": {
+        "@aws-sdk/client-s3": "3.1183.0",
         "@elvorance/contracts": "2.0.0",
-        "@elvorance/service-kit": "2.0.0",
         "@elvorance/events": "2.0.0",
+        "@elvorance/service-kit": "2.0.0",
         "fastify": "5.12.8"
       }
     },
@@ -1280,9 +1285,14 @@
     { "source": "services/api-gateway/src/app.ts", "specifier": "./transport/routes.ts" },
     { "source": "services/api-gateway/src/app.ts", "specifier": "./domain/routes.ts" },
     { "source": "services/api-gateway/src/app.ts", "specifier": "./application/readiness.ts" },
+    { "source": "services/api-gateway/src/application/proxy.ts", "specifier": "node:crypto" },
     {
       "source": "services/api-gateway/src/application/proxy.ts",
       "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/api-gateway/src/application/proxy.ts",
+      "specifier": "../domain/routes.ts"
     },
     {
       "source": "services/api-gateway/src/application/readiness.ts",
@@ -1554,7 +1564,25 @@
     { "source": "services/crm/src/transport/routes.ts", "specifier": "./discovery-routes.ts" },
     { "source": "services/delivery/src/app.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/delivery/src/app.ts", "specifier": "./transport/routes.ts" },
+    { "source": "services/delivery/src/app.ts", "specifier": "./application/artifact-files.ts" },
     { "source": "services/delivery/src/app.ts", "specifier": "./application/events.ts" },
+    { "source": "services/delivery/src/application/artifact-files.ts", "specifier": "node:crypto" },
+    {
+      "source": "services/delivery/src/application/artifact-files.ts",
+      "specifier": "@elvorance/contracts"
+    },
+    {
+      "source": "services/delivery/src/application/artifact-files.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/delivery/src/application/artifact-files.ts",
+      "specifier": "../domain/model.ts"
+    },
+    {
+      "source": "services/delivery/src/application/artifact-files.ts",
+      "specifier": "./projects.ts"
+    },
     {
       "source": "services/delivery/src/application/events.ts",
       "specifier": "@elvorance/contracts"
@@ -1609,10 +1637,27 @@
       "source": "services/delivery/src/infrastructure/repository.ts",
       "specifier": "./migrations/001_initial.ts"
     },
+    {
+      "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+      "specifier": "@aws-sdk/client-s3"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+      "specifier": "../application/artifact-files.ts"
+    },
     { "source": "services/delivery/src/main.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/delivery/src/main.ts", "specifier": "@elvorance/events" },
     { "source": "services/delivery/src/main.ts", "specifier": "./infrastructure/repository.ts" },
     { "source": "services/delivery/src/main.ts", "specifier": "./app.ts" },
+    {
+      "source": "services/delivery/src/main.ts",
+      "specifier": "./infrastructure/s3-artifact-store.ts"
+    },
+    { "source": "services/delivery/src/main.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/delivery/src/main.ts", "specifier": "./application/events.ts" },
     { "source": "services/delivery/src/transport/routes.ts", "specifier": "fastify" },
     {
@@ -1622,6 +1667,10 @@
     {
       "source": "services/delivery/src/transport/routes.ts",
       "specifier": "../application/project-metadata.ts"
+    },
+    {
+      "source": "services/delivery/src/transport/routes.ts",
+      "specifier": "../application/artifact-files.ts"
     },
     { "source": "services/delivery/src/transport/routes.ts", "specifier": "../domain/model.ts" },
     {
@@ -2325,6 +2374,31 @@
       "source": "tests/backend/client-shell-preparation.test.ts",
       "specifier": "../acceptance/client-shell.mts"
     },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/backend/delivery-artifact.test.ts",
+      "specifier": "../../services/delivery/src/app.ts"
+    },
+    {
+      "source": "tests/backend/delivery-artifact.test.ts",
+      "specifier": "../../services/delivery/src/infrastructure/migrations/001_initial.ts"
+    },
+    {
+      "source": "tests/backend/delivery-artifact.test.ts",
+      "specifier": "../../services/delivery/src/application/artifact-files.ts"
+    },
+    {
+      "source": "tests/backend/delivery-artifact.test.ts",
+      "specifier": "../../services/delivery/src/infrastructure/s3-artifact-store.ts"
+    },
+    {
+      "source": "tests/backend/delivery-artifact.test.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:crypto" },
@@ -2384,6 +2458,18 @@
       "specifier": "../../services/api-gateway/src/domain/routes.ts"
     },
     { "source": "tests/backend/gateway-input-errors.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/gateway-private-file.test.ts",
+      "specifier": "../../services/api-gateway/src/app.ts"
+    },
+    {
+      "source": "tests/backend/gateway-private-file.test.ts",
+      "specifier": "../../services/api-gateway/src/domain/routes.ts"
+    },
+    { "source": "tests/backend/gateway-private-file.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/gateway-readiness.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/gateway-readiness.test.ts", "specifier": "node:assert/strict" },
     {
@@ -3217,6 +3303,18 @@
     {
       "source": "tests/integration/arabic-status.test.mts",
       "specifier": "../../packages/api-client/src/live-format.ts"
+    },
+    { "source": "tests/integration/delivery-live-ui.test.ts", "specifier": "node:test" },
+    { "source": "tests/integration/delivery-live-ui.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/integration/delivery-live-ui.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/integration/delivery-live-ui.test.ts", "specifier": "node:module" },
+    {
+      "source": "tests/integration/delivery-live-ui.test.ts",
+      "specifier": "../../packages/api-client/src/live-workspace.ts"
+    },
+    {
+      "source": "tests/integration/delivery-live-ui.test.ts",
+      "specifier": "../../packages/api-client/src/index.ts"
     },
     { "source": "tests/integration/live-commercial.test.ts", "specifier": "node:test" },
     { "source": "tests/integration/live-commercial.test.ts", "specifier": "node:assert/strict" },

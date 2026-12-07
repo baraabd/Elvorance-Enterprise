@@ -51,7 +51,52 @@ export function sectionsForRole(
     { id: 'invoices', label: 'الفواتير', load: api.billing.invoices },
   ];
 }
-function summaryRow(row: Entity, section: string): string {
+function deliveryControls(row: Entity, section: string, role: 'rep' | 'client' | 'admin'): string {
+  if (section !== 'projects') return '';
+  const items = Reflect.get(row, 'deliverables');
+  if (!Array.isArray(items)) return '';
+  return items
+    .filter((item) => item && typeof item === 'object' && typeof item.id === 'string')
+    .map((item) => {
+      const file: unknown = item.file;
+      if (!file || typeof file !== 'object') return '';
+      const metadata = file as Record<string, unknown>;
+      if (
+        typeof metadata.filename !== 'string' ||
+        typeof metadata.sha256 !== 'string' ||
+        !/^[a-f0-9]{64}$/.test(metadata.sha256)
+      )
+        return '';
+      const download =
+        '<button type="button" class="btn btn-secondary" data-live-file-project="' +
+        escapeHtml(row.id) +
+        '" data-live-file-deliverable="' +
+        escapeHtml(item.id) +
+        '">تنزيل PDF: ' +
+        escapeHtml(metadata.filename) +
+        '</button>';
+      if (role !== 'client' || item.status !== 'pending') return download;
+      return (
+        download +
+        '<form class="stack" data-live-form="deliverable-review" data-project-id="' +
+        escapeHtml(row.id) +
+        '" data-deliverable-id="' +
+        escapeHtml(item.id) +
+        '">' +
+        '<p>اعتماد ملف التسليم — المراجعة ' +
+        escapeHtml(item.revision) +
+        '</p>' +
+        '<label>قرار المراجعة <select class="select" name="decision" required>' +
+        '<option value="approved">الموافقة على هذا الملف</option>' +
+        '<option value="changes_requested">طلب تعديل الملف</option></select></label>' +
+        '<label>الملاحظات <textarea name="feedback" rows="2" maxlength="3000"></textarea></label>' +
+        '<label><input type="checkbox" name="consent" required> راجعت ملف التسليم وأؤكد قراري</label>' +
+        '<button class="btn btn-primary" type="submit">حفظ قرار التسليم</button></form>'
+      );
+    })
+    .join('');
+}
+function summaryRow(row: Entity, section: string, role: 'rep' | 'client' | 'admin'): string {
   const title = ['name', 'displayName', 'customerName', 'title', 'subject', 'label']
     .map((field) => Reflect.get(row, field) as unknown)
     .find((value) => typeof value === 'string' && value.trim().length > 0);
@@ -67,6 +112,7 @@ function summaryRow(row: Entity, section: string): string {
       ? '<span class="badge">' + escapeHtml(statusLabel(status)) + '</span>'
       : '') +
     commercialReviewButton(section, row) +
+    deliveryControls(row, section, role) +
     '</article>'
   );
 }
@@ -74,8 +120,11 @@ function summaryRow(row: Entity, section: string): string {
 /** Server-backed controls with explicit customer decisions and disposable account state. */
 export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise<() => void> {
   const { root, role } = options;
-  const realm = root.ownerDocument.defaultView;
-  if (!realm) throw new Error('Live workspace requires a document window.');
+  const realm =
+    root.ownerDocument.defaultView ??
+    (() => {
+      throw new Error('Live workspace requires a document window.');
+    })();
   if (options.signal?.aborted) return () => {};
   const requests = new AbortController();
   const mountId = crypto.randomUUID();
@@ -213,7 +262,7 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
           loaded.length +
           ')</h2><div class="grid-2">' +
           (loaded.length
-            ? loaded.map((row) => summaryRow(row, section.id)).join('')
+            ? loaded.map((row) => summaryRow(row, section.id, role)).join('')
             : '<p>لا توجد سجلات لهذا الحساب.</p>') +
           '</div>' +
           forms;
@@ -233,7 +282,7 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
     }
   }
   function onClick(event: Event): void {
-    if (!active() || !(event.target instanceof realm!.Element)) return;
+    if (!active() || !(event.target instanceof realm.Element)) return;
     const element = event.target;
     const nav = element.closest<HTMLElement>('[data-live-section]');
     if (nav) {
@@ -243,6 +292,58 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
         review = null;
         void render();
       }
+      return;
+    }
+    const fileButton = element.closest<HTMLButtonElement>('[data-live-file-project]');
+    if (fileButton && currentSection?.id === 'projects') {
+      const projectId = fileButton.dataset.liveFileProject ?? '';
+      const deliverableId = fileButton.dataset.liveFileDeliverable ?? '';
+      const current = rows.get(projectId) as Record<string, unknown> | undefined;
+      const item = Array.isArray(current?.deliverables)
+        ? current.deliverables.find(
+            (candidate: Record<string, unknown>) => candidate.id === deliverableId,
+          )
+        : undefined;
+      const metadata = item?.file;
+      if (
+        !metadata ||
+        typeof metadata.sha256 !== 'string' ||
+        !/^[a-f0-9]{64}$/.test(metadata.sha256) ||
+        typeof metadata.filename !== 'string' ||
+        fileButton.disabled
+      ) {
+        info('ملف التسليم غير متاح في النسخة الحالية.');
+        return;
+      }
+      fileButton.disabled = true;
+      info('جارٍ التحقق من ملف التسليم…');
+      void (async () => {
+        const bytes = await api.delivery.downloadFile(projectId, deliverableId);
+        if (!active()) return;
+        const hash = Array.from(
+          new Uint8Array(await realm.crypto.subtle.digest('SHA-256', new Uint8Array(bytes))),
+        )
+          .map((part) => part.toString(16).padStart(2, '0'))
+          .join('');
+        if (hash !== metadata.sha256)
+          throw new ApiError(
+            502,
+            'artifact_integrity',
+            'Downloaded file checksum differs from the declared file.',
+          );
+        const blob = new realm.Blob([new Uint8Array(bytes)], { type: 'application/pdf' });
+        const url = realm.URL.createObjectURL(blob);
+        const link = realm.document.createElement('a');
+        link.href = url;
+        link.download = metadata.filename;
+        link.click();
+        realm.setTimeout(() => realm.URL.revokeObjectURL(url), 10_000);
+        info('تم تجهيز ملف التسليم بعد التحقق من سلامته.');
+      })()
+        .catch((error: unknown) => info(errorMessage(error)))
+        .finally(() => {
+          if (active()) fileButton.disabled = false;
+        });
       return;
     }
     const reviewButton = element.closest<HTMLElement>('[data-live-review]');
@@ -262,21 +363,21 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
     if (element.closest('[data-live-retry]')) void render();
   }
   function onInput(event: Event): void {
-    if (!active() || !(event.target instanceof realm!.Element)) return;
+    if (!active() || !(event.target instanceof realm.Element)) return;
     const form = event.target.closest<HTMLFormElement>('form[data-live-form]');
     if (form && form.dataset.pending !== 'true') delete form.dataset.intentKey;
   }
   function onSubmit(event: Event): void {
     if (
       !active() ||
-      !(event.target instanceof realm!.HTMLFormElement) ||
+      !(event.target instanceof realm.HTMLFormElement) ||
       !event.target.matches('[data-live-form]')
     )
       return;
     event.preventDefault();
     const form = event.target;
     if (form.dataset.pending === 'true' || !form.reportValidity()) return;
-    const values = new realm!.FormData(form);
+    const values = new realm.FormData(form);
     const get = (name: string) => String(values.get(name) ?? '').trim();
     const intentKey = form.dataset.intentKey ?? crypto.randomUUID();
     form.dataset.intentKey = intentKey;
@@ -299,6 +400,45 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
       let message = await submitCommercialAction(kind, values, currentDetail, role, api, {
         idempotencyKey: intentKey,
       });
+      if (message === null && kind === 'deliverable-review' && role === 'client') {
+        const projectId = form.dataset.projectId ?? '';
+        const deliverableId = form.dataset.deliverableId ?? '';
+        const value = rows.get(projectId) as Record<string, unknown> | undefined;
+        const item = Array.isArray(value?.deliverables)
+          ? value.deliverables.find(
+              (candidate: Record<string, unknown>) => candidate.id === deliverableId,
+            )
+          : undefined;
+        if (
+          !value ||
+          !Number.isSafeInteger(value.version) ||
+          !item ||
+          item.status !== 'pending' ||
+          !Number.isSafeInteger(item.revision) ||
+          !item.file
+        )
+          throw new WorkspaceInputError('حدّث المشروع وتحقق من وصول ملف التسليم قبل اتخاذ القرار.');
+        if (values.get('consent') !== 'on')
+          throw new WorkspaceInputError('راجع ملف التسليم وأكد قرارك صراحة.');
+        const decision = get('decision');
+        if (decision !== 'approved' && decision !== 'changes_requested')
+          throw new WorkspaceInputError('اختر قرارًا صالحًا.');
+        const feedback = get('feedback');
+        if (decision === 'changes_requested' && (feedback.length < 5 || feedback.length > 3000))
+          throw new WorkspaceInputError('اكتب سبب طلب التعديل (5–3000 حرف).');
+        await api.delivery.reviewDeliverable(
+          projectId,
+          deliverableId,
+          {
+            expectedVersion: value.version as number,
+            revision: item.revision as number,
+            decision,
+            feedback,
+          },
+          { idempotencyKey: intentKey },
+        );
+        message = decision === 'approved' ? 'تم اعتماد ملف التسليم.' : 'تم طلب تعديل التسليم.';
+      }
       if (message === null && kind === 'customer' && role !== 'client') {
         await api.crm.createCustomer(
           {
