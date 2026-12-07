@@ -112,7 +112,8 @@ jobs:
           test "$(git rev-parse HEAD)" = 2356f3822e1d04ca1d615447173cd32ec6752069
           test "$(cat .git/MERGE_HEAD)" = a60f7a2159aae5ecfbaaacbd6d634aba713f6f99
           git add -- package.json package-lock.json docs/production/
-          git diff --cached --check
+          # Check this PR's delta, not pre-existing Markdown hard breaks on main.
+          git diff --cached --check a60f7a2159aae5ecfbaaacbd6d634aba713f6f99
           git commit -m 'merge: reconcile identity foundation with current main and preserve all changes'
           git push origin HEAD:refs/heads/repair/pr33-reconciled-20261207
           git show --stat --oneline HEAD
