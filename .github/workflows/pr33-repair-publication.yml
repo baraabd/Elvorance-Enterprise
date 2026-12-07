@@ -1,0 +1,103 @@
+name: PR33 isolated repair publication
+on:
+  push:
+    branches: [repair/pr33-publication-20261207]
+    paths: [.github/workflows/pr33-repair-publication.yml]
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: d08c061d253708ce70f041a79dc60074fe02ad86
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+      - run: npm install --global npm@11.19.0
+      - name: Apply exact reviewed patch after checksum verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, lzma, os, pathlib, subprocess, urllib.request
+          chunks = [
+            '5d22e015191c3c8ccdd55c2686c2212ee07c7a20',
+            '11a2d72df020a5dd737d00c6e03d4ef807ca9058',
+            '3b61f4ae8f8decaa76bc22621c0ce0c1e1b64f04',
+            '73f89e595c035852a65baff0cf40d8ce4c179b8e',
+            'a9972e1c55bd23a1782ecff27d354205400eb0d4',
+            '8bc4a4d26f0b5e79ee1ca1d3031a2a2774b59293',
+          ]
+          parts = []
+          for sha in chunks:
+            request = urllib.request.Request(
+              f'https://api.github.com/repos/baraabd/Elvorance-Enterprise/git/blobs/{sha}',
+              headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'},
+            )
+            with urllib.request.urlopen(request, timeout=30) as response:
+              data = json.load(response)
+            if data['sha'] != sha or data['encoding'] != 'base64':
+              raise SystemExit('Unexpected source blob')
+            content = base64.b64decode(data['content'])
+            actual = hashlib.sha1(b'blob ' + str(len(content)).encode() + b'\0' + content).hexdigest()
+            if actual != sha:
+              raise SystemExit('Source blob checksum mismatch')
+            parts.append(content)
+          patch = lzma.decompress(base64.b64decode(b''.join(parts), validate=True))
+          if hashlib.sha256(patch).hexdigest() != '22ed8de116252ffc7e1456413296672255569a139e8dd400eacc125c45fb5835':
+            raise SystemExit('Reviewed patch checksum mismatch')
+          path = pathlib.Path(os.environ['RUNNER_TEMP']) / 'pr33-reviewed.patch'
+          path.write_bytes(patch)
+          subprocess.run(['git', 'apply', '--check', '--unidiff-zero', str(path)], check=True)
+          subprocess.run(['git', 'apply', '--index', '--unidiff-zero', str(path)], check=True)
+          print('Exact reviewed patch applied; no production or default-branch write.')
+          PY
+      - run: npm ci
+      - name: Regenerate and verify exact reviewed inventory outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run inventory:write
+          python3 - <<'PY'
+          import hashlib, pathlib, subprocess
+          expected = {
+            'architecture-inventory.json': '65b1e0b618d21843231fd23b05f2b682abf32afcf2bdfe27e3b239c17e8e1778',
+            'data-flow-inventory.json': 'cbcb960fe9bea5aba911b2ff1ec78b7c7cfb383a06f1741d0720af4e1ded663e',
+            'feature-matrix.json': '0cd3a5b47142de18bd8838d231baefb7b735d0a4229d9c6cf4cce53f0bd4b504',
+            'ownership-dependency-map.json': '034ae2c6fd9ceaad07d122be34c18ba42e9a5d92139b13ba69a2465bcc1a0e46',
+            'semantic-review.json': '67e9361c308a18ec2456378c9b61a4eb22fb5cbcfd5aea8e1fd41f0a404f6389',
+            'workflow-debt.json': 'dacb5308755cb21c8043f9ccdbf70db7870f81e51585e8920ed0269bb072c90f',
+          }
+          paths = []
+          for name, digest in expected.items():
+            path = pathlib.Path('docs/production') / name
+            if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+              raise SystemExit(f'Generated inventory differs from reviewed output: {name}')
+            paths.append(str(path))
+          subprocess.run(['git', 'add', '--', *paths], check=True)
+          if len(subprocess.check_output(['git', 'diff', '--cached', '--name-only']).decode().splitlines()) != 23:
+            raise SystemExit('Unexpected staged change set')
+          PY
+      - run: npm run inventory:check
+      - run: npm run check:types
+      - run: npm run check:boundaries
+      - run: npm run test:identity:auth
+      - run: npm run check:format
+      - name: Publish only to new isolated result branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = d08c061d253708ce70f041a79dc60074fe02ad86
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(identity): repair inventory, runtime guards and stable visual evidence'
+          git push origin HEAD:refs/heads/repair/pr33-verified-20261207
+          git show --stat --oneline HEAD
