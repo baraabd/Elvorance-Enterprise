@@ -1,15 +1,12 @@
-name: Resolve identity verification dependencies
+name: Identity OTP and presentation verification
 on:
+  pull_request:
   push:
-    branches: [feat/identity-otp-reference]
-    paths: [.github/workflows/identity-verification.yml]
+    branches: [main, feat/identity-otp-reference]
 permissions:
   contents: read
 jobs:
-  repair:
-    if: github.ref == 'refs/heads/feat/identity-otp-reference' && github.repository == 'baraabd/Elvorance-Enterprise'
-    permissions:
-      contents: write
+  identity-auth:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -21,36 +18,8 @@ jobs:
           node-version: 24.22.1
           cache: npm
       - run: npm install --global npm@11.19.0
-      - name: Pin reviewed fixes without downgrading Capacitor
-        run: |
-          node --input-type=module <<'JS'
-          import fs from 'node:fs';
-          const file = 'package.json';
-          const pkg = JSON.parse(fs.readFileSync(file, 'utf8'));
-          if (pkg.overrides['cross-spawn'] !== '7.1.0') throw new Error('Unexpected base dependency pin');
-          pkg.overrides['cross-spawn'] = '7.1.1';
-          pkg.overrides['minimatch@>=11.0.6 <=11.0.9'] = '11.0.10';
-          pkg.allowScripts['argon2@0.44.0'] = true;
-          fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + '\n');
-          JS
-          npm install --package-lock-only --ignore-scripts --no-audit
       - run: npm ci
-      - run: npm exec -- prettier --write package.json package-lock.json
       - run: npm audit --audit-level=low
       - run: npm run check:types
       - run: npm run check:boundaries
       - run: npm run test:identity:auth
-      - name: Publish reviewed lockfile to the isolated branch only
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          test "$GITHUB_REF" = 'refs/heads/feat/identity-otp-reference'
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add package.json package-lock.json
-          git diff --cached --check
-          git commit -m 'fix(security): patch cross-spawn and minimatch advisories'
-          gh auth setup-git
-          git push origin HEAD:refs/heads/feat/identity-otp-reference
