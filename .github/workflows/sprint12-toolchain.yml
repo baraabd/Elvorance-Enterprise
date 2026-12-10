@@ -1,0 +1,31 @@
+name: Sprint12 isolated toolchain
+on:
+  push:
+    branches: [chore/sprint12-toolchain-20261210]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: |
+          mkdir -p sprint12-toolchain
+          cp "$(command -v node)" sprint12-toolchain/node
+          tar -czf sprint12-toolchain/dependencies.tgz node_modules
+          sha256sum package-lock.json sprint12-toolchain/node sprint12-toolchain/dependencies.tgz > sprint12-toolchain/SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sprint12-isolated-toolchain
+          path: sprint12-toolchain/
+          retention-days: 3
+          if-no-files-found: error
