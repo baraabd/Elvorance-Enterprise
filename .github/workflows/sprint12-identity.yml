@@ -1,0 +1,52 @@
+name: Sprint 12 identity activation verification
+on:
+  push:
+    branches: [feat/sprint12-identity-activation-20261210]
+  pull_request:
+    paths:
+      - 'services/identity/**'
+      - 'services/crm/**'
+      - 'packages/**'
+      - 'infra/identity/**'
+      - 'tests/**'
+      - '.github/workflows/sprint12-identity.yml'
+permissions:
+  contents: read
+concurrency:
+  group: sprint12-identity-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  identity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: npm run check:types
+      - run: npm run test:identity:auth
+      - name: Export dependency-only verification toolchain for disconnected development
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .verification/toolchain/bin
+          cp "$(command -v node)" .verification/toolchain/bin/node
+          mapfile -t workspaces < <(find apps packages services -mindepth 2 -maxdepth 2 -type d -name node_modules | sort)
+          tar -czf /tmp/sprint12-toolchain.tgz node_modules .verification/toolchain/bin/node "${workspaces[@]}"
+          sha256sum /tmp/sprint12-toolchain.tgz > /tmp/sprint12-toolchain.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: github.event_name == 'push'
+        with:
+          name: sprint12-dependency-toolchain
+          path: |
+            /tmp/sprint12-toolchain.tgz
+            /tmp/sprint12-toolchain.sha256
+          if-no-files-found: error
+          retention-days: 1
