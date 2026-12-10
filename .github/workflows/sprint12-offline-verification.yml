@@ -1,0 +1,43 @@
+name: Sprint12 offline verification tools
+on:
+  push:
+    branches: [tooling/sprint12-offline-verification-20261210]
+permissions:
+  contents: read
+jobs:
+  tools:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - run: npm run check:types && npm run test:identity:auth
+      - name: Export locked dependencies and public toolchain only
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/sprint12-tools/bin /tmp/sprint12-tools/lib
+          cp "$(command -v node)" /tmp/sprint12-tools/bin/node
+          cp -a "$(npm root --global)/npm" /tmp/sprint12-tools/lib/npm
+          tar -czf /tmp/sprint12-tools/dependencies.tar.gz node_modules
+          cp package-lock.json /tmp/sprint12-tools/package-lock.json
+          node --version > /tmp/sprint12-tools/versions.txt
+          npm --version >> /tmp/sprint12-tools/versions.txt
+          git rev-parse HEAD >> /tmp/sprint12-tools/versions.txt
+          tar -czf /tmp/sprint12-verification-tools.tar.gz -C /tmp sprint12-tools
+          sha256sum /tmp/sprint12-verification-tools.tar.gz > /tmp/sprint12-verification-tools.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sprint12-verification-tools
+          path: |
+            /tmp/sprint12-verification-tools.tar.gz
+            /tmp/sprint12-verification-tools.sha256
+          if-no-files-found: error
+          retention-days: 1
