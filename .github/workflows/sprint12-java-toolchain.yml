@@ -1,0 +1,31 @@
+name: Sprint12 Keycloak verification toolchain
+on:
+  push:
+    branches: [chore/sprint12-toolchain-20261210]
+    paths: [.github/workflows/sprint12-java-toolchain.yml]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Resolve pinned verification dependencies without application credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/sprint12-java/jars
+          cat > /tmp/sprint12-java/pom.xml <<'POM'
+          <project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><groupId>com.elvorance</groupId><artifactId>verification-toolchain</artifactId><version>1.0.0</version><dependencies><dependency><groupId>org.keycloak</groupId><artifactId>keycloak-server-spi</artifactId><version>26.8.2</version></dependency><dependency><groupId>org.keycloak</groupId><artifactId>keycloak-server-spi-private</artifactId><version>26.8.2</version></dependency><dependency><groupId>org.keycloak</groupId><artifactId>keycloak-services</artifactId><version>26.8.2</version></dependency><dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.11.4</version><scope>test</scope></dependency></dependencies></project>
+          POM
+          mvn -B -f /tmp/sprint12-java/pom.xml org.apache.maven.plugins:maven-dependency-plugin:3.8.1:copy-dependencies -DincludeScope=test -DoutputDirectory=/tmp/sprint12-java/jars
+          tar -czf /tmp/sprint12-java-dependencies.tgz -C /tmp/sprint12-java jars pom.xml
+          sha256sum /tmp/sprint12-java-dependencies.tgz > /tmp/sprint12-java-dependencies.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sprint12-keycloak-dependencies
+          path: |
+            /tmp/sprint12-java-dependencies.tgz
+            /tmp/sprint12-java-dependencies.sha256
+          retention-days: 3
+          if-no-files-found: error
