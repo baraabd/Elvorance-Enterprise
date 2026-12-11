@@ -50,6 +50,7 @@ import type { EventEnvelope } from '@elvorance/contracts';
 import { verifySprint04 } from './sprint04-scenarios.ts';
 import { verifyRepPostgres } from './rep-postgres-scenarios.ts';
 import { dropFixtureDatabases } from './postgres-cleanup.ts';
+import { verifyDeliveryPostgres } from './delivery-postgres-scenarios.ts';
 
 const adminUrl = process.env.ELVORANCE_TEST_POSTGRES_URL;
 const configs: { name: string; tables: readonly string[]; migrations: Migration[] }[] = [
@@ -562,6 +563,7 @@ test(
       communications: byName('communications').repository,
       identity: byName('identity').repository,
     });
+    await verifyDeliveryPostgres(t, byName('delivery').repository);
     t.diagnostic(
       'Verified: tenant RLS, transaction rollback, concurrent accept/payment guards, atomic approval/outbox, inbox rollback/retry, unique project, balanced invoices, and lease ownership.',
     );

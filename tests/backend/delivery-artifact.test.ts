@@ -1,100 +1,15 @@
 import assert from 'node:assert/strict';
 import { createHash, randomUUID } from 'node:crypto';
 import { test } from 'node:test';
-import { MemoryRepository } from '@elvorance/service-kit';
 import { createApp } from '../../services/delivery/src/app.ts';
-import { tables } from '../../services/delivery/src/infrastructure/migrations/001_initial.ts';
 import {
   artifactKey,
   parsePdfAttachment,
-  type ArtifactStore,
 } from '../../services/delivery/src/application/artifact-files.ts';
 import { storeFromEnv } from '../../services/delivery/src/infrastructure/s3-artifact-store.ts';
 import type { Project } from '../../services/delivery/src/domain/model.ts';
 import { auth, call } from './helpers.ts';
-
-const pdf = Buffer.from('%PDF-1.4\n1 0 obj\n<< /Type /Catalog >>\nendobj\n%%EOF\n');
-const filename = 'Customer-product.pdf';
-const fileBody = (expectedVersion: number, revision = 1) => ({
-  filename,
-  contentType: 'application/pdf',
-  base64: pdf.toString('base64'),
-  expectedVersion,
-  revision,
-});
-class PrivateObjectStore implements ArtifactStore {
-  readonly files = new Map<string, Uint8Array>();
-  puts = 0;
-  async put(key: string, bytes: Uint8Array) {
-    this.puts++;
-    this.files.set(key, new Uint8Array(bytes));
-  }
-  async read(key: string, _signal?: AbortSignal) {
-    const found = this.files.get(key);
-    if (!found) throw new Error('Missing fixture object');
-    return found;
-  }
-  async delete(key: string) {
-    this.files.delete(key);
-  }
-}
-async function fixture(t: { after: (fn: () => Promise<void>) => void }) {
-  const repository = new MemoryRepository('delivery', tables);
-  const store = new PrivateObjectStore();
-  const app = createApp({ repository, auth, artifactStore: store });
-  t.after(() => app.close());
-  const project = await repository.transaction('tenant-a', (tx) =>
-    tx.insert<Project>('projects', {
-      contractId: randomUUID(),
-      clientId: 'client-a',
-      repId: 'rep-a',
-      title: 'Real protected file acceptance',
-      status: 'active',
-      progress: 95,
-      contractSnapshot: {
-        contractId: 'c',
-        quoteId: 'q',
-        visitId: 'v',
-        clientId: 'client-a',
-        repId: 'rep-a',
-        customerName: 'Test customer',
-        currency: 'SAR',
-        totalMinor: 10000,
-        terms: 'Synthetic agreement',
-        items: [],
-        paymentPlan: [],
-        approvedAt: new Date().toISOString(),
-      },
-      milestones: [
-        {
-          id: 'm1',
-          title: 'Delivery',
-          status: 'done',
-          dueOn: null,
-          completedAt: new Date().toISOString(),
-        },
-      ],
-      deliverables: [
-        {
-          id: 'd1',
-          milestoneId: 'm1',
-          title: 'Completed document',
-          content: 'A real PDF is attached for review',
-          url: null,
-          status: 'pending',
-          revision: 1,
-          submittedAt: new Date().toISOString(),
-          reviewedAt: null,
-          feedback: '',
-          history: [],
-        },
-      ],
-      startedAt: new Date().toISOString(),
-      completedAt: null,
-    }),
-  );
-  return { app, repository, store, project };
-}
+import { fixture, fileBody, pdf, filename } from './delivery-fixture.ts';
 
 test('authorized real PDF upload, authenticated download, checksum, revision history and idempotent retry', async (t) => {
   const { app, store, project, repository } = await fixture(t);

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "29631bea2c94a0d8512bad906887f210ec9b2caba83f29cfeafb10037bb4900e",
+  "sourceDigest": "cb25c005a4f7cb1776fba0f7230687ecbd42e287d02aecc268b1f154a9990ad6",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -1040,12 +1040,15 @@
     { "source": "packages/api-client/src/live-commercial.ts", "specifier": "./index.ts" },
     { "source": "packages/api-client/src/live-data.ts", "specifier": "@elvorance/contracts" },
     { "source": "packages/api-client/src/live-data.ts", "specifier": "./index.ts" },
+    { "source": "packages/api-client/src/live-delivery.ts", "specifier": "@elvorance/contracts" },
+    { "source": "packages/api-client/src/live-delivery.ts", "specifier": "./live-format.ts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "@elvorance/contracts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./index.ts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./live-data.ts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./live-format.ts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./live-commercial.ts" },
     { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./live-actions.ts" },
+    { "source": "packages/api-client/src/live-workspace.ts", "specifier": "./live-delivery.ts" },
     { "source": "packages/api-client/test/client.test.ts", "specifier": "node:test" },
     { "source": "packages/api-client/test/client.test.ts", "specifier": "node:assert/strict" },
     { "source": "packages/api-client/test/client.test.ts", "specifier": "../src/index.ts" },
@@ -1609,6 +1612,18 @@
       "specifier": "./projects.ts"
     },
     {
+      "source": "services/delivery/src/application/artifact-files.ts",
+      "specifier": "./deliverable-revision.ts"
+    },
+    {
+      "source": "services/delivery/src/application/deliverable-revision.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/delivery/src/application/deliverable-revision.ts",
+      "specifier": "../domain/model.ts"
+    },
+    {
       "source": "services/delivery/src/application/events.ts",
       "specifier": "@elvorance/contracts"
     },
@@ -1644,6 +1659,10 @@
     {
       "source": "services/delivery/src/application/projects.ts",
       "specifier": "../domain/model.ts"
+    },
+    {
+      "source": "services/delivery/src/application/projects.ts",
+      "specifier": "./deliverable-revision.ts"
     },
     { "source": "services/delivery/src/domain/model.ts", "specifier": "@elvorance/contracts" },
     {
@@ -2734,14 +2753,9 @@
     { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:crypto" },
     { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "node:test" },
-    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "@elvorance/service-kit" },
     {
       "source": "tests/backend/delivery-artifact.test.ts",
       "specifier": "../../services/delivery/src/app.ts"
-    },
-    {
-      "source": "tests/backend/delivery-artifact.test.ts",
-      "specifier": "../../services/delivery/src/infrastructure/migrations/001_initial.ts"
     },
     {
       "source": "tests/backend/delivery-artifact.test.ts",
@@ -2756,6 +2770,60 @@
       "specifier": "../../services/delivery/src/domain/model.ts"
     },
     { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/delivery-artifact.test.ts", "specifier": "./delivery-fixture.ts" },
+    { "source": "tests/backend/delivery-fixture.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/delivery-fixture.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/backend/delivery-fixture.ts",
+      "specifier": "../../services/delivery/src/app.ts"
+    },
+    {
+      "source": "tests/backend/delivery-fixture.ts",
+      "specifier": "../../services/delivery/src/infrastructure/migrations/001_initial.ts"
+    },
+    {
+      "source": "tests/backend/delivery-fixture.ts",
+      "specifier": "../../services/delivery/src/application/artifact-files.ts"
+    },
+    {
+      "source": "tests/backend/delivery-fixture.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    { "source": "tests/backend/delivery-fixture.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/delivery-postgres-scenarios.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/delivery-postgres-scenarios.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/delivery-postgres-scenarios.ts", "specifier": "node:test" },
+    {
+      "source": "tests/backend/delivery-postgres-scenarios.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "tests/backend/delivery-postgres-scenarios.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    { "source": "tests/backend/delivery-postgres-scenarios.ts", "specifier": "./helpers.ts" },
+    {
+      "source": "tests/backend/delivery-postgres-scenarios.ts",
+      "specifier": "./delivery-fixture.ts"
+    },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/backend/delivery-revision.test.ts",
+      "specifier": "../../services/delivery/src/app.ts"
+    },
+    {
+      "source": "tests/backend/delivery-revision.test.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    {
+      "source": "tests/backend/delivery-revision.test.ts",
+      "specifier": "../../services/delivery/src/application/artifact-files.ts"
+    },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/delivery-revision.test.ts", "specifier": "./delivery-fixture.ts" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/discount-fulfillment.test.ts", "specifier": "node:crypto" },
@@ -3242,6 +3310,7 @@
     { "source": "tests/backend/postgres.test.ts", "specifier": "./sprint04-scenarios.ts" },
     { "source": "tests/backend/postgres.test.ts", "specifier": "./rep-postgres-scenarios.ts" },
     { "source": "tests/backend/postgres.test.ts", "specifier": "./postgres-cleanup.ts" },
+    { "source": "tests/backend/postgres.test.ts", "specifier": "./delivery-postgres-scenarios.ts" },
     { "source": "tests/backend/pr-repair-security.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/pr-repair-security.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/pr-repair-security.test.ts", "specifier": "node:fs/promises" },
@@ -3796,6 +3865,32 @@
     {
       "source": "tests/integration/delivery-live-ui.test.ts",
       "specifier": "../../packages/api-client/src/index.ts"
+    },
+    { "source": "tests/integration/delivery-text-review.test.ts", "specifier": "node:test" },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "node:assert/strict"
+    },
+    { "source": "tests/integration/delivery-text-review.test.ts", "specifier": "node:module" },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "../../packages/api-client/src/live-workspace.ts"
+    },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "../../packages/api-client/src/live-delivery.ts"
+    },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "../backend/delivery-fixture.ts"
+    },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "../backend/helpers.ts"
+    },
+    {
+      "source": "tests/integration/delivery-text-review.test.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
     },
     { "source": "tests/integration/live-commercial.test.ts", "specifier": "node:test" },
     { "source": "tests/integration/live-commercial.test.ts", "specifier": "node:assert/strict" },
