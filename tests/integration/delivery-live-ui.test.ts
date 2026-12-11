@@ -26,6 +26,7 @@ const project = () => ({
     {
       id: deliverableId,
       title: 'Protected PDF',
+      content: 'The completed product and its attached PDF are ready for customer review.',
       revision: 1,
       status,
       file: {

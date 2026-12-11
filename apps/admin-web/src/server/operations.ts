@@ -453,16 +453,20 @@ export function nestedProjectOperations(row: Row): Operation[] {
   for (const item of Array.isArray(row.deliverables) ? row.deliverables : []) {
     if (!item || typeof item !== 'object') continue;
     const value = item as Record<string, unknown>;
-    if (value.status === 'pending' && !value.file) {
+    if ((value.status === 'pending' && !value.file) || value.status === 'changes_requested') {
       result.push({
         id: 'deliverable-file-' + String(value.id),
-        label: 'إرفاق PDF خاص بالمخرج: ' + String(value.title),
+        label:
+          (value.status === 'changes_requested'
+            ? 'رفع PDF معدّل وإعادة تقديم المخرج: '
+            : 'إرفاق PDF خاص بالمخرج: ') + String(value.title),
         method: 'POST',
         path: base + '/deliverables/' + segment(String(value.id)) + '/file',
         versioned: true,
         fields: [],
         prepare: () => ({ revision: value.revision }),
-        notice: 'يرفع PDF إلى تخزين خاص؛ لا يُنشر رابط مباشر إلى المخزن. الحد 512 KiB.',
+        notice:
+          'يرفع PDF إلى تخزين خاص؛ لا يُنشر رابط مباشر إلى المخزن. الحد 512 KiB. عند طلب التعديل، يجب تغيير محتوى الملف؛ تنشأ مراجعة جديدة مع حفظ السابقة دون اشتراط تغيير النص.',
       });
     }
     if (value.status !== 'changes_requested') continue;

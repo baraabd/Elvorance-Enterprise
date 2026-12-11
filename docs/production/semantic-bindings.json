@@ -5,7 +5,7 @@
     "apps/admin-web/src/server/api.ts": "c57f4665c3ff445a4114cc89be0215cef25f3b1371a1d9380a6ea6d905bfe37e",
     "apps/admin-web/src/server/export.ts": "c8b962d8912c6b1aff95fef86040ecb8751b36298781856f425a68fa8d2d5eb5",
     "apps/admin-web/src/server/forms.ts": "c7e112f0102ab467707bea1750fbe92aeffc9de90b918eaf35468097e26cc598",
-    "apps/admin-web/src/server/operations.ts": "91c10fbb7a67f6a8d86f0cc5503046f17dc9e6cfaafeefecbb1baa077e4bfe7f",
+    "apps/admin-web/src/server/operations.ts": "947be7289eaf046f0e711b310fcf22f2b3b179ce19ba5eced7258f2a8230503e",
     "apps/admin-web/src/server/quote-editor.ts": "f5049a25f2ff33900a73199bbd579cf8decd4cea2785ef5ba6d2332b1a8d4617",
     "apps/admin-web/src/server/reports.ts": "95d8fb07187da5b70b89cb91460a9019cfe26c9e5b7b1d195c1efc952d8fadf3",
     "apps/admin-web/src/server/workspace.ts": "0702deeff1c0bf9e291b6998f6ba02874f2cc8ab53edb8d2a872babc3b8b24af",
@@ -68,7 +68,8 @@
     "packages/api-client/src/live-actions.ts": "6bc9bb46609ce9361c0fce2f2e677f07eebd277542f135c90644a3d7334dca95",
     "packages/api-client/src/live-commercial.ts": "5521e7b6caa5755255b8f3f0ace661f95faa4f3884f13e623fccdabd77fa606b",
     "packages/api-client/src/live-data.ts": "181c31d853a0903c4f1b10da77f57bdc09797f9695745b4f6977261c30c12d90",
-    "packages/api-client/src/live-workspace.ts": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+    "packages/api-client/src/live-delivery.ts": "9ca21829e5ce11d30d922f8686225ae47a25fad08a0e6622616f5a7338ca586f",
+    "packages/api-client/src/live-workspace.ts": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
     "packages/app-runtime/src/index.ts": "bc42607cf9faf3e0482320342c843e444e9f319ac8b25fae5b413b9b406298dc",
     "packages/contracts/src/authentication.ts": "8acf26c89871008c2feab9a20fa9c9d3db2c9257859d41cfc67e18479a1c5fa6",
     "packages/demo-data/src/repository.ts": "d80d4eae529d0b6e01a9f0d23e2eafe01f601d37da94b91d2716e8c01d05b02d",
@@ -106,7 +107,9 @@
     "services/crm/src/application/discovery.ts": "80cf6c166b001422ec082c1b44962bed0067920bd60d6d67fee73b2f3e90fd41",
     "services/crm/src/transport/discovery-routes.ts": "54d17341ed376104ce7dcb34715a89fbac4b44601c45faea8cc405fda9423bb1",
     "services/crm/src/transport/routes.ts": "1a9717a24eb66dbb1d8be21012f0d1ed77902a945457a798a956b59f3567d95d",
-    "services/delivery/src/application/projects.ts": "ca71422cbf6f884620136e7868a2504bdfe90f01afb779b31b7256a53c5a14f9",
+    "services/delivery/src/application/artifact-files.ts": "f94f048a448aac89489007852ac9507b87a25108d65c7738cfdec276e4a25e2c",
+    "services/delivery/src/application/deliverable-revision.ts": "9c07506e5eeb83498f624f836cea23f50ba5680f5c1ceb4e559a70b7eb5a9093",
+    "services/delivery/src/application/projects.ts": "a2e189917fcefe225242919e20b21128930c3651bda20cec359c28d856ebacfd",
     "services/delivery/src/transport/routes.ts": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2",
     "services/identity/src/modules/iam/authentication/services/authentication.service.ts": "be14d9cae3b948f82b4aecdd34a6f3565978ddabf0adc33aa2e7cb9ad5261efb",
     "services/identity/src/transport/routes.ts": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9",
@@ -3019,11 +3022,11 @@
       "nativeMembers": []
     },
     {
-      "featureId": "form:packages/api-client/src/live-workspace.ts:389ff82ae408:1",
+      "featureId": "form:packages/api-client/src/live-delivery.ts:389ff82ae408:1",
       "sourceFingerprint": "34c7d89a791fbe78880c8314e1adbc6873c45807b7c0a1e56c48292373c1409d",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "9ca21829e5ce11d30d922f8686225ae47a25fad08a0e6622616f5a7338ca586f",
       "category": "form-submit",
-      "rationale": "The generated client deliverable-review form is rendered only for pending project records with a file and is submitted through onSubmit. The explicit consent checkbox, owning-client API, current revision and optimistic expectedVersion map to the registered delivery POST review route; live hosted acceptance remains separate.",
+      "rationale": "The extracted client deliverable-review form displays actual content and current revision for a pending deliverable on an active/planning project. Text-only delivery is reviewable; a present file must have valid current-revision PDF metadata. Explicit consent is dispatched by live-workspace onSubmit to the owning-client delivery review API with revision and expectedVersion. Local regression tests exercise text-only and PDF paths; hosted and real-identity acceptance remain separate.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
@@ -3033,17 +3036,18 @@
       "delegateFeatureIds": [],
       "evidencePaths": [
         "packages/api-client/src/live-data.ts",
+        "packages/api-client/src/live-delivery.ts",
         "packages/api-client/src/live-workspace.ts",
         "packages/service-kit/src/http.ts",
-        "services/delivery/src/transport/routes.ts",
-        "services/delivery/src/application/projects.ts"
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
       ],
       "nativeMembers": []
     },
     {
       "featureId": "form:packages/api-client/src/live-workspace.ts:54e9e9db402e:1",
       "sourceFingerprint": "ffb7b06b5dca483cc60de2808082af84e9c14dec772e0dcb0e4eb9c9ac70755b",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "form-submit",
       "rationale": "The markup data-live-form marker is dispatched by this same file onSubmit to the role-checked customer creation or support-ticket creation method in LiveDataApi, with the persisted request intent key. Server policy remains attached to the registered operation.",
       "resolves": [
@@ -3066,7 +3070,7 @@
     {
       "featureId": "form:packages/api-client/src/live-workspace.ts:601d4c0304e8:1",
       "sourceFingerprint": "a36218a78504cdffd743d989554200e917e7d28cfc32c78b07714f41e0752ba4",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "form-submit",
       "rationale": "The markup data-live-form marker is dispatched by this same file onSubmit to the role-checked customer creation or support-ticket creation method in LiveDataApi, with the persisted request intent key. Server policy remains attached to the registered operation.",
       "resolves": [
@@ -3089,7 +3093,7 @@
     {
       "featureId": "form:packages/api-client/src/live-workspace.ts:78a38f08242a:1",
       "sourceFingerprint": "ffb7b06b5dca483cc60de2808082af84e9c14dec772e0dcb0e4eb9c9ac70755b",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "form-submit",
       "rationale": "The markup data-live-form marker is dispatched by this same file onSubmit to the role-checked customer creation or support-ticket creation method in LiveDataApi, with the persisted request intent key. Server policy remains attached to the registered operation.",
       "resolves": [
@@ -3110,11 +3114,11 @@
       "nativeMembers": []
     },
     {
-      "featureId": "form:packages/api-client/src/live-workspace.ts:9c9d8a069a77:1",
+      "featureId": "form:packages/api-client/src/live-delivery.ts:9c9d8a069a77:1",
       "sourceFingerprint": "34c7d89a791fbe78880c8314e1adbc6873c45807b7c0a1e56c48292373c1409d",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "9ca21829e5ce11d30d922f8686225ae47a25fad08a0e6622616f5a7338ca586f",
       "category": "form-submit",
-      "rationale": "The generated client deliverable-review form is rendered only for pending project records with a file and is submitted through onSubmit. The explicit consent checkbox, owning-client API, current revision and optimistic expectedVersion map to the registered delivery POST review route; live hosted acceptance remains separate.",
+      "rationale": "The extracted client deliverable-review form displays actual content and current revision for a pending deliverable on an active/planning project. Text-only delivery is reviewable; a present file must have valid current-revision PDF metadata. Explicit consent is dispatched by live-workspace onSubmit to the owning-client delivery review API with revision and expectedVersion. Local regression tests exercise text-only and PDF paths; hosted and real-identity acceptance remain separate.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
@@ -3124,17 +3128,18 @@
       "delegateFeatureIds": [],
       "evidencePaths": [
         "packages/api-client/src/live-data.ts",
+        "packages/api-client/src/live-delivery.ts",
         "packages/api-client/src/live-workspace.ts",
         "packages/service-kit/src/http.ts",
-        "services/delivery/src/transport/routes.ts",
-        "services/delivery/src/application/projects.ts"
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts"
       ],
       "nativeMembers": []
     },
     {
       "featureId": "form:packages/api-client/src/live-workspace.ts:ce288e0869c9:1",
       "sourceFingerprint": "a36218a78504cdffd743d989554200e917e7d28cfc32c78b07714f41e0752ba4",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "form-submit",
       "rationale": "The markup data-live-form marker is dispatched by this same file onSubmit to the role-checked customer creation or support-ticket creation method in LiveDataApi, with the persisted request intent key. Server policy remains attached to the registered operation.",
       "resolves": [
@@ -4577,15 +4582,16 @@
     {
       "featureId": "handler:packages/api-client/src/live-workspace.ts:629463c34de3:1",
       "sourceFingerprint": "bdbcdeee509fc528067aa3fff3111b8b5ad90fa02b0b192b679ea41b6645bb2c",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "finite-dispatch",
-      "rationale": "addEventListener receives the local onSubmit function by identifier. It dispatches the seven supported form kinds, validates roles and form state, keeps the idempotency key on ambiguous failure, and reloads after a successful command. The event-registration syntax alone is not a missing API.",
+      "rationale": "addEventListener delegates to the local onSubmit callback. It dispatches the supported customer, ticket, commercial and deliverable-review forms, validates role and form state, preserves an idempotency key on ambiguous failure, and reloads after success. Delivery review shares the rendered content/current-file guard and requires explicit consent, expectedVersion and the current revision; API ownership and state checks remain authoritative.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
       "backendRouteIds": [
         "api-route:communications:backend:POST /v1/tickets",
         "api-route:crm:backend:POST /v1/customers",
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/review",
         "api-route:sales:backend:POST /v1/contracts/:id/approve",
         "api-route:sales:backend:POST /v1/quote-discount-approvals/:id/decision",
         "api-route:sales:backend:POST /v1/quotes/:id/accept",
@@ -4597,6 +4603,7 @@
         "packages/api-client/src/live-actions.ts",
         "packages/api-client/src/live-commercial.ts",
         "packages/api-client/src/live-data.ts",
+        "packages/api-client/src/live-delivery.ts",
         "packages/api-client/src/live-workspace.ts",
         "packages/service-kit/src/auth.ts",
         "packages/service-kit/src/http.ts",
@@ -4604,6 +4611,8 @@
         "services/communications/src/transport/routes.ts",
         "services/crm/src/application/customers.ts",
         "services/crm/src/transport/routes.ts",
+        "services/delivery/src/application/projects.ts",
+        "services/delivery/src/transport/routes.ts",
         "services/sales/src/application/discounts.ts",
         "services/sales/src/application/quotes.ts",
         "services/sales/src/transport/discount-routes.ts",
@@ -4614,13 +4623,15 @@
     {
       "featureId": "handler:packages/api-client/src/live-workspace.ts:6e5e16f295c9:1",
       "sourceFingerprint": "cb538803856bc39eaa9082201a2d49d24996b724b5884bcb042763b6455f4a18",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "navigation-delegate",
-      "rationale": "The local onClick callback selects a known section or an existing quote/contract/approval review record and invokes render. This is a view dispatch point; concrete loaders and commercial decisions remain separately inventoried. It is not a generic authorization bypass or a missing mutation endpoint.",
+      "rationale": "The local onClick callback dispatches known navigation/review records and authorized private-file downloads. The download branch resolves the current project and deliverable, calls the registered delivery file endpoint through LiveDataApi and verifies returned bytes against displayed metadata before creating a local object URL. Server ownership remains authoritative; this view dispatcher is not a permission boundary.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
-      "backendRouteIds": [],
+      "backendRouteIds": [
+        "api-route:delivery:backend:GET /v1/projects/:id/deliverables/:deliverableId/file"
+      ],
       "delegateFeatureIds": [
         "route:admin:server:approvals",
         "route:admin:server:contracts",
@@ -4644,14 +4655,17 @@
         "packages/api-client/src/live-actions.ts",
         "packages/api-client/src/live-commercial.ts",
         "packages/api-client/src/live-data.ts",
-        "packages/api-client/src/live-workspace.ts"
+        "packages/api-client/src/live-delivery.ts",
+        "packages/api-client/src/live-workspace.ts",
+        "services/delivery/src/application/artifact-files.ts",
+        "services/delivery/src/transport/routes.ts"
       ],
       "nativeMembers": []
     },
     {
       "featureId": "handler:packages/api-client/src/live-workspace.ts:892d05803b53:1",
       "sourceFingerprint": "ddd0ea04f82bc2532d87429647299376fe4777aee154457f1ecaa0b5d3c2be90",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "local-form-state",
       "rationale": "onInput clears the form intentKey only while the form is not pending. It performs no network request or persistence write; the next submission creates or retains its own idempotency intent. This state-management behavior is not exempted from future workflow tests.",
       "resolves": [
@@ -4670,7 +4684,7 @@
     {
       "featureId": "handler:packages/api-client/src/live-workspace.ts:e38512d7350e:1",
       "sourceFingerprint": "282a06751971b87d1f2c7285910ec577b16eebe5f83e8e64691faaf972d3d091",
-      "sourceFileSha256": "991787266f672d4e5c48444681b6c35cfb06515018093d558d979b4981a55e80",
+      "sourceFileSha256": "2fa57527def362890f4c0f7f48c4d0d7f4a139a5a7ac840807878e4e53c48407",
       "category": "resource-lifecycle",
       "rationale": "The abort listener invokes cleanup: mark disposed, advance generation, abort requests, detach listeners, clear in-memory records and remove the mounted DOM. There is no independent backend endpoint or persistent business write in this cleanup.",
       "resolves": [
@@ -6595,7 +6609,7 @@
       "sourceFingerprint": "968df2b33a46affab02910d258c22bfdab88f2798386599e7e8988722f38b031",
       "sourceFileSha256": "0702deeff1c0bf9e291b6998f6ba02874f2cc8ab53edb8d2a872babc3b8b24af",
       "category": "view-read",
-      "rationale": "The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reconciled main evidence: The explicit adminRouteTargets entry projects resolves to the typed server workspace dispatcher, bounded API collection/detail reads and the listed operation forms. The bound operations below are those actually reachable in this screen, not every API owned by the service. UI mutation visibility is not an authorization boundary. API persistence, business completeness and browser evidence remain separate acceptance requirements. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned. Reviewed additive metadata editing uses this registered PATCH contract with expectedVersion; commercial snapshots, assignments and lifecycle invariants remain server-owned.",
+      "rationale": "The projects route resolves to the typed admin server workspace, bounded collection/detail reads and the listed reachable operation forms. Metadata editing passes expectedVersion and preserves server-owned lifecycle data. The file operation accepts an initial pending attachment or a PDF-only resubmission after requested changes; the latter passes the current revision/version without fabricated text edits. The backend validates ownership, state, PDF bytes and concurrency and preserves revision history. UI visibility is not authorization, and source tracing is not hosted acceptance.",
       "resolves": [
         "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
       ],
@@ -6606,6 +6620,7 @@
         "api-route:delivery:backend:PATCH /v1/projects/:id/milestones/:milestoneId",
         "api-route:delivery:backend:POST /v1/projects/:id/complete",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables",
+        "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/file",
         "api-route:delivery:backend:POST /v1/projects/:id/deliverables/:deliverableId/revise",
         "api-route:delivery:backend:POST /v1/projects/:id/milestones",
         "api-route:delivery:backend:POST /v1/projects/:id/milestones/:milestoneId"
@@ -6616,6 +6631,9 @@
         "apps/admin-web/src/server/forms.ts",
         "apps/admin-web/src/server/operations.ts",
         "apps/admin-web/src/server/workspace.ts",
+        "services/delivery/src/application/artifact-files.ts",
+        "services/delivery/src/application/deliverable-revision.ts",
+        "services/delivery/src/application/projects.ts",
         "services/delivery/src/transport/routes.ts"
       ],
       "nativeMembers": []

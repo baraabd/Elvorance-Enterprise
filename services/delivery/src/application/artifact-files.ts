@@ -13,6 +13,7 @@ import {
 } from '@elvorance/service-kit';
 import type { ArtifactFile, Project } from '../domain/model.ts';
 import { project } from './projects.ts';
+import { nextDeliverableRevision } from './deliverable-revision.ts';
 
 export const MAX_DELIVERY_FILE_BYTES = 512 * 1024;
 export interface ArtifactStore {
@@ -88,10 +89,11 @@ export async function uploadArtifact(
   );
   const deliverable = value.deliverables.find((item) => item.id === deliverableId);
   assert(deliverable, 'NOT_FOUND', 'Deliverable was not found', 404);
+  const isRevision = deliverable.status === 'changes_requested';
   assert(
-    deliverable.status === 'pending' && !deliverable.file,
+    (deliverable.status === 'pending' && !deliverable.file) || isRevision,
     'DELIVERABLE_STATE',
-    'Upload is only allowed once to the pending revision',
+    'Attach once to a pending revision or replace a file after requested changes',
     409,
   );
   assert(
@@ -102,13 +104,18 @@ export async function uploadArtifact(
   );
   assert(version(body) === value.version, 'VERSION_CONFLICT', 'Project version changed', 409);
   const data = parsePdfAttachment(body);
+  assert(
+    !isRevision || !deliverable.file || data.sha256 !== deliverable.file.sha256,
+    'UNCHANGED_REVISION',
+    'A file-only revision must contain different PDF bytes',
+  );
   const file: ArtifactFile = {
     id: newId(),
     filename: data.filename,
     contentType: 'application/pdf',
     byteLength: data.bytes.length,
     sha256: data.sha256,
-    revision: deliverable.revision,
+    revision: deliverable.revision + (isRevision ? 1 : 0),
     uploadedAt: now(),
   };
   if (!store)
@@ -125,7 +132,16 @@ export async function uploadArtifact(
       {
         ...value,
         deliverables: value.deliverables.map((item) =>
-          item.id === deliverableId ? { ...item, file } : item,
+          item.id !== deliverableId
+            ? item
+            : isRevision
+              ? nextDeliverableRevision(item, {
+                  title: item.title,
+                  content: item.content,
+                  url: item.url,
+                  file,
+                })
+              : { ...item, file },
         ),
       },
       value.version,

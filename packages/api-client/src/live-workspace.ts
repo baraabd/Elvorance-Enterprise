@@ -10,6 +10,7 @@ import {
   type CommercialKind,
 } from './live-commercial.ts';
 import { submitCommercialAction, WorkspaceInputError } from './live-actions.ts';
+import { canReviewDeliverable, deliveryControls, readDeliverable } from './live-delivery.ts';
 
 export interface LiveWorkspaceOptions {
   root: HTMLElement;
@@ -51,51 +52,6 @@ export function sectionsForRole(
     { id: 'invoices', label: 'الفواتير', load: api.billing.invoices },
   ];
 }
-function deliveryControls(row: Entity, section: string, role: 'rep' | 'client' | 'admin'): string {
-  if (section !== 'projects') return '';
-  const items = Reflect.get(row, 'deliverables');
-  if (!Array.isArray(items)) return '';
-  return items
-    .filter((item) => item && typeof item === 'object' && typeof item.id === 'string')
-    .map((item) => {
-      const file: unknown = item.file;
-      if (!file || typeof file !== 'object') return '';
-      const metadata = file as Record<string, unknown>;
-      if (
-        typeof metadata.filename !== 'string' ||
-        typeof metadata.sha256 !== 'string' ||
-        !/^[a-f0-9]{64}$/.test(metadata.sha256)
-      )
-        return '';
-      const download =
-        '<button type="button" class="btn btn-secondary" data-live-file-project="' +
-        escapeHtml(row.id) +
-        '" data-live-file-deliverable="' +
-        escapeHtml(item.id) +
-        '">تنزيل PDF: ' +
-        escapeHtml(metadata.filename) +
-        '</button>';
-      if (role !== 'client' || item.status !== 'pending') return download;
-      return (
-        download +
-        '<form class="stack" data-live-form="deliverable-review" data-project-id="' +
-        escapeHtml(row.id) +
-        '" data-deliverable-id="' +
-        escapeHtml(item.id) +
-        '">' +
-        '<p>اعتماد ملف التسليم — المراجعة ' +
-        escapeHtml(item.revision) +
-        '</p>' +
-        '<label>قرار المراجعة <select class="select" name="decision" required>' +
-        '<option value="approved">الموافقة على هذا الملف</option>' +
-        '<option value="changes_requested">طلب تعديل الملف</option></select></label>' +
-        '<label>الملاحظات <textarea name="feedback" rows="2" maxlength="3000"></textarea></label>' +
-        '<label><input type="checkbox" name="consent" required> راجعت ملف التسليم وأؤكد قراري</label>' +
-        '<button class="btn btn-primary" type="submit">حفظ قرار التسليم</button></form>'
-      );
-    })
-    .join('');
-}
 function summaryRow(row: Entity, section: string, role: 'rep' | 'client' | 'admin'): string {
   const title = ['name', 'displayName', 'customerName', 'title', 'subject', 'label']
     .map((field) => Reflect.get(row, field) as unknown)
@@ -112,7 +68,7 @@ function summaryRow(row: Entity, section: string, role: 'rep' | 'client' | 'admi
       ? '<span class="badge">' + escapeHtml(statusLabel(status)) + '</span>'
       : '') +
     commercialReviewButton(section, row) +
-    deliveryControls(row, section, role) +
+    (section === 'projects' ? deliveryControls(row, role) : '') +
     '</article>'
   );
 }
@@ -403,23 +359,17 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
       if (message === null && kind === 'deliverable-review' && role === 'client') {
         const projectId = form.dataset.projectId ?? '';
         const deliverableId = form.dataset.deliverableId ?? '';
-        const value = rows.get(projectId) as Record<string, unknown> | undefined;
-        const item = Array.isArray(value?.deliverables)
-          ? value.deliverables.find(
-              (candidate: Record<string, unknown>) => candidate.id === deliverableId,
-            )
+        const value = rows.get(projectId);
+        const deliverables: unknown = value && Reflect.get(value, 'deliverables');
+        const item = Array.isArray(deliverables)
+          ? deliverables.map(readDeliverable).find((candidate) => candidate?.id === deliverableId)
           : undefined;
-        if (
-          !value ||
-          !Number.isSafeInteger(value.version) ||
-          !item ||
-          item.status !== 'pending' ||
-          !Number.isSafeInteger(item.revision) ||
-          !item.file
-        )
-          throw new WorkspaceInputError('حدّث المشروع وتحقق من وصول ملف التسليم قبل اتخاذ القرار.');
+        if (!value || !item || !canReviewDeliverable(value, item))
+          throw new WorkspaceInputError(
+            'حدّث المشروع وتحقق من اكتمال تفاصيل التسليم قبل اتخاذ القرار.',
+          );
         if (values.get('consent') !== 'on')
-          throw new WorkspaceInputError('راجع ملف التسليم وأكد قرارك صراحة.');
+          throw new WorkspaceInputError('راجع محتوى التسليم ومرفقاته إن وجدت وأكد قرارك صراحة.');
         const decision = get('decision');
         if (decision !== 'approved' && decision !== 'changes_requested')
           throw new WorkspaceInputError('اختر قرارًا صالحًا.');
@@ -437,7 +387,7 @@ export async function mountLiveWorkspace(options: LiveWorkspaceOptions): Promise
           },
           { idempotencyKey: intentKey },
         );
-        message = decision === 'approved' ? 'تم اعتماد ملف التسليم.' : 'تم طلب تعديل التسليم.';
+        message = decision === 'approved' ? 'تم اعتماد التسليم.' : 'تم طلب تعديل التسليم.';
       }
       if (message === null && kind === 'customer' && role !== 'client') {
         await api.crm.createCustomer(

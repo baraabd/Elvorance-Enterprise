@@ -2448,7 +2448,8 @@
       "post": {
         "operationId": "delivery_post_deliverable_file",
         "tags": ["delivery"],
-        "summary": "Persist a private bounded PDF with optimistic concurrency and idempotency",
+        "summary": "Attach a private PDF or resubmit a requested file-only revision",
+        "description": "An initial attachment is accepted only for a pending deliverable without a file. After changes_requested, a different PDF atomically creates the next pending revision, preserving the existing title, text, URL and revision history. The caller supplies the current project version and current deliverable revision; unchanged PDF bytes are rejected even when renamed. Upload or persistence failure does not accept a new revision. Idempotent retries preserve one logical result. Only admin and delivery roles may upload; client review remains a separate explicit decision.",
         "x-roles": ["admin", "delivery"],
         "requestBody": {
           "required": true,
@@ -2460,7 +2461,11 @@
                 "required": ["expectedVersion", "revision", "filename", "contentType", "base64"],
                 "properties": {
                   "expectedVersion": { "type": "integer", "minimum": 1 },
-                  "revision": { "type": "integer", "minimum": 1 },
+                  "revision": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Current deliverable revision observed by the caller, not the replacement revision number."
+                  },
                   "filename": { "type": "string", "maxLength": 120 },
                   "contentType": { "const": "application/pdf" },
                   "base64": {
@@ -2485,11 +2490,15 @@
             "description": "Updated project with file metadata and its current version",
             "content": { "application/json": { "schema": { "type": "object" } } }
           },
-          "400": { "description": "Invalid file or body" },
+          "400": {
+            "description": "Invalid file/body or UNCHANGED_REVISION when replacement PDF bytes match the existing file"
+          },
           "401": { "description": "Unauthenticated" },
           "403": { "description": "Role cannot upload" },
           "404": { "description": "No owned project or deliverable" },
-          "409": { "description": "Stale version or revision, already uploaded" },
+          "409": {
+            "description": "Stale version/revision, completed project, or state does not allow initial attachment or requested revision"
+          },
           "413": { "description": "Oversized body" },
           "503": { "description": "Private object storage is not configured" }
         }
