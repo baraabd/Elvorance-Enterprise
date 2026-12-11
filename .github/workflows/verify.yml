@@ -22,6 +22,7 @@ jobs:
           --health-timeout 5s
           --health-retries 10
     env:
+      ELVORANCE_DISPOSABLE_SCANNER: 'true'
       ELVORANCE_TEST_POSTGRES_URL: postgresql://postgres:elvorance-ci-only@localhost:5432/postgres
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -33,6 +34,10 @@ jobs:
           cache: npm
       - run: npm install --global npm@11.19.0
       - run: npm ci
+      - name: Install real ClamAV engine for isolated file-scanner acceptance
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends --yes clamav-daemon
       - name: Execute every required Linux project command
         run: node tooling/production/run-lane.mts project-linux
       - name: Upload immutable project-linux evidence

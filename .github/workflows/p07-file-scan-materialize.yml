@@ -1,0 +1,86 @@
+name: Verify reviewed private-file scanner on isolated work branch
+on:
+  push:
+    branches: [work/p07-private-file-scan-20261211]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.ref == 'refs/heads/work/p07-private-file-scan-20261211' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-bookworm
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: elvorance-ci-only
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      ELVORANCE_DISPOSABLE_SCANNER: 'true'
+      ELVORANCE_TEST_POSTGRES_URL: postgresql://postgres:elvorance-ci-only@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - name: Apply exact reviewed source and exclude temporary transport from verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 3de734cfb6aa73bb561620a41272dc2462a097a9
+          printf '%s  %s\n' 3c505ef2483a5f53064aad793663081af1a99fc782e3a9e4ac6ab5f586f8ab17 .p07-file-scan.patch.xz | sha256sum --check --strict
+          xz --decompress --stdout .p07-file-scan.patch.xz > "$RUNNER_TEMP/p07-file-scan.patch"
+          printf '%s  %s\n' a65751b38a4ec6694c3293ed4766d4897b80df90bc89cd7af9102e7d3fc9ef20 "$RUNNER_TEMP/p07-file-scan.patch" | sha256sum --check --strict
+          git apply --check --index "$RUNNER_TEMP/p07-file-scan.patch"
+          git apply --index "$RUNNER_TEMP/p07-file-scan.patch"
+          git rm .p07-file-scan.patch.xz .github/workflows/p07-file-scan-materialize.yml
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Install the real isolated scanner engine
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends --yes clamav-daemon
+      - name: Verify the actual engine and existing source gates with disposable PostgreSQL
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run inventory:write | tee "$RUNNER_TEMP/p07-scan-inventory.log"
+          npm run test:delivery:scanner | tee "$RUNNER_TEMP/p07-scan-real-clamd.log"
+          npm run verify | tee "$RUNNER_TEMP/p07-scan-verify.log"
+          npm run check:format | tee "$RUNNER_TEMP/p07-scan-format.log"
+          npm run inventory:check | tee "$RUNNER_TEMP/p07-scan-inventory-check.log"
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/feature-matrix.json docs/production/ownership-dependency-map.json docs/production/semantic-review.json docs/production/workflow-debt.json
+          git diff --cached --check
+          git diff --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json
+          git diff --cached --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json .github/workflows/verify.yml
+      - name: Save verified source on this work branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f .github/workflows/p07-file-scan-materialize.yml
+          workflow_blob="$(git rev-parse HEAD:.github/workflows/p07-file-scan-materialize.yml)"
+          git update-index --add --cacheinfo "100644,$workflow_blob,.github/workflows/p07-file-scan-materialize.yml"
+          git diff --cached --exit-code -- .github/workflows/p07-file-scan-materialize.yml .github/workflows/verify.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'feat(delivery): fail closed on private-file scanning with real ClamAV acceptance'
+          git push origin HEAD:refs/heads/work/p07-private-file-scan-20261211
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: p07-file-scan-verification
+          path: |
+            ${{ runner.temp }}/p07-scan-*.log
+            dist/delivery-scanner/acceptance.json
+          retention-days: 14
