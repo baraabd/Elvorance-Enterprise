@@ -1,0 +1,63 @@
+name: Materialize reviewed iOS cache repair on isolated work branch
+on:
+  push:
+    branches: [work/p07-ios-cache-verification-20261211]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.ref == 'refs/heads/work/p07-ios-cache-verification-20261211' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - name: Apply exact reviewed patch and remove transport before verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = bca1ccceb3d41ac99fe3feeb17cadb4db7b78dd3
+          # Normalize a transport-only separator indentation, then require the exact local patch digest.
+          sed -i 's/^ diff --git /diff --git /' .p07-ios-cache.patch
+          printf '%s  %s\n' 6b5fc54329217a8683d15d99f8c36460926025cb8152e89a3c22af89937607ff .p07-ios-cache.patch | sha256sum --check --strict
+          git apply --check --index .p07-ios-cache.patch
+          git apply --index .p07-ios-cache.patch
+          git rm -f .p07-ios-cache.patch
+          git rm .github/workflows/p07-ios-cache-materialize.yml
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Regenerate source inventories and verify the scoped repair
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run inventory:write | tee "$RUNNER_TEMP/p07-ios-inventory.log"
+          npm run check:types | tee "$RUNNER_TEMP/p07-ios-types.log"
+          node --test --test-reporter=tap tests/native/ios-package-cache.test.mts | tee "$RUNNER_TEMP/p07-ios-tests.log"
+          npm run check:format | tee "$RUNNER_TEMP/p07-ios-format.log"
+          npm run inventory:check | tee "$RUNNER_TEMP/p07-ios-inventory-check.log"
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/feature-matrix.json docs/production/ownership-dependency-map.json docs/production/semantic-review.json docs/production/workflow-debt.json
+          git diff --cached --check
+          git diff --cached --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json
+      - name: Save verified source only on this work branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f .github/workflows/p07-ios-cache-materialize.yml
+          workflow_blob="$(git rev-parse HEAD:.github/workflows/p07-ios-cache-materialize.yml)"
+          git update-index --add --cacheinfo "100644,$workflow_blob,.github/workflows/p07-ios-cache-materialize.yml"
+          git diff --cached --exit-code -- .github/workflows/p07-ios-cache-materialize.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(ci): avoid damaged shared Swift repository cache in both iOS verification runners'
+          git push origin HEAD:refs/heads/work/p07-ios-cache-verification-20261211
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: p07-ios-cache-materialization
+          path: ${{ runner.temp }}/p07-ios-*.log
+          retention-days: 14
