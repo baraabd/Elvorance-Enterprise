@@ -29,18 +29,22 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          fetch-depth: 2
+          fetch-depth: 3
       - name: Apply exact reviewed source and exclude temporary transport from verification
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = 3de734cfb6aa73bb561620a41272dc2462a097a9
+          test "$(git rev-parse HEAD^)" = de05dbabf857e74d7f3eac73f8e8a13ca7406030
+          test "$(git rev-parse HEAD~2)" = 3de734cfb6aa73bb561620a41272dc2462a097a9
           printf '%s  %s\n' 3c505ef2483a5f53064aad793663081af1a99fc782e3a9e4ac6ab5f586f8ab17 .p07-file-scan.patch.xz | sha256sum --check --strict
+          printf '%s  %s\n' 80386df26840c6bec58d136faecb553090c2b2e9e87768379f15009101f76ecf .p07-scan-binding.patch | sha256sum --check --strict
           xz --decompress --stdout .p07-file-scan.patch.xz > "$RUNNER_TEMP/p07-file-scan.patch"
           printf '%s  %s\n' a65751b38a4ec6694c3293ed4766d4897b80df90bc89cd7af9102e7d3fc9ef20 "$RUNNER_TEMP/p07-file-scan.patch" | sha256sum --check --strict
           git apply --check --index "$RUNNER_TEMP/p07-file-scan.patch"
           git apply --index "$RUNNER_TEMP/p07-file-scan.patch"
-          git rm .p07-file-scan.patch.xz .github/workflows/p07-file-scan-materialize.yml
+          git apply --check --index .p07-scan-binding.patch
+          git apply --index .p07-scan-binding.patch
+          git rm .p07-file-scan.patch.xz .p07-scan-binding.patch .github/workflows/p07-file-scan-materialize.yml
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 24.22.1

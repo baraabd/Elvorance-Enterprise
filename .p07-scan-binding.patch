@@ -1,0 +1,33 @@
+diff --git a/docs/production/semantic-bindings.json b/docs/production/semantic-bindings.json
+index f8841dc..8bac815 100644
+--- a/docs/production/semantic-bindings.json
++++ b/docs/production/semantic-bindings.json
+@@ -110,6 +110,7 @@
+     "services/delivery/src/application/artifact-files.ts": "f94f048a448aac89489007852ac9507b87a25108d65c7738cfdec276e4a25e2c",
+     "services/delivery/src/application/deliverable-revision.ts": "9c07506e5eeb83498f624f836cea23f50ba5680f5c1ceb4e559a70b7eb5a9093",
+     "services/delivery/src/application/projects.ts": "a2e189917fcefe225242919e20b21128930c3651bda20cec359c28d856ebacfd",
++    "services/delivery/src/infrastructure/clamav-artifact-scanner.ts": "fe13d58247992160c61dac6a47ca786295140b440b3b69d2588f0acab88e3de0",
+     "services/delivery/src/transport/routes.ts": "144ff3926e3eafcd474772db11dc5a8116e7a26458bd239682c6c7063219a6d2",
+     "services/identity/src/modules/iam/authentication/services/authentication.service.ts": "be14d9cae3b948f82b4aecdd34a6f3565978ddabf0adc33aa2e7cb9ad5261efb",
+     "services/identity/src/transport/routes.ts": "2eb3a7c4e34b5c29613e126fea7782e159238347a6c9856e35402dcac20710d9",
+@@ -7886,6 +7887,20 @@
+         "services/identity/src/modules/iam/authentication/services/authentication.service.ts"
+       ],
+       "nativeMembers": []
++    },
++    {
++      "featureId": "handler:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5ad1647338f:1",
++      "sourceFingerprint": "03cb7884d0255da4ab9a957b7cab89b0c7c5f73d7ef78ae087b6ad4de66a7811",
++      "sourceFileSha256": "fe13d58247992160c61dac6a47ca786295140b440b3b69d2588f0acab88e3de0",
++      "category": "resource-lifecycle",
++      "rationale": "This AbortSignal listener rejects the pending private-file scan with a timeout error, destroys its TCP socket and removes its timer/listener. It does not publish a clean verdict, write storage, authorize an HTTP operation or resolve any missing runtime/hosted test evidence. The captured private scanner configuration and the owning delivery API remain authoritative.",
++      "resolves": [
++        "No literal endpoint resolved; inspect shared/dynamic dispatch before claiming backend completion."
++      ],
++      "backendRouteIds": [],
++      "delegateFeatureIds": [],
++      "evidencePaths": ["services/delivery/src/infrastructure/clamav-artifact-scanner.ts"],
++      "nativeMembers": []
+     }
+   ]
+ }
