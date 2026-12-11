@@ -38,6 +38,7 @@ const definitions: Record<string, string[]> = {
   build: run('build'),
   inventory: run('inventory:check'),
   tests: run('test'),
+  'delivery-file-scanner': run('test:delivery:scanner'),
   parity: run('test:parity'),
   regression: run('test:regression'),
   merged: run('test:merged'),
@@ -98,8 +99,30 @@ for (const id of spec.commands) {
       directory,
       id,
       argv,
-      ['tests', 'merged', 'production-tests', 'admin-e2e'].includes(id) ? parseTap : undefined,
+      ['tests', 'merged', 'production-tests', 'admin-e2e', 'delivery-file-scanner'].includes(id)
+        ? parseTap
+        : undefined,
     );
+    if (id === 'delivery-file-scanner' && command.exitCode === 0) {
+      const report = JSON.parse(
+        await readFile('dist/delivery-scanner/acceptance.json', 'utf8'),
+      ) as Record<string, unknown>;
+      if (
+        report.sourceSha !== context.sourceSha ||
+        report.passed !== true ||
+        report.scope !==
+          'loopback-real-clamd-synthetic-signatures-synthetic-identity-memory-storage' ||
+        !Array.isArray(report.checks) ||
+        JSON.stringify(report.checks) !==
+          JSON.stringify(['clean', 'detected', 'authorized-http', 'outage'])
+      )
+        throw new Error('Private-file scanner evidence is missing, stale or incomplete.');
+      await copyEvidence(
+        directory,
+        'dist/delivery-scanner/acceptance.json',
+        'delivery-file-scanner.json',
+      );
+    }
     if (id === 'admin-e2e' && command.exitCode === 0) {
       const report = JSON.parse(await readFile('dist/admin-e2e/execution.json', 'utf8')) as Record<
         string,

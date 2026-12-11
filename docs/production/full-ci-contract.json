@@ -19,6 +19,7 @@
         "build",
         "inventory",
         "tests",
+        "delivery-file-scanner",
         "parity",
         "regression",
         "merged",
@@ -27,9 +28,9 @@
         "package",
         "source-package-integrity"
       ],
-      "countedCommands": ["tests", "parity", "regression", "merged"],
+      "countedCommands": ["tests", "parity", "regression", "merged", "delivery-file-scanner"],
       "allowedSkips": [],
-      "scope": "All existing Linux project suites plus inventory/gate tests; real PostgreSQL mandatory."
+      "scope": "All existing Linux project suites plus inventory/gate tests; real PostgreSQL mandatory. Real ClamAV adapter/HTTP acceptance with harmless synthetic signatures is mandatory; not hosted storage or official-signature freshness proof."
     },
     {
       "name": "project-windows",

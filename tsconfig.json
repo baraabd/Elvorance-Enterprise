@@ -54,7 +54,9 @@
     "tooling/scripts/sprint01-inventory.mts",
     "infra/railway/**/*.mts",
     "tooling/scripts/hosted/**/*.mts",
-    "apps/client-mobile/src/server-main.ts"
+    "apps/client-mobile/src/server-main.ts",
+    "tests/runtime/**/*.ts",
+    "tooling/scripts/test-delivery-scanner.mts"
   ],
   "exclude": ["**/node_modules", "**/dist", "**/android", "**/ios"]
 }

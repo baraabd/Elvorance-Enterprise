@@ -84,3 +84,20 @@ test('all third-party workflow actions are immutable commits and verification jo
     assert.doesNotMatch(source, /continue-on-error:\s*true/);
   }
 });
+
+test('private file scanning is a mandatory counted Linux gate, never an optional unit substitute', async () => {
+  const contract = await load();
+  const lane = contract.lanes.find((value) => value.name === 'project-linux');
+  assert.ok(lane);
+  assert.ok(lane.commands.includes('delivery-file-scanner'));
+  assert.ok(lane.countedCommands.includes('delivery-file-scanner'));
+  assert.deepEqual(lane.allowedSkips, []);
+  const workflow = await readFile('.github/workflows/verify.yml', 'utf8');
+  assert.match(workflow, /ELVORANCE_DISPOSABLE_SCANNER: 'true'/);
+  assert.match(workflow, /sudo apt-get install --no-install-recommends --yes clamav-daemon/);
+  assert.doesNotMatch(workflow, /continue-on-error|\|\| true/);
+  const runner = await readFile('tooling/production/run-lane.mts', 'utf8');
+  assert.match(runner, /'delivery-file-scanner': run\('test:delivery:scanner'\)/);
+  assert.match(runner, /report.sourceSha !== context.sourceSha/);
+  assert.match(runner, /delivery-file-scanner\.json/);
+});
