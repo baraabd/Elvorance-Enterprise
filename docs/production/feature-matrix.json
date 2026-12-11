@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "cb25c005a4f7cb1776fba0f7230687ecbd42e287d02aecc268b1f154a9990ad6",
+  "sourceDigest": "53782ed55708d32c20d2710f2327185b4e11bfb9e0e689a8248e584d6ce64e98",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -2424,6 +2424,10 @@
       "sha256": "13c3f91c06156797a615507fbe9de97ef28c0034020643cfb556e8aef84b2666"
     },
     {
+      "path": "tests/native/ios-package-cache.test.mts",
+      "sha256": "98483bb177234d27f306f53aafbdb8a25cfbad4bee684f37b36dfbc090bae8d9"
+    },
+    {
       "path": "tests/native/ios-profile.test.mts",
       "sha256": "3a67cdafdab3a44ed313bf3bcc16e4c7791812c8a681426bac3fdf0926dd45f9"
     },
@@ -2685,7 +2689,7 @@
     },
     {
       "path": "tooling/scripts/client-native/verification.mts",
-      "sha256": "8066680d06d9f2583aa7a4bdadca97947e0f48f18f669a0a1baf3cc7448185b1"
+      "sha256": "499fe30d28d01c4f7d5a48ce4cb589e733d8e4ff378c9a8f337c0bbd87d9a8bb"
     },
     {
       "path": "tooling/scripts/copy-content.mts",
@@ -2765,7 +2769,7 @@
     },
     {
       "path": "tooling/scripts/rep-native/ios-verification.mts",
-      "sha256": "8a58c9ab7e3525e849bcc899cb8d5b3b76d5d2485ceedfb1534a98e442183e78"
+      "sha256": "9991974ebc704f91384a7155993239a7db289cbb030e6ed7c59c2329e313e092"
     },
     {
       "path": "tooling/scripts/rep-native/packaged-config.mts",
@@ -195429,6 +195433,22 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/native/ios-package-cache.test.mts:2835513ef539:1",
+      "path": "tests/native/ios-package-cache.test.mts",
+      "line": 116,
+      "title": "${app} iOS verification still propagates package or test failures",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/native/ios-package-cache.test.mts:dabecd07454f:1",
+      "path": "tests/native/ios-package-cache.test.mts",
+      "line": 93,
+      "title": "${app} iOS verification avoids the shared package cache without weakening native tests",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/native/ios-profile.test.mts:8a8165397c44:1",
       "path": "tests/native/ios-profile.test.mts",
       "line": 28,
@@ -197607,9 +197627,9 @@
   ],
   "totals": {
     "features": 2428,
-    "sourceFiles": 712,
+    "sourceFiles": 713,
     "runtimeRegistrations": 472,
-    "testCatalogEntries": 705,
+    "testCatalogEntries": 707,
     "unmappedWorkflows": 239,
     "unresolvedFeatures": 1305,
     "kind:account-lifecycle": 85,

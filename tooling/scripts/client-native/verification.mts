@@ -59,6 +59,8 @@ if (platform === 'ios') {
     .find((candidate) => candidate.isAvailable && candidate.name.startsWith('iPhone'));
   if (!device) throw new Error('An available iOS 26+ iPhone simulator is required.');
   run('xcodebuild', [
+    // Resolve from the pinned package declarations, not a damaged runner-global cache.
+    '-disablePackageRepositoryCache',
     '-project',
     'apps/client-mobile/ios/App/App.xcodeproj',
     '-scheme',
