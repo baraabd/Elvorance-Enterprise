@@ -50,7 +50,8 @@
     "ci:project": "node tooling/production/run-lane.mts project-linux",
     "build:admin:server": "node tooling/scripts/build-admin-server.mts",
     "test:admin:e2e": "node tests/admin/run-e2e.mts",
-    "test:identity:auth": "node tooling/scripts/test-identity-auth.mts"
+    "test:identity:auth": "node tooling/scripts/test-identity-auth.mts",
+    "test:delivery:scanner": "node tooling/scripts/test-delivery-scanner.mts"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.2",

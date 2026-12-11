@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceDigest": "53782ed55708d32c20d2710f2327185b4e11bfb9e0e689a8248e584d6ce64e98",
+  "sourceDigest": "01bb37a6a0ac29d841cd34588a6ea9502ba232389dc8b8abf105b1d488fad2e1",
   "accountability": "Proposed roles only; named service/on-call owners are UNASSIGNED. CODEOWNERS routes review to the repository owner, not proof of independent approval.",
   "services": [
     {
@@ -1666,6 +1666,18 @@
     },
     { "source": "services/delivery/src/domain/model.ts", "specifier": "@elvorance/contracts" },
     {
+      "source": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+      "specifier": "node:net"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+      "specifier": "../application/artifact-files.ts"
+    },
+    {
       "source": "services/delivery/src/infrastructure/migrations/001_initial.ts",
       "specifier": "@elvorance/service-kit"
     },
@@ -1692,6 +1704,30 @@
     {
       "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
       "specifier": "../application/artifact-files.ts"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+      "specifier": "./clamav-artifact-scanner.ts"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/s3-artifact-store.ts",
+      "specifier": "./scanned-artifact-store.ts"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+      "specifier": "node:crypto"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+      "specifier": "@elvorance/service-kit"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+      "specifier": "../application/artifact-files.ts"
+    },
+    {
+      "source": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+      "specifier": "./clamav-artifact-scanner.ts"
     },
     { "source": "services/delivery/src/main.ts", "specifier": "@elvorance/service-kit" },
     { "source": "services/delivery/src/main.ts", "specifier": "@elvorance/events" },
@@ -2661,6 +2697,34 @@
     },
     { "source": "tests/backend/api-contracts.test.ts", "specifier": "./rep-fixture.ts" },
     { "source": "tests/backend/api-contracts.test.ts", "specifier": "./helpers.ts" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "node:net" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "node:test" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "node:timers/promises" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "node:crypto" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/backend/artifact-scanning.test.ts",
+      "specifier": "../../services/delivery/src/infrastructure/clamav-artifact-scanner.ts"
+    },
+    {
+      "source": "tests/backend/artifact-scanning.test.ts",
+      "specifier": "../../services/delivery/src/infrastructure/scanned-artifact-store.ts"
+    },
+    {
+      "source": "tests/backend/artifact-scanning.test.ts",
+      "specifier": "../../services/delivery/src/infrastructure/s3-artifact-store.ts"
+    },
+    {
+      "source": "tests/backend/artifact-scanning.test.ts",
+      "specifier": "../../services/delivery/src/application/artifact-files.ts"
+    },
+    {
+      "source": "tests/backend/artifact-scanning.test.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "./delivery-fixture.ts" },
+    { "source": "tests/backend/artifact-scanning.test.ts", "specifier": "./helpers.ts" },
     { "source": "tests/backend/authorization-matrix.test.ts", "specifier": "node:test" },
     { "source": "tests/backend/authorization-matrix.test.ts", "specifier": "node:assert/strict" },
     { "source": "tests/backend/authorization-matrix.test.ts", "specifier": "node:crypto" },
@@ -4119,6 +4183,9 @@
       "specifier": "../../tooling/production/discover.mts"
     },
     { "source": "tests/production/registration-source.test.mts", "specifier": "typescript" },
+    { "source": "tests/production/scanner-runner.test.mts", "specifier": "node:test" },
+    { "source": "tests/production/scanner-runner.test.mts", "specifier": "node:assert/strict" },
+    { "source": "tests/production/scanner-runner.test.mts", "specifier": "node:child_process" },
     { "source": "tests/production/semantic-bindings.test.mts", "specifier": "node:test" },
     { "source": "tests/production/semantic-bindings.test.mts", "specifier": "node:assert/strict" },
     { "source": "tests/production/semantic-bindings.test.mts", "specifier": "node:fs/promises" },
@@ -4203,6 +4270,34 @@
       "source": "tests/regression/quote-ui-consolidated.test.mts",
       "specifier": "../../apps/rep-mobile/src/features/quotes/index.ts"
     },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:assert/strict" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:test" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:crypto" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:fs/promises" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:os" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:path" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:net" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:child_process" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:events" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "node:timers/promises" },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "@elvorance/service-kit" },
+    {
+      "source": "tests/runtime/clamav-acceptance.ts",
+      "specifier": "../../services/delivery/src/infrastructure/clamav-artifact-scanner.ts"
+    },
+    {
+      "source": "tests/runtime/clamav-acceptance.ts",
+      "specifier": "../../services/delivery/src/infrastructure/scanned-artifact-store.ts"
+    },
+    {
+      "source": "tests/runtime/clamav-acceptance.ts",
+      "specifier": "../../services/delivery/src/domain/model.ts"
+    },
+    {
+      "source": "tests/runtime/clamav-acceptance.ts",
+      "specifier": "../backend/delivery-fixture.ts"
+    },
+    { "source": "tests/runtime/clamav-acceptance.ts", "specifier": "../backend/helpers.ts" },
     { "source": "tests/runtime/compose-journey.mts", "specifier": "./sprint04-resilience.mts" },
     { "source": "tests/runtime/compose-journey.mts", "specifier": "node:crypto" },
     { "source": "tests/runtime/compose-journey.mts", "specifier": "node:fs/promises" },
@@ -4659,6 +4754,9 @@
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "node:fs/promises" },
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "node:assert/strict" },
     { "source": "tooling/scripts/sprint04-report.mts", "specifier": "prettier" },
+    { "source": "tooling/scripts/test-delivery-scanner.mts", "specifier": "esbuild" },
+    { "source": "tooling/scripts/test-delivery-scanner.mts", "specifier": "node:fs/promises" },
+    { "source": "tooling/scripts/test-delivery-scanner.mts", "specifier": "node:child_process" },
     { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:fs/promises" },
     { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:path" },
     { "source": "tooling/scripts/test-identity-auth.mts", "specifier": "node:url" },

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodology": "Actual demo registries and Fastify onRoute probes + actual live sections + AST rep pages + AST handlers/forms/API calls/jobs/failure/config/permission scans. Source fingerprints bind every observation; no historical count used as a ceiling.",
-  "sourceDigest": "53782ed55708d32c20d2710f2327185b4e11bfb9e0e689a8248e584d6ce64e98",
+  "sourceDigest": "01bb37a6a0ac29d841cd34588a6ea9502ba232389dc8b8abf105b1d488fad2e1",
   "sourceFiles": [
     {
       "path": ".gitattributes",
@@ -49,7 +49,7 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "63f0c96d04fa90103b5bb2f814d9840a640c29f6dc0ce6ea9dbef5f9a27e8ea2"
+      "sha256": "a731880af8da6181fdd39b0bbc2ad2112298f5d242731950973909f25a02081d"
     },
     {
       "path": ".prettierrc.json",
@@ -841,7 +841,7 @@
     },
     {
       "path": "docs/production/full-ci-contract.json",
-      "sha256": "ed7cc8d35331f024bf813e9b63a46dc5637bfa2fe0ebd573d00246a47cac996d"
+      "sha256": "9f29b0c5b0b1190467d64363aa152730033fcc7be99931166758d6d116d860a5"
     },
     {
       "path": "docs/production/inventory-dispositions.json",
@@ -849,7 +849,7 @@
     },
     {
       "path": "docs/production/semantic-bindings.json",
-      "sha256": "8778b69654f33f5d9eb790d2b016e7acad4b07d0619c061733ffd539581b4f4b"
+      "sha256": "e026d90b6135f98f51f1ebf4416b1ab26e86e8a8f14c86fd4b6593f265eb8c21"
     },
     {
       "path": "examples/configuration-preview.html",
@@ -1089,7 +1089,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "4363f3a27c3b1064b5ea290a30bb75a55462b189c533f92d6d0906afcb8a85be"
+      "sha256": "e052ce914ee4c08420ff31851fdebacb01a4b5ea646ebeddb456d15c47a66631"
     },
     {
       "path": "packages/api-client/package.json",
@@ -1724,6 +1724,10 @@
       "sha256": "69f962292b5d3cae16be0fafe9bd45c89986e87541cc9e2c9a73787fd7ed2f4f"
     },
     {
+      "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+      "sha256": "fe13d58247992160c61dac6a47ca786295140b440b3b69d2588f0acab88e3de0"
+    },
+    {
       "path": "services/delivery/src/infrastructure/migrations/001_initial.ts",
       "sha256": "b4b7c3ef38b29055b18a854183829b3237549d0391ffdc4b6b601c768f79699b"
     },
@@ -1733,7 +1737,11 @@
     },
     {
       "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-      "sha256": "ad6c450561bf7e7a2454a0f205bdfd71bf036e76a6dd5f6b440a76b82b9f7b9a"
+      "sha256": "e7fcc5a770be27d2db649143988dd00abcf1e6c0271d975d4a70425557bac550"
+    },
+    {
+      "path": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+      "sha256": "15ef570fe349ed5caff35fb6c116d90cd7938321a36768f1ea8d46d0b1e58e4d"
     },
     {
       "path": "services/delivery/src/main.ts",
@@ -2078,6 +2086,10 @@
     {
       "path": "tests/backend/api-contracts.test.ts",
       "sha256": "78f643e6857d29830b18e984a20aab4a9a19790435da28491617d831a33eab68"
+    },
+    {
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "sha256": "12b5ed238fc3ad0e0aa66c77913e5036bb6e6c178587879f81b329e9c148002b"
     },
     {
       "path": "tests/backend/authorization-matrix.test.ts",
@@ -2464,6 +2476,10 @@
       "sha256": "353222c2805b079dd262843ddd814cf93f77b9dc55ba5947582949817c016b36"
     },
     {
+      "path": "tests/production/scanner-runner.test.mts",
+      "sha256": "7a9a8c6912a1a8ee5da77eee4ce70c0975e78ce626a48f3490a568693d4fe31f"
+    },
+    {
       "path": "tests/production/semantic-bindings.test.mts",
       "sha256": "b66e8e568fb423d471f9a835efe37224472901272c560519fc2a155c37fef067"
     },
@@ -2473,7 +2489,7 @@
     },
     {
       "path": "tests/production/workflow.test.mts",
-      "sha256": "87e92b00a6891676fc1bb0251345c922aef95b1d0a5786bb961b79bc525a774e"
+      "sha256": "d498abcf64248db77329e9e116d8e57e0bbc3df3ff2fd72ef8fde0947fa1cb44"
     },
     {
       "path": "tests/questionnaire/dynamic-form.test.mts",
@@ -2518,6 +2534,10 @@
     {
       "path": "tests/regression/workflow-audit.cts",
       "sha256": "051f8a2e64a9a22440174161ef121570af150c70d49ad01d43c1d82e6a056a89"
+    },
+    {
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "sha256": "3cc942115683b22055a6f77381dcdee93f7b54c574c790c35ae8e6db3b8eabef"
     },
     {
       "path": "tests/runtime/compose-journey.mts",
@@ -2629,7 +2649,7 @@
     },
     {
       "path": "tooling/production/run-lane.mts",
-      "sha256": "689b7a0210ebe131c17a343a91ba9f7407b48d96b0036ece75c93600ba10f17e"
+      "sha256": "df2945d1f3c0a07a4e8e8d96c86a66ae42714e2b3ab8996dc9b0b0b220f0de41"
     },
     {
       "path": "tooling/production/runtime.mts",
@@ -2832,6 +2852,10 @@
       "sha256": "4c20b2876a88edeb7aff6a81ed69ce7e38ac757f29a1a3c49b6bbdf1176cb85f"
     },
     {
+      "path": "tooling/scripts/test-delivery-scanner.mts",
+      "sha256": "9cfc19d752145617df07abf2966bec08f94f846349a31e8a0ecc2a07a2906409"
+    },
+    {
       "path": "tooling/scripts/test-identity-auth.mts",
       "sha256": "70d0fd558831ec4df345b9b7f60287a327c513d2f0c0435eb47952d029d65b07"
     },
@@ -2853,7 +2877,7 @@
     },
     {
       "path": "tsconfig.json",
-      "sha256": "600747d7e28fa469c43ce2cabae98edea853c9c5ea33c4aecca818abe1c66672"
+      "sha256": "fea93391618a0e943577b1e4c2173a7eb4dee684b7f218023a5527ac23d3065e"
     }
   ],
   "runtimeRegistrations": [
@@ -55175,6 +55199,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -55183,6 +55208,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -55573,6 +55599,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -55581,6 +55608,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -55751,6 +55779,7 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -55759,6 +55788,7 @@
         ],
         "e2e": [],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
           "T:tests/backend/delivery-postgres-scenarios.ts:e18d1a9054fd:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
           "T:tests/backend/delivery-revision.test.ts:f6df51cae69f:1",
@@ -65500,6 +65530,90 @@
       "unresolved": [
         "No source-reference test mapping discovered; required tests remain planned, not executed."
       ]
+    },
+    {
+      "id": "background-job:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5a1f7170818:1",
+      "key": "setTimeout",
+      "kind": "background-job",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 75,
+        "endLine": 75,
+        "fingerprint": "ae4daa3b1328f6c8843902fdae964ee2413722d275faeeb16ef1fdadc8314b79"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:background-job:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5a1f7170818:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:background-job:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5a1f7170818:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:background-job:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5a1f7170818:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
     },
     {
       "id": "background-job:services/delivery/src/main.ts:c4228d94aed3:1",
@@ -107610,15 +107724,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107675,15 +107800,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107740,15 +107876,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107805,15 +107952,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107870,15 +108028,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -107935,15 +108104,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108000,15 +108180,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108065,15 +108256,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108130,15 +108332,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108195,15 +108408,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -108287,6 +108511,342 @@
       ]
     },
     {
+      "id": "failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:1",
+      "key": "condition:signal?.aborted",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 54,
+        "endLine": 54,
+        "fingerprint": "f1cb635f82fa6890f511cf62eb369a12860e700c8f5b856c040c7928e2489800"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:2",
+      "key": "condition:signal?.aborted",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 105,
+        "endLine": 105,
+        "fingerprint": "ab4064ad163723f4f700c2b887292cfd97b542831ec200e00ec52dc6c08a246f"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:2",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:2",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c706ecae0f57:2",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c7fab9162a81:1",
+      "key": "throw:0d7ec67d070c",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 55,
+        "endLine": 55,
+        "fingerprint": "0d7ec67d070cef592453efb2c76568c8f9d4403778a605e0ba35c1d62b2e7474"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c7fab9162a81:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c7fab9162a81:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:c7fab9162a81:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:d42e3533a85f:1",
+      "key": "throw:475c35c0cd9a",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 54,
+        "endLine": 54,
+        "fingerprint": "475c35c0cd9a408c0e05a80b5c78e8308e7d9f57f173fcb3cac2f18dad472ed8"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:d42e3533a85f:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:d42e3533a85f:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:d42e3533a85f:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
       "id": "failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:10905f7400de:1",
       "key": "catch:b3482d959ee6",
       "kind": "failure-state",
@@ -108294,8 +108854,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 97,
-        "endLine": 106,
+        "line": 108,
+        "endLine": 117,
         "fingerprint": "e3dd176fb181c830a34c4e8074e6f9ee2c7e2b568cdc0f2ed47a3ea52248656f"
       },
       "owningService": "delivery",
@@ -108318,9 +108878,15 @@
       "categories": ["failure-states"],
       "tests": {
         "contract": [],
-        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "e2e": [],
-        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -108351,8 +108917,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 104,
-        "endLine": 104,
+        "line": 115,
+        "endLine": 115,
         "fingerprint": "e28a74ec910e078cc670b4c2b1d7cee446232ef9cf9ff21fb5d877c13b87b2d6"
       },
       "owningService": "delivery",
@@ -108375,9 +108941,15 @@
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "e2e": [],
-        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -108408,8 +108980,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 105,
-        "endLine": 105,
+        "line": 116,
+        "endLine": 116,
         "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
       },
       "owningService": "delivery",
@@ -108432,9 +109004,15 @@
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "e2e": [],
-        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -108465,8 +109043,8 @@
       "mode": "backend",
       "source": {
         "path": "services/delivery/src/infrastructure/s3-artifact-store.ts",
-        "line": 77,
-        "endLine": 77,
+        "line": 88,
+        "endLine": 88,
         "fingerprint": "f945fce96b7e64791ce70ac20999e1ca2fbef6198f4e04578b0a4e5174bbe0fb"
       },
       "owningService": "delivery",
@@ -108489,9 +109067,15 @@
       "categories": [],
       "tests": {
         "contract": [],
-        "integration": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "e2e": [],
-        "related": ["T:tests/backend/delivery-artifact.test.ts:53abca358601:1"],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+          "T:tests/backend/delivery-artifact.test.ts:53abca358601:1"
+        ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
       "requiredTests": [
@@ -108507,6 +109091,216 @@
         },
         {
           "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/s3-artifact-store.ts:feca1acebed2:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:71f1d62d17d4:1",
+      "key": "throw:e6ab2f108a1e",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+        "line": 32,
+        "endLine": 32,
+        "fingerprint": "e6ab2f108a1e8ff55b962f412cd94befec225fef84eeed6b9ab4eff163ca4c2c"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:71f1d62d17d4:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:71f1d62d17d4:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:71f1d62d17d4:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:a869ffb2f7e0:1",
+      "key": "throw:8c468a57ba68",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+        "line": 31,
+        "endLine": 31,
+        "fingerprint": "8c468a57ba68bc74d4da2e446572891a3884d987edae85e551db81ebbee3f4d4"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": [],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:a869ffb2f7e0:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": []
+    },
+    {
+      "id": "failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:db3846c34a77:1",
+      "key": "catch:e120b3e38efd",
+      "kind": "failure-state",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/scanned-artifact-store.ts",
+        "line": 22,
+        "endLine": 33,
+        "fingerprint": "543750e4dbc4dd517b0218a279c017c5c371968c51ae8c8cb85d12dcf55f5c6a"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "IMPLEMENTATION_OBSERVED_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:db3846c34a77:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:db3846c34a77:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:failure-state:services/delivery/src/infrastructure/scanned-artifact-store.ts:db3846c34a77:1",
           "scope": "e2e",
           "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
         }
@@ -148367,6 +149161,107 @@
       }
     },
     {
+      "id": "handler:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5ad1647338f:1",
+      "key": "signal?.addEventListener:abort",
+      "kind": "handler",
+      "apps": [],
+      "mode": "backend",
+      "source": {
+        "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+        "line": 76,
+        "endLine": 76,
+        "fingerprint": "03cb7884d0255da4ab9a957b7cab89b0c7c5f73d7ef78ae087b6ad4de66a7811"
+      },
+      "owningService": "delivery",
+      "targetService": "delivery",
+      "endpoints": [],
+      "authorization": {
+        "status": "UNRESOLVED_OR_NOT_APPLICABLE",
+        "controls": [],
+        "roles": [],
+        "evidence": []
+      },
+      "persistenceEvent": {
+        "status": "UNRESOLVED_OR_NO_WRITE",
+        "tables": [],
+        "events": [],
+        "evidence": []
+      },
+      "currentStatus": "SOURCE_TRACE_BOUND_IMPLEMENTATION_UNVERIFIED",
+      "targetSprint": "S05",
+      "categories": ["failure-states"],
+      "tests": {
+        "contract": [],
+        "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1"
+        ],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "related": [
+          "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+          "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+          "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+          "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+          "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+          "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+          "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+          "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+          "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+          "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+          "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
+        "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
+      },
+      "requiredTests": [
+        {
+          "id": "PLANNED:contract:handler:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5ad1647338f:1",
+          "scope": "contract",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:integration:handler:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5ad1647338f:1",
+          "scope": "integration",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        },
+        {
+          "id": "PLANNED:e2e:handler:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5ad1647338f:1",
+          "scope": "e2e",
+          "implementationStatus": "REVIEW_REQUIRED_NOT_EXECUTED"
+        }
+      ],
+      "presentationOnly": null,
+      "unresolved": [],
+      "sourceTrace": {
+        "status": "SOURCE_BOUND_NOT_RUNTIME_ACCEPTANCE",
+        "category": "resource-lifecycle",
+        "rationale": "This AbortSignal listener rejects the pending private-file scan with a timeout error, destroys its TCP socket and removes its timer/listener. It does not publish a clean verdict, write storage, authorize an HTTP operation or resolve any missing runtime/hosted test evidence. The captured private scanner configuration and the owning delivery API remain authoritative.",
+        "evidence": [
+          {
+            "path": "services/delivery/src/infrastructure/clamav-artifact-scanner.ts",
+            "sha256": "fe13d58247992160c61dac6a47ca786295140b440b3b69d2588f0acab88e3de0"
+          }
+        ],
+        "originalEndpoints": [],
+        "dynamicEndpointBindings": [],
+        "backendPolicies": [],
+        "delegateFeatureIds": [],
+        "nativeMembers": [],
+        "testEffect": "NONE: candidate links, missing tests and planned IDs are unchanged"
+      }
+    },
+    {
       "id": "handler:services/identity/src/modules/iam/authentication/services/authentication.service.ts:9db35155e918:1",
       "key": "action:callback",
       "kind": "handler",
@@ -153176,15 +154071,26 @@
       "tests": {
         "contract": [],
         "integration": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
           "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
         ],
-        "e2e": [],
+        "e2e": [
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
+        ],
         "related": [
+          "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+          "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+          "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
           "T:tests/backend/delivery-artifact.test.ts:2c7be5873204:1",
           "T:tests/backend/delivery-artifact.test.ts:53abca358601:1",
-          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1"
+          "T:tests/backend/delivery-revision.test.ts:bb14697242fc:1",
+          "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+          "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1"
         ],
         "verification": "STATIC_REFERENCE_CANDIDATES_ONLY; not asserted coverage or current execution"
       },
@@ -193249,6 +194155,102 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/backend/artifact-scanning.test.ts:05697723e2c9:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 153,
+      "title": "ClamAV refuses excess concurrent work without queuing unbounded file bytes",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:180b2f06f073:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 277,
+      "title": "real delivery handlers reject unscanned uploads and downloads without weakening ownership or idempotency",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:21ba86c00c67:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 127,
+      "title": "ClamAV enforces an absolute deadline even when a peer drips response bytes",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:22ed3f714ad3:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 120,
+      "title": "ClamAV oversized replies and connection resets fail closed",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:92b92413c3d1:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 212,
+      "title": "configured private S3 storage cannot start without scanning, including production and test environments",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:a4b6062c72fc:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 92,
+      "title": "ClamAV clean prefix cannot conceal a second verdict or incomplete response",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:a6bfd2f65b68:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 81,
+      "title": "ClamAV protocol scans exact bounded bytes across network framing: ${size}",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:a8c34d3d5121:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 138,
+      "title": "ClamAV honors cancellation before and during scanning and releases capacity",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:aa29847943f2:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 230,
+      "title": "private scanning protects immutable byte snapshots and rejects scanner mutation",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:c75dfab14433:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 255,
+      "title": "private scanner failures neither write nor disclose storage bytes and preserve compensation",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:e6c4c299a204:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 171,
+      "title": "ClamAV configuration rejects public origins, path tricks and mutable redirection",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/backend/artifact-scanning.test.ts:e9f98690ff77:1",
+      "path": "tests/backend/artifact-scanning.test.ts",
+      "line": 107,
+      "title": "ClamAV detection is rejected without disclosing engine output",
+      "scope": "integration",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/backend/authorization-matrix.test.ts:4172b11d3e54:1",
       "path": "tests/backend/authorization-matrix.test.ts",
       "line": 61,
@@ -195913,6 +196915,14 @@
       "environment": "node"
     },
     {
+      "id": "T:tests/production/scanner-runner.test.mts:32ac926b7b65:1",
+      "path": "tests/production/scanner-runner.test.mts",
+      "line": 11,
+      "title": "real scanner acceptance refuses undeclared or hosted execution: ${JSON.stringify(override)}",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
       "id": "T:tests/production/semantic-bindings.test.mts:0b7e8f598c70:1",
       "path": "tests/production/semantic-bindings.test.mts",
       "line": 90,
@@ -196125,6 +197135,14 @@
       "path": "tests/production/source-proof.test.mts",
       "line": 51,
       "title": "source package proof does not exempt arbitrary generated-looking paths",
+      "scope": "unit",
+      "environment": "node"
+    },
+    {
+      "id": "T:tests/production/workflow.test.mts:136a8f2208f9:1",
+      "path": "tests/production/workflow.test.mts",
+      "line": 88,
+      "title": "private file scanning is a mandatory counted Linux gate, never an optional unit substitute",
       "scope": "unit",
       "environment": "node"
     },
@@ -197401,6 +198419,46 @@
       "environment": "jsdom-or-injected-api-not-browser-e2e"
     },
     {
+      "id": "T:tests/runtime/clamav-acceptance.ts:13989e6a63c2:1",
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "line": 136,
+      "title": "real handlers never store a detected file and serve only an owned scanned PDF",
+      "scope": "e2e",
+      "environment": "synthetic-real-http-postgres-rabbitmq"
+    },
+    {
+      "id": "T:tests/runtime/clamav-acceptance.ts:2a5e38f47727:1",
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "line": 173,
+      "title": "a stopped real scanner cannot produce a clean verdict",
+      "scope": "e2e",
+      "environment": "synthetic-real-http-postgres-rabbitmq"
+    },
+    {
+      "id": "T:tests/runtime/clamav-acceptance.ts:6a5a6205b310:1",
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "line": 122,
+      "title": "real engine accepts the clean fixture",
+      "scope": "e2e",
+      "environment": "synthetic-real-http-postgres-rabbitmq"
+    },
+    {
+      "id": "T:tests/runtime/clamav-acceptance.ts:827058f36744:1",
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "line": 126,
+      "title": "real engine detects the harmless local signature and rejects its bytes",
+      "scope": "e2e",
+      "environment": "synthetic-real-http-postgres-rabbitmq"
+    },
+    {
+      "id": "T:tests/runtime/clamav-acceptance.ts:c0c91a9fc5ed:1",
+      "path": "tests/runtime/clamav-acceptance.ts",
+      "line": 24,
+      "title": "real ClamAV daemon exercises the private-file adapter and delivery handlers",
+      "scope": "e2e",
+      "environment": "synthetic-real-http-postgres-rabbitmq"
+    },
+    {
       "id": "T:tests/runtime/compose-journey.mts:1681ce11effc:1",
       "path": "tests/runtime/compose-journey.mts",
       "line": 437,
@@ -197626,22 +198684,22 @@
     }
   ],
   "totals": {
-    "features": 2428,
-    "sourceFiles": 713,
+    "features": 2437,
+    "sourceFiles": 719,
     "runtimeRegistrations": 472,
-    "testCatalogEntries": 707,
+    "testCatalogEntries": 726,
     "unmappedWorkflows": 239,
     "unresolvedFeatures": 1305,
     "kind:account-lifecycle": 85,
     "kind:action": 143,
     "kind:api-call": 239,
     "kind:api-route": 212,
-    "kind:background-job": 32,
+    "kind:background-job": 33,
     "kind:configuration": 53,
     "kind:export": 38,
-    "kind:failure-state": 681,
+    "kind:failure-state": 688,
     "kind:form": 101,
-    "kind:handler": 286,
+    "kind:handler": 287,
     "kind:native-adapter": 28,
     "kind:permission": 90,
     "kind:route": 117,

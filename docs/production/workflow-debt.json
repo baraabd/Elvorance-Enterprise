@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "measurement": "Static mapping only; unknown coverage is not zero code coverage and is not a pass.",
-  "workflowCount": 393,
+  "workflowCount": 394,
   "unmappedIds": [
     "action:admin:demo:archive-question",
     "action:admin:demo:assign-zone",
@@ -413,6 +413,7 @@
     "background-job:services/billing/src/main.ts:c4228d94aed3:1",
     "background-job:services/communications/src/main.ts:c4228d94aed3:1",
     "background-job:services/crm/src/main.ts:c4228d94aed3:1",
+    "background-job:services/delivery/src/infrastructure/clamav-artifact-scanner.ts:e5a1f7170818:1",
     "background-job:services/delivery/src/main.ts:c4228d94aed3:1",
     "background-job:services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts:e5a1f7170818:1",
     "background-job:services/identity/src/infrastructure/auth-channel/otp-dispatcher.ts:e5a1f7170818:2",
