@@ -27,18 +27,22 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          fetch-depth: 2
-      - name: Verify the exact baseline and transport checksum, then apply reviewed source
+          fetch-depth: 3
+      - name: Verify the exact baseline and transport checksums, then apply reviewed source
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = bc4712b0925f639541ab77e4d0abbef302919418
+          test "$(git rev-parse HEAD^)" = b09679cbc069604671e009217ee8868f84fe6daf
+          test "$(git rev-parse HEAD~2)" = bc4712b0925f639541ab77e4d0abbef302919418
           cat .p07-transfer/part-{1,2,3,4}.bin > "$RUNNER_TEMP/p07.patch.xz"
           printf '%s  %s\n' 97b7cfb45883ea0355225cf441180da20177ba35b80e3f68a69da91c20d49edd "$RUNNER_TEMP/p07.patch.xz" | sha256sum --check --strict
+          printf '%s  %s\n' 5d8899b99b27da5142dd5da663112b3be1d6dcbd1987fdfbe2d7ed221c46707f .p07-transfer/fixture-fix.patch | sha256sum --check --strict
           xz --decompress --stdout "$RUNNER_TEMP/p07.patch.xz" > "$RUNNER_TEMP/p07.patch"
           git apply --check --index "$RUNNER_TEMP/p07.patch"
           git apply --index "$RUNNER_TEMP/p07.patch"
-          git rm .github/workflows/p07-materialize.yml .p07-transfer/part-1.bin .p07-transfer/part-2.bin .p07-transfer/part-3.bin .p07-transfer/part-4.bin
+          git apply --check --index .p07-transfer/fixture-fix.patch
+          git apply --index .p07-transfer/fixture-fix.patch
+          git rm .github/workflows/p07-materialize.yml .p07-transfer/part-1.bin .p07-transfer/part-2.bin .p07-transfer/part-3.bin .p07-transfer/part-4.bin .p07-transfer/fixture-fix.patch
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 24.22.1
@@ -68,12 +72,18 @@ jobs:
           git diff --cached --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json
           test ! -e .github/workflows/p07-materialize.yml
           test ! -d .p07-transfer
+          # Preserve the temporary workflow in this intermediate commit only.
+          # A connector-authenticated cleanup removes it before the candidate/PR;
+          # the bot must not request workflow-write privileges.
+          workflow_blob="$(git rev-parse HEAD:.github/workflows/p07-materialize.yml)"
+          git update-index --add --cacheinfo "100644,$workflow_blob,.github/workflows/p07-materialize.yml"
+          git diff --cached --exit-code -- .github/workflows/p07-materialize.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'fix(delivery): support text-only review and atomic PDF-only revisions' -m 'Preserve version, ownership and idempotency guards; retain immutable revision history. Include regression-sensitive HTTP/UI tests and real PostgreSQL scenarios. Regenerate inventories without weakening baselines. This is a scoped P07 repair, not sprint closure or production approval.'
+          git commit -m 'fix(delivery): support text-only review and atomic PDF-only revisions' -m 'Verified source and disposable PostgreSQL scenarios. Preserve version, ownership and idempotency guards and revision history. Temporary materialization workflow must be removed via connector before final candidate CI. No sprint closure, merge or deployment.'
           git push origin HEAD:refs/heads/work/p07-delivery-review-20261211
-          printf 'Verified implementation commit: `%s`\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
-          printf 'Final FULL-CI and independent review remain required. No merge or deployment.\n' >> "$GITHUB_STEP_SUMMARY"
+          printf 'Verified intermediate implementation commit: `%s`\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Remove temporary workflow, run final FULL-CI, and obtain independent review. No merge or deployment.\n' >> "$GITHUB_STEP_SUMMARY"
       - name: Preserve verification logs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
