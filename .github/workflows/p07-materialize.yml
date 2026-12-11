@@ -1,0 +1,84 @@
+name: Materialize reviewed P07 source on isolated work branch
+on:
+  push:
+    branches: [work/p07-delivery-review-20261211]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.repository == 'baraabd/Elvorance-Enterprise' && github.ref == 'refs/heads/work/p07-delivery-review-20261211'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16-bookworm
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: elvorance-ci-only
+          POSTGRES_DB: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      ELVORANCE_TEST_POSTGRES_URL: postgresql://postgres:elvorance-ci-only@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - name: Verify the exact baseline and transport checksum, then apply reviewed source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = bc4712b0925f639541ab77e4d0abbef302919418
+          cat .p07-transfer/part-{1,2,3,4}.bin > "$RUNNER_TEMP/p07.patch.xz"
+          printf '%s  %s\n' 97b7cfb45883ea0355225cf441180da20177ba35b80e3f68a69da91c20d49edd "$RUNNER_TEMP/p07.patch.xz" | sha256sum --check --strict
+          xz --decompress --stdout "$RUNNER_TEMP/p07.patch.xz" > "$RUNNER_TEMP/p07.patch"
+          git apply --check --index "$RUNNER_TEMP/p07.patch"
+          git apply --index "$RUNNER_TEMP/p07.patch"
+          git rm .github/workflows/p07-materialize.yml .p07-transfer/part-1.bin .p07-transfer/part-2.bin .p07-transfer/part-3.bin .p07-transfer/part-4.bin
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm install --global npm@11.19.0
+      - run: npm ci
+      - name: Generate the source-bound inventories without changing debt or quality baselines
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run inventory:write | tee "$RUNNER_TEMP/p07-inventory.log"
+          git add docs/production/architecture-inventory.json docs/production/data-flow-inventory.json docs/production/feature-matrix.json docs/production/ownership-dependency-map.json docs/production/semantic-review.json docs/production/workflow-debt.json
+      - name: Verify source with real disposable PostgreSQL and all existing local gates
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run verify | tee "$RUNNER_TEMP/p07-verify.log"
+          npm run check:format | tee "$RUNNER_TEMP/p07-format.log"
+          npm run inventory:check | tee "$RUNNER_TEMP/p07-inventory-check.log"
+          npm run test:identity:auth | tee "$RUNNER_TEMP/p07-identity.log"
+      - name: Commit only the verified changes to this work branch, never main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --cached --check
+          git diff --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json
+          git diff --cached --exit-code -- docs/production/debt-baseline.json docs/production/quality-baseline.json docs/sprint04/public-contract-baseline.json
+          test ! -e .github/workflows/p07-materialize.yml
+          test ! -d .p07-transfer
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(delivery): support text-only review and atomic PDF-only revisions' -m 'Preserve version, ownership and idempotency guards; retain immutable revision history. Include regression-sensitive HTTP/UI tests and real PostgreSQL scenarios. Regenerate inventories without weakening baselines. This is a scoped P07 repair, not sprint closure or production approval.'
+          git push origin HEAD:refs/heads/work/p07-delivery-review-20261211
+          printf 'Verified implementation commit: `%s`\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Final FULL-CI and independent review remain required. No merge or deployment.\n' >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve verification logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p07-materialization-verification
+          path: ${{ runner.temp }}/p07-*.log
+          if-no-files-found: warn
+          retention-days: 14
