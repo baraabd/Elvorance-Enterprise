@@ -19,6 +19,8 @@ if (!device)
   throw new Error('An available iOS 26+ iPhone simulator is required for native verification.');
 await mkdir(resolve(repositoryRoot, 'dist/rep-native'), { recursive: true });
 run('xcodebuild', [
+  // Resolve from the pinned package declarations, not a damaged runner-global cache.
+  '-disablePackageRepositoryCache',
   '-project',
   'apps/rep-mobile/ios/App/App.xcodeproj',
   '-scheme',
