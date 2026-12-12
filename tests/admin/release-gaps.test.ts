@@ -86,3 +86,39 @@ test('integration: both published service-request routes preserve the same versi
     recordOperations('serviceRequests', row),
   );
 });
+
+test('release gaps: PDF-only revision is available after requested changes without fabricated text edits', () => {
+  const project = entity('project-1', {
+    status: 'active',
+    deliverables: [
+      {
+        id: 'd1',
+        title: 'Customer product',
+        revision: 3,
+        status: 'changes_requested',
+        file: { id: 'old-file' },
+      },
+    ],
+  });
+  const operation = nestedProjectOperations(project).find((item) => item.path.endsWith('/file'));
+  assert.ok(operation?.prepare);
+  assert.equal(operation.path, '/v1/delivery/projects/project-1/deliverables/d1/file');
+  assert.equal(operation.method, 'POST');
+  assert.equal(operation.versioned, true);
+  assert.deepEqual(
+    operation.fields,
+    [],
+    'file input is supplied by the existing private upload form',
+  );
+  assert.deepEqual(operation.prepare({}), { revision: 3 });
+  for (const status of ['pending', 'approved']) {
+    const locked = {
+      ...project,
+      deliverables: [{ id: 'd1', title: 'Product', revision: 3, status, file: { id: 'old-file' } }],
+    };
+    assert.equal(
+      nestedProjectOperations(locked).some((item) => item.path.endsWith('/file')),
+      false,
+    );
+  }
+});

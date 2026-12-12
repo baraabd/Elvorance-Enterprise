@@ -15,6 +15,7 @@ import {
   type Transaction,
 } from '@elvorance/service-kit';
 import type { Deliverable, Project } from '../domain/model.ts';
+import { nextDeliverableRevision } from './deliverable-revision.ts';
 export async function project(tx: Transaction, principal: Principal, id: string): Promise<Project> {
   const value = (await tx.get<Project>('projects', id)) ?? notFound('Project');
   requireOwner(principal, value, ['admin', 'delivery']);
@@ -194,26 +195,7 @@ export async function reviseDeliverable(
     'UNCHANGED_REVISION',
     'A revision needs updated content or a new link',
   );
-  const next: Deliverable = {
-    ...item,
-    ...content,
-    status: 'pending',
-    revision: item.revision + 1,
-    submittedAt: now(),
-    reviewedAt: null,
-    feedback: '',
-    file: null,
-    history: [
-      ...item.history,
-      {
-        content: item.content,
-        url: item.url,
-        revision: item.revision,
-        feedback: item.feedback,
-        file: item.file ?? null,
-      },
-    ],
-  };
+  const next = nextDeliverableRevision(item, { ...content, file: null });
   return tx.replace<Project>(
     'projects',
     {

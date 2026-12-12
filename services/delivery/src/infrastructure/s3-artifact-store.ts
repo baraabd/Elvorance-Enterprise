@@ -6,6 +6,8 @@ import {
 } from '@aws-sdk/client-s3';
 import { AppError, assert } from '@elvorance/service-kit';
 import type { ArtifactStore } from '../application/artifact-files.ts';
+import { scannerFromEnv } from './clamav-artifact-scanner.ts';
+import { scannedArtifactStore } from './scanned-artifact-store.ts';
 
 export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStore | undefined {
   const required = [
@@ -15,7 +17,15 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
     'DELIVERY_ARTIFACT_ACCESS_KEY_ID',
     'DELIVERY_ARTIFACT_SECRET_ACCESS_KEY',
   ] as const;
-  if (required.every((name) => !env[name])) return undefined;
+  if (required.every((name) => !env[name])) {
+    assert(
+      !Object.keys(env).some((name) => name.startsWith('DELIVERY_ARTIFACT_SCAN_') && env[name]),
+      'CONFIGURATION',
+      'Private scanner configuration requires private object storage',
+      500,
+    );
+    return undefined;
+  }
   assert(
     required.every((name) => typeof env[name] === 'string' && (env[name] ?? '').length > 0),
     'CONFIGURATION',
@@ -36,6 +46,7 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
   );
   const bucket = env.DELIVERY_ARTIFACT_BUCKET ?? '';
   assert(/^[a-z0-9][a-z0-9.-]{2,62}$/.test(bucket), 'CONFIGURATION', 'Unsafe bucket name', 500);
+  const scanner = scannerFromEnv(env);
   const client = new S3Client({
     endpoint: endpoint.origin,
     forcePathStyle: true,
@@ -46,7 +57,7 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
     },
     maxAttempts: 2,
   });
-  return {
+  const store: ArtifactStore = {
     async put(key, bytes, contentType) {
       await client.send(
         new PutObjectCommand({
@@ -111,4 +122,5 @@ export function storeFromEnv(env: NodeJS.ProcessEnv = process.env): ArtifactStor
       });
     },
   };
+  return scannedArtifactStore(store, scanner);
 }
